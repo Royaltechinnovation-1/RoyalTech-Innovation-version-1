@@ -7,7 +7,7 @@ import TechMarquee from "@/components/portfolio-landing/TechMarquee";
 import ContactModal from "@/components/portfolio-landing/ContactModal";
 import { Icon, type IconName } from "@/components/portfolio-landing/Icons";
 import { ScrubText, SplitHeading } from "@/components/portfolio-landing/Split";
-import { site } from "@/lib/portfolio-landing/site";
+import { PROJECT_VIDEO_DWELL_MS, site } from "@/lib/portfolio-landing/site";
 import FeaturedProject, {
   type FeaturedProjectData,
 } from "@/components/portfolio-landing/FeaturedProject";
@@ -221,6 +221,7 @@ function Section({
   className = "",
   after,
   tour = true,
+  dwell,
   width = "default",
 }: {
   id: string;
@@ -232,6 +233,8 @@ function Section({
   width?: "default" | "wide";
   /** Include this section as a stop in the guided auto-scroll tour. */
   tour?: boolean;
+  /** How long the tour stays on this section, in milliseconds. Defaults to 2.6 seconds. */
+  dwell?: number;
 }) {
   return (
     <section
@@ -239,6 +242,7 @@ function Section({
       data-section
       data-exit={exit ? "true" : "false"}
       data-tour={tour ? "true" : undefined}
+      data-tour-dwell={tour && dwell ? dwell : undefined}
       className={`relative flex min-h-screen items-center py-28 md:py-36 ${className}`}
     >
       <div
@@ -465,7 +469,7 @@ export default function PortfolioLanding() {
           </Section>
 
           {/* 6b — FOLLOW & CONNECT */}
-          <Section id="social">
+          <Section id="social" dwell={PROJECT_VIDEO_DWELL_MS}>
             <p data-reveal className="eyebrow">
               Follow &amp; Connect
             </p>

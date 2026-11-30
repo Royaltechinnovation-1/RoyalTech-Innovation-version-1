@@ -21,3 +21,6 @@ export const socialLinks = {
     "https://www.linkedin.com/company/royaltech-innovation/posts/?feedView=all",
   instagram: "https://www.instagram.com/royaltechinnovat/?hl=en",
 };
+
+/** How long the guided tour stays on each project so its video plays (15 seconds). */
+export const PROJECT_VIDEO_DWELL_MS = 15_000;

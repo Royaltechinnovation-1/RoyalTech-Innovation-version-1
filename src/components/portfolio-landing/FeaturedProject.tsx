@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { Icon } from "@/components/portfolio-landing/Icons";
+import { PROJECT_VIDEO_DWELL_MS } from "@/lib/portfolio-landing/site";
 
 export type FeaturedProjectData = {
   title: string;
@@ -71,7 +72,7 @@ export default function FeaturedProject({
       data-reveal
       data-tour="true"
       data-tour-offset="-110"
-      data-tour-dwell="3800"
+      data-tour-dwell={PROJECT_VIDEO_DWELL_MS}
       className={
         isCard
           ? "glass group flex h-full min-w-0 flex-col overflow-hidden"
