@@ -105,22 +105,6 @@ const serviceVisuals: Record<string, ReactNode> = {
   "server-management": <ServerVisual />,
 };
 
-function Breadcrumbs() {
-  return (
-    <nav className="cd-breadcrumb" aria-label="Breadcrumb">
-      {/* <div className="cd-container">
-        <ol>
-          <li><Link href="/">Home</Link></li>
-          <li aria-hidden="true">/</li>
-          <li><Link href="/services">Services</Link></li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page">Cloud &amp; DevOps</li>
-        </ol>
-      </div> */}
-    </nav>
-  );
-}
-
 function Hero() {
   return (
     <section className="cd-hero" id="top" aria-labelledby="cd-hero-title">
@@ -962,7 +946,6 @@ export default function CloudDevopsPage() {
   return (
     <div className={`cd-page ${inter.variable}`}>
       <ScrollReveal />
-      <Breadcrumbs />
       <Hero />
       <Introduction />
       <CoreServices />

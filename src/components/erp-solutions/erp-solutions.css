@@ -481,7 +481,7 @@
   position: relative;
   z-index: 2;
   overflow: hidden;
-  padding: 26px 0 104px;
+  padding: 142px 0 104px;
   background: linear-gradient(180deg, #061729 0%, #08243e 65%, #092c4a 100%);
   color: #fff;
 }
@@ -1343,10 +1343,10 @@
 
 .erp-intro-visual {
   padding: 16px;
-  border: 1px solid #d8e6ef;
+  /* border: 1px solid #d8e6ef;
   border-radius: 24px;
   background: linear-gradient(145deg, #fff, #eaf3f8);
-  box-shadow: var(--erp-shadow);
+  box-shadow: var(--erp-shadow); */
 }
 
 .erp-intro-top,
@@ -4073,8 +4073,9 @@
     width: min(100% - 28px, 1190px);
   }
 
-  .erp-breadcrumb {
-    padding-top: 112px;
+  .erp-hero {
+    padding-top: 126px;
+    padding-bottom: 78px;
   }
 
   .erp-section {
@@ -4083,10 +4084,6 @@
 
   .erp-section-heading {
     margin-bottom: 34px;
-  }
-
-  .erp-hero {
-    padding-bottom: 78px;
   }
 
   .erp-hero h1 {
@@ -11070,7 +11067,7 @@
       rgba(2, 6, 23, 0.94) 0%,
       rgba(2, 6, 23, 0.74) 45%,
       rgba(2, 6, 23, 0.32) 100%),
-    url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1795790666/Business_finance_chart_of_digital_profit_global_stock_market_and_investment_economy_financial_banking_data_graph_or_growth_price_trading_money_forex_on_technology_background_with_statistics_diagram____Premium_Photo.jpg");
+    url("https://res.cloudinary.com/ugqc5gb8/image/upload/v1796037853/erp-banner.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

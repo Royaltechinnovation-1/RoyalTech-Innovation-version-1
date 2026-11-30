@@ -82,22 +82,6 @@ const serviceVisuals = {
   "saas-integration": <IntegrationVisual />,
 } as const;
 
-function Breadcrumbs() {
-  return (
-    <nav className="sd-breadcrumb" aria-label="Breadcrumb">
-      {/* <div className="sd-container">
-        <ol>
-          <li><Link href="/">Home</Link></li>
-          <li aria-hidden="true">/</li>
-          <li><Link href="/services">Services</Link></li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page">SaaS Development</li>
-        </ol>
-      </div> */}
-    </nav>
-  );
-}
-
 function Hero() {
   return (
     <section className="sd-hero" id="top" aria-labelledby="sd-hero-title">
@@ -919,7 +903,6 @@ export default function SaasDevelopmentPage() {
   return (
     <div className={`sd-page ${inter.variable}`}>
       <ScrollReveal />
-      <Breadcrumbs />
       <Hero />
       <Introduction />
       <CoreServices />

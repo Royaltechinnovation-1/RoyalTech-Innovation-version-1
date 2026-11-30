@@ -478,7 +478,7 @@
   position: relative;
   z-index: 2;
   overflow: hidden;
-  padding: 26px 0 104px;
+  padding: 142px 0 104px;
   background: linear-gradient(180deg, #061729 0%, #08243e 65%, #092c4a 100%);
   color: #fff;
 }
@@ -1331,10 +1331,10 @@
 
 .cd-intro-visual {
   padding: 16px;
-  border: 1px solid #d8e6ef;
+  /* border: 1px solid #d8e6ef;
   border-radius: 24px;
   background: linear-gradient(145deg, #fff, #eaf3f8);
-  box-shadow: var(--cd-shadow);
+  box-shadow: var(--cd-shadow); */
 }
 
 .cd-intro-top,
@@ -4061,8 +4061,9 @@
     width: min(100% - 28px, 1190px);
   }
 
-  .cd-breadcrumb {
-    padding-top: 112px;
+  .cd-hero {
+    padding-top: 126px;
+    padding-bottom: 78px;
   }
 
   .cd-section {
@@ -4071,10 +4072,6 @@
 
   .cd-section-heading {
     margin-bottom: 34px;
-  }
-
-  .cd-hero {
-    padding-bottom: 78px;
   }
 
   .cd-hero h1 {
@@ -4469,7 +4466,7 @@
 }
 
 .cd-page .cd-section-foot-cta,
-.cd-page .cd-intro-points,
+/* .cd-page .cd-intro-points, */
 .cd-page .cd-tabs,
 .cd-page .cd-tab-list,
 .cd-page .cd-env-tabs,
@@ -4484,7 +4481,7 @@
 .cd-page .cd-cap-map,
 .cd-page .cd-cap-meter,
 .cd-page .cd-cap-rows,
-.cd-page .cd-solution-panel,
+/* .cd-page .cd-solution-panel, */
 .cd-page .cd-solution-visual,
 .cd-page .cd-solution-dashboard,
 .cd-page .cd-solution-grid,
@@ -4498,13 +4495,13 @@
 .cd-page .cd-monitoring-window,
 .cd-page .cd-monitoring-dashboard,
 .cd-page .cd-modernization-highlight,
-.cd-page .cd-modernization-visual,
+/* .cd-page .cd-modernization-visual, */
 .cd-page .cd-infra-window,
-.cd-page .cd-infra-dashboard,
+/* .cd-page .cd-infra-dashboard, */
 .cd-page .cd-infra-grid,
 .cd-page .cd-infra-side,
 .cd-page .cd-journey-window,
-.cd-page .cd-journey-dashboard,
+/* .cd-page .cd-journey-dashboard, */
 .cd-page .cd-journey-grid,
 .cd-page .cd-workflow-step,
 .cd-page .cd-process-step,
@@ -4513,7 +4510,7 @@
 .cd-page .cd-industries-window,
 .cd-page .cd-industries-visual,
 .cd-page .cd-security-window,
-.cd-page .cd-security-dashboard,
+/* .cd-page .cd-security-dashboard, */
 .cd-page .cd-security-zones,
 .cd-page .cd-security-ops,
 .cd-page .cd-security-matrix,
@@ -4531,14 +4528,14 @@
 .cd-page .cd-after,
 .cd-page .cd-after-grid,
 .cd-page .cd-before-console,
-.cd-page .cd-tech-ecosystem,
-.cd-page .cd-tech-panels,
+/* .cd-page .cd-tech-ecosystem, */
+/* .cd-page .cd-tech-panels, */
 .cd-page .cd-tech-card,
 .cd-page .cd-related-link,
 .cd-page .cd-faq-help,
 .cd-page .cd-cta-window,
 .cd-page .cd-intro-window,
-.cd-page .cd-intro-metrics,
+/* .cd-page .cd-intro-metrics, */
 .cd-page .cd-intro-environments,
 .cd-page .cd-hero-visual,
 .cd-page .cd-hero-window,
@@ -4686,7 +4683,7 @@
 .cd-page .cd-service-category,
 .cd-page .cd-step-number,
 .cd-page .cd-tab-index,
-.cd-page .cd-industry-icon,
+/* .cd-page .cd-industry-icon, */
 .cd-page .cd-workflow-icon,
 .cd-page .cd-process-node span,
 .cd-page .cd-faq-number,

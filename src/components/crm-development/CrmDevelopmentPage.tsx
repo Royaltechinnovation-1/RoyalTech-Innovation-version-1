@@ -77,22 +77,6 @@ const serviceVisuals = {
   "crm-integration": <CrmIntegrationServiceVisual />,
 } as const;
 
-function Breadcrumbs() {
-  return (
-    <nav className="crm-breadcrumb" aria-label="Breadcrumb">
-      {/* <div className="crm-container">
-        <ol>
-          <li><Link href="/">Home</Link></li>
-          <li aria-hidden="true">/</li>
-          <li><Link href="/services">Services</Link></li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page">CRM Development</li>
-        </ol>
-      </div> */}
-    </nav>
-  );
-}
-
 function Hero() {
   return (
     <section className="crm-hero" id="top" aria-labelledby="crm-hero-title">
@@ -918,7 +902,6 @@ export default function CrmDevelopmentPage() {
   return (
     <div className={`crm-page ${inter.variable}`}>
       <ScrollReveal />
-      <Breadcrumbs />
       <Hero />
       <Introduction />
       <CoreServices />

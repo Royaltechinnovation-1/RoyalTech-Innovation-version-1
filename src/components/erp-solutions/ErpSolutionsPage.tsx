@@ -79,22 +79,6 @@ const serviceVisuals = {
   "supply-chain-management": <SupplyChainVisual />,
 } as const;
 
-function Breadcrumbs() {
-  return (
-    <nav className="erp-breadcrumb" aria-label="Breadcrumb">
-      {/* <div className="erp-container">
-        <ol>
-          <li><Link href="/">Home</Link></li>
-          <li aria-hidden="true">/</li>
-          <li><Link href="/services">Services</Link></li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page">ERP Solutions</li>
-        </ol>
-      </div> */}
-    </nav>
-  );
-}
-
 function Hero() {
   return (
     <section className="erp-hero" id="top" aria-labelledby="erp-hero-title">
@@ -933,7 +917,6 @@ export default function ErpSolutionsPage() {
   return (
     <div className={`erp-page ${inter.variable}`}>
       <ScrollReveal />
-      <Breadcrumbs />
       <Hero />
       <Introduction />
       <CoreServices />

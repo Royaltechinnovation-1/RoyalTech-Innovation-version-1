@@ -79,22 +79,6 @@ const serviceVisuals = {
   "course-management-systems": <CourseManagementVisual />,
 } as const;
 
-function Breadcrumbs() {
-  return (
-    <nav className="ms-breadcrumb" aria-label="Breadcrumb">
-      {/* <div className="ms-container">
-        <ol>
-          <li><Link href="/">Home</Link></li>
-          <li aria-hidden="true">/</li>
-          <li><Link href="/services">Services</Link></li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page">Management Systems</li>
-        </ol>
-      </div> */}
-    </nav>
-  );
-}
-
 function Hero() {
   return (
     <section className="ms-hero" id="top" aria-labelledby="ms-hero-title">
@@ -934,7 +918,6 @@ export default function ManagementSystemsPage() {
   return (
     <div className={`ms-page ${inter.variable}`}>
       <ScrollReveal />
-      <Breadcrumbs />
       <Hero />
       <Introduction />
       <CoreServices />

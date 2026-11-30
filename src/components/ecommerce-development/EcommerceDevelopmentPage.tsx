@@ -81,22 +81,6 @@ const serviceVisuals = {
   "payment-gateway-integration": <PaymentVisual />,
 } as const;
 
-function Breadcrumbs() {
-  return (
-    <nav className="ec-breadcrumb" aria-label="Breadcrumb">
-      {/* <div className="ec-container">
-        <ol>
-          <li><Link href="/">Home</Link></li>
-          <li aria-hidden="true">/</li>
-          <li><Link href="/services">Services</Link></li>
-          <li aria-hidden="true">/</li>
-          <li aria-current="page">E-commerce Development</li>
-        </ol>
-      </div> */}
-    </nav>
-  );
-}
-
 function Hero() {
   return (
     <section className="ec-hero" id="top" aria-labelledby="ec-hero-title">
@@ -930,7 +914,6 @@ export default function EcommerceDevelopmentPage() {
   return (
     <div className={`ec-page ${inter.variable}`}>
       <ScrollReveal />
-      <Breadcrumbs />
       <Hero />
       <Introduction />
       <CoreServices />

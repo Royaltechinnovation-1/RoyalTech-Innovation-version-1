@@ -17,18 +17,26 @@ const teamMembers = [
     name: "Mayank Royal",
     role: "Founder & Managing Director",
     image:
-      "https://res.cloudinary.com/ugqc5gb8/image/upload/v1794308829/WhatsApp_Image_2026-11-10_at_16.36.52.jpg",
+      "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796040359/WhatsApp_Image_2026-11-30_at_17.32.56.jpg",
     linkedin: "https://www.linkedin.com/in/mayank-royal-7b1626443/",
   },
   {
     id: 3,
+    name: "Muskan Gaur",
+    role: "Sr. Bussiness Development Manager",
+    image:
+      "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796039978/Polished_Professional_Portrait_with_Greenery-2.png",
+    linkedin: "https://www.linkedin.com/in/mayank-royal-7b1626443/",
+  },
+  {
+    id: 4,
     name: "Mathan Murugan",
-    role: "Senior UI/UX Developer",
+    role: "Sr. UI/UX Developer",
     image: "/team-mathan-design.jpg",
     linkedin: "https://www.linkedin.com/in/mathan-murugan-m8300917717/",
   },
   {
-    id: 4,
+    id: 5,
     name: "Vashnavi",
     role: "Human Resources",
     image:
@@ -36,7 +44,7 @@ const teamMembers = [
     linkedin: "https://www.linkedin.com/in/vashnavi/",
   },
   {
-    id: 5,
+    id: 6,
     name: "Aditi Mehra",
     role: "Full Stack Developer",
     image:
@@ -44,7 +52,7 @@ const teamMembers = [
     linkedin: "https://www.linkedin.com/in/aditimehra0298/",
   },
   {
-    id: 6,
+    id: 7,
     name: "Pankaj",
     role: "Frontend Developer",
     image:
@@ -52,16 +60,16 @@ const teamMembers = [
     linkedin: "https://www.linkedin.com/in/pankaj1915",
   },
   {
-    id: 7,
+    id: 8,
     name: "Majid Anwar",
     role: "Jr.Backend Developer",
     image:
-      "https://res.cloudinary.com/ugqc5gb8/image/upload/v1794400584/image.png",
+      "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796039137/majid.png",
     linkedin:
       "https://www.linkedin.com/in/majid-anwar-3b3a04325?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
-    id: 8,
+    id: 9,
     name: "Rohit Verma",
     role: "Jr.UI/UX Designer",
     image:
@@ -69,20 +77,12 @@ const teamMembers = [
     linkedin: "http://www.linkedin.com/in/rohit-verma-627939231",
   },
   {
-    id: 9,
+    id: 10,
     name: "Mohit Sankhyan",
     role: "Jr.Social Media Executive",
     image:
       "https://res.cloudinary.com/ugqc5gb8/image/upload/v1794400582/Increase_face_brightness_1e420f81.jpg",
     linkedin: "https://www.linkedin.com/in/tech-mohit/",
-  },
-  {
-    id: 10,
-    name: "Vanshika Kapoor",
-    role: "Jr.Full Stack Developer",
-    image:
-      "https://res.cloudinary.com/ugqc5gb8/image/upload/v1794400592/image_2.png",
-    linkedin: "https://www.linkedin.com/in/vanshika-k-332838278",
   },
   {
     id: 11,

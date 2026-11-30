@@ -1273,9 +1273,9 @@ function ProcessIcon({ kind }: { kind: string }) {
   return (
     <div className="sd-process-mini" aria-hidden="true">
       <span>{icons[kind] ?? <Layers3 size={15} />}</span>
+      {/* <i />
       <i />
-      <i />
-      <i />
+      <i /> */}
     </div>
   );
 }

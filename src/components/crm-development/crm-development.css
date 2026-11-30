@@ -481,7 +481,7 @@
   position: relative;
   z-index: 2;
   overflow: hidden;
-  padding: 26px 0 104px;
+  padding: 142px 0 104px;
   background: linear-gradient(180deg, #061729 0%, #08243e 65%, #092c4a 100%);
   color: #fff;
 }
@@ -4073,8 +4073,9 @@
     width: min(100% - 28px, 1190px);
   }
 
-  .crm-breadcrumb {
-    padding-top: 112px;
+  .crm-hero {
+    padding-top: 126px;
+    padding-bottom: 78px;
   }
 
   .crm-section {
@@ -4083,10 +4084,6 @@
 
   .crm-section-heading {
     margin-bottom: 34px;
-  }
-
-  .crm-hero {
-    padding-bottom: 78px;
   }
 
   .crm-hero h1 {

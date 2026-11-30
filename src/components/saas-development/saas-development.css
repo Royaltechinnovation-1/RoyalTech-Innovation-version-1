@@ -478,7 +478,7 @@
   position: relative;
   z-index: 2;
   overflow: hidden;
-  padding: 26px 0 104px;
+  padding: 142px 0 104px;
   background: linear-gradient(180deg, #061729 0%, #08243e 65%, #092c4a 100%);
   color: #fff;
 }
@@ -1333,10 +1333,10 @@
 
 .sd-intro-visual {
   padding: 16px;
-  border: 1px solid #d8e6ef;
+  /* border: 1px solid #d8e6ef;
   border-radius: 24px;
   background: linear-gradient(145deg, #fff, #eaf3f8);
-  box-shadow: var(--sd-shadow);
+  box-shadow: var(--sd-shadow); */
 }
 
 .sd-intro-top,
@@ -4063,8 +4063,9 @@
     width: min(100% - 28px, 1190px);
   }
 
-  .sd-breadcrumb {
-    padding-top: 112px;
+  .sd-hero {
+    padding-top: 126px;
+    padding-bottom: 78px;
   }
 
   .sd-section {
@@ -4073,10 +4074,6 @@
 
   .sd-section-heading {
     margin-bottom: 34px;
-  }
-
-  .sd-hero {
-    padding-bottom: 78px;
   }
 
   .sd-hero h1 {
@@ -5420,7 +5417,7 @@
 }
 
 .sd-page .sd-section-foot-cta,
-.sd-page .sd-intro-points,
+/* .sd-page .sd-intro-points, */
 .sd-page .sd-tabs,
 .sd-page .sd-tab-list,
 .sd-page .sd-feature-metric,
@@ -5439,17 +5436,17 @@
 .sd-page .sd-window,
 .sd-page .sd-window-bar,
 .sd-page .sd-service-block,
-.sd-page .sd-service-visual,
-.sd-page .sd-feature-panel,
+/* .sd-page .sd-service-visual, */
+/* .sd-page .sd-feature-panel, */
 .sd-page .sd-feature-visual-wrap,
-.sd-page .sd-feature-visual,
-.sd-page .sd-feature-flow,
-.sd-page .sd-feature-node,
-.sd-page .sd-model-panel,
+/* .sd-page .sd-feature-visual, */
+/* .sd-page .sd-feature-flow, */
+/* .sd-page .sd-feature-node, */
+/* .sd-page .sd-model-panel, */
 .sd-page .sd-model-visual,
-.sd-page .sd-analytics-layout > div,
+/* .sd-page .sd-analytics-layout > div, */
 .sd-page .sd-ux-layout > div,
-.sd-page .sd-integrations-layout > div,
+/* .sd-page .sd-integrations-layout > div, */
 .sd-page .sd-industries-visual,
 .sd-page .sd-industries-side,
 .sd-page .sd-why-visual,
@@ -5464,7 +5461,7 @@
 .sd-page .sd-after-grid,
 .sd-page .sd-before-console,
 .sd-page .sd-cta-window,
-.sd-page .sd-intro-visual-wrap,
+/* .sd-page .sd-intro-visual-wrap, */
 .sd-page .sd-why-visual-wrap,
 .sd-page .sd-hero-visual,
 .sd-page .sd-hero-window,
@@ -5473,17 +5470,17 @@
 .sd-page .sd-app-services,
 .sd-page .sd-app-main,
 .sd-page .sd-app-chart,
-.sd-page .sd-custom-shell,
+/* .sd-page .sd-custom-shell, */
 .sd-page .sd-custom-window,
 .sd-page .sd-product-window,
 .sd-page .sd-subscription-window,
-.sd-page .sd-tenant-dashboard,
+/* .sd-page .sd-tenant-dashboard, */
 .sd-page .sd-tenant-column,
-.sd-page .sd-integration-dashboard,
+/* .sd-page .sd-integration-dashboard, */
 .sd-page .sd-integration-hub,
-.sd-page .sd-integration-ring,
+/* .sd-page .sd-integration-ring, */
 .sd-page .sd-architecture-node,
-.sd-page .sd-architecture-panels,
+/* .sd-page .sd-architecture-panels, */
 .sd-page .sd-intro-window,
 .sd-page .sd-intro-metrics,
 .sd-page .sd-intro-environments,
@@ -5492,13 +5489,13 @@
 .sd-page .sd-why-stack,
 .sd-page .sd-why-status,
 .sd-page .sd-why-deploy,
-.sd-page .sd-ux-journey,
+/* .sd-page .sd-ux-journey, */
 .sd-page .sd-ux-step,
-.sd-page .sd-process-mini,
+/* .sd-page .sd-process-mini, */
 .sd-page .sd-workflow-mini,
 .sd-page .sd-plan-grid,
 .sd-page .sd-model-grid,
-.sd-page .sd-metric-grid,
+/* .sd-page .sd-metric-grid, */
 .sd-page .sd-role-grid,
 .sd-page .sd-prototype-card,
 .sd-page .sd-revenue-card,
@@ -5638,7 +5635,7 @@
 .sd-page .sd-security-list li svg,
 .sd-page .sd-security-copy .sd-security-highlight svg,
 .sd-page .sd-faq-help-icon,
-.sd-page .sd-feature-icon,
+/* .sd-page .sd-feature-icon, */
 .sd-page .sd-flow-arrow,
 .sd-page .sd-feature-arrow,
 .sd-page .sd-ux-arrow,

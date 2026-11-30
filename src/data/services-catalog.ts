@@ -28,7 +28,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "Web Development",
     icon: "globe",
-    image: "/service-web.jpg",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796034964/web_dev.jpg",
     shortDesc:
       "High-speed, SEO-engineered web applications and enterprise portals built with modern reactive architectures.",
     fullDesc:
@@ -55,7 +55,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "Mobile App Development",
     icon: "mobile-screen-button",
-    image: "/service-app.jpg",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796035512/Laundry_App_Development_Company_in_Dubai_UAE.jpg",
     shortDesc:
       "Native and cross-platform iOS & Android applications crafted for intuitive engagement and offline reliability.",
     fullDesc:
@@ -95,7 +95,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "UI/UX & Product Design",
     icon: "pen-nib",
-    image: "/service-uiux.jpg",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796035562/Counselling_and_Coaching_Marketing_Case_Study_____.jpg",
     shortDesc:
       "Research-backed user interfaces, interactive prototypes, and cohesive design systems that convert.",
     fullDesc:
@@ -141,7 +141,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "Digital Marketing",
     icon: "bullhorn",
-    image: "/service-marketing.jpg",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796035734/Google_AI_Max___optimisez_vos_campagnes_Google_Ads_avec_l_IA.jpg",
     shortDesc:
       "Data-driven SEO, performance acquisition, and conversion funnels engineered for measurable pipeline ROI.",
     fullDesc:
@@ -167,7 +167,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "IT Consulting",
     icon: "compass-drafting",
-    image: "/svc-graphic-it.png",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796035787/Top_Trends_in_IT_Consulting_You_Need_to_Know_in_2024.jpg",
     shortDesc:
       "Strategic technology roadmaps, security audits, and digital transformation leadership from senior architects.",
     fullDesc:
@@ -192,7 +192,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "Business Automation",
     icon: "gears",
-    image: "/svc-graphic-web.png",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796035831/Workflow_Automation_Simplifying_Business_OperatB8%8F.jpg",
     shortDesc:
       "Eliminate repetitive manual processes across finance, HR, and operations with automated digital pipelines.",
     fullDesc:

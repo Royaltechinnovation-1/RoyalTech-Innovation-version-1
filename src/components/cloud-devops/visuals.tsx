@@ -1506,9 +1506,7 @@ export function ProcessMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="cd-process-mini" aria-hidden="true">
       <span>{icons[kind] ?? <Layers3 size={15} />}</span>
-      <i />
-      <i />
-      <i />
+      
     </div>
   );
 }

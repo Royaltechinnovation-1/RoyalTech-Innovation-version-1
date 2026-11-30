@@ -851,11 +851,11 @@ export function WorkflowMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="crm-workflow-mini" aria-hidden="true">
       <span>{icons[kind] ?? <Layers3 size={17} />}</span>
-      <div>
+      {/* <div>
         <i />
         <i />
         <i />
-      </div>
+      </div> */}
     </div>
   );
 }
@@ -1168,10 +1168,10 @@ export function ProcessMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="crm-process-mini" aria-hidden="true">
       <span>{icons[kind] ?? <Layers3 size={17} />}</span>
-      <div>
+      {/* <div>
         <i />
         <i />
-      </div>
+      </div> */}
     </div>
   );
 }
