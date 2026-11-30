@@ -746,8 +746,10 @@ export default function RoyalTechHome() {
                 <a
                   href={`tel:${phone.replace(/\s/g, "")}`}
                   className="pill pill-ghost"
+                  aria-label={`Call now: ${phone}`}
+                  title={phone}
                 >
-                  {phone}
+                  Call Now
                 </a>
               </div>
             </div>

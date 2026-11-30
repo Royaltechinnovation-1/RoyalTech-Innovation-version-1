@@ -9,6 +9,7 @@ import {
   CAPABILITY_DOMAINS,
   CAPABILITY_PIPELINE,
   CONFIG_LAYERS,
+  CONTACT,
   CONTROL_LAYERS,
   CUSTOM_ITEMS,
   FAQS,
@@ -1486,6 +1487,14 @@ function FinalCta() {
               >
                 Talk to Our AI Experts
               </Lead>
+              <a
+                href={CONTACT.phoneHref}
+                className="ab-btn ab-btn--outline ab-btn--lg"
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
             </div>
           </div>
           <figure className="ab-final-avatar">

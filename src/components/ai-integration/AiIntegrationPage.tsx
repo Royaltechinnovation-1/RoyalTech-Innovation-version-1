@@ -14,6 +14,7 @@ import {
   BUSINESS_NODES,
   CAPABILITIES,
   CAPABILITY_FLOW,
+  CONTACT,
   CONTROL_LAYERS,
   FAQS,
   HERO_LEAD,
@@ -1142,6 +1143,14 @@ function FinalCta() {
               >
                 Discuss Your Technical Requirements
               </Lead>
+              <a
+                href={CONTACT.phoneHref}
+                className="ix-btn ix-btn--outline ix-btn--lg"
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
             </div>
           </div>
           <figure className="ix-final-avatar">

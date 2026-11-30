@@ -1922,8 +1922,10 @@ export const platform = createPortal({
             <a
               href="tel:+918679016505"
               className="tw:flex tw:items-center tw:gap-2 tw:font-medium tw:text-cyanGlow tw:hover:text-white"
+              aria-label="Call now: +91 86790 16505"
+              title="+91 86790 16505"
             >
-              <FaPhone aria-hidden="true" /> +91 86790 16505
+              <FaPhone aria-hidden="true" /> Call Now
             </a>
             <a
               href="mailto:info@royaltechinnovation.co.in"

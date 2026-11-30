@@ -109,7 +109,7 @@ const serviceColumns: ServiceColumn[] = [
     title: "AI Services",
     items: [
       {
-        href: "/services#ai-chatbots",
+        href: "/services/ai-chatbots-virtual-assistants",
         label: "AI Chatbots & Virtual Assistants",
         // subItems: [
         //   "Website Chatbots",
@@ -120,7 +120,7 @@ const serviceColumns: ServiceColumn[] = [
         // ],
       },
       {
-        href: "/services#ai-agents",
+        href: "/services/ai-agents-workflow-automation",
         label: "Agents & Workflow Automation",
         // subItems: [
         //   "Custom AI Agents",
@@ -131,7 +131,7 @@ const serviceColumns: ServiceColumn[] = [
         // ],
       },
       {
-        href: "/services#generative-ai",
+        href: "/services/generative-ai-solutions",
         label: "Generative AI Solutions",
         // subItems: [
         //   "AI Content Generation",
@@ -142,7 +142,7 @@ const serviceColumns: ServiceColumn[] = [
         // ],
       },
       {
-        href: "/services#ai-integration",
+        href: "/services/ai-integration-api-solutions",
         label: "AI Integration & API Solutions",
         // subItems: [
         //   "AI Model Integration",
@@ -153,7 +153,7 @@ const serviceColumns: ServiceColumn[] = [
         // ],
       },
       {
-        href: "/services#ml-predictive",
+        href: "/services/machine-learning-predictive-analytics",
         label: "Machine Learning & Predictive Analytics",
         // subItems: [
         //   "Predictive Analytics",
@@ -164,7 +164,7 @@ const serviceColumns: ServiceColumn[] = [
         // ],
       },
       {
-        href: "/services#ai-bi",
+        href: "/services/ai-powered-business-intelligence",
         label: "AI-Powered Business Intelligence",
         // subItems: [
         //   "AI Data Analytics",
@@ -323,7 +323,7 @@ const searchPages: { href: string; title: string; keywords: string }[] = [
     keywords: "erp inventory hr finance supply chain management",
   },
   {
-    href: "/services#ecommerce-mgmt",
+    href: "/services/ecommerce-development",
     title: "E-commerce Management",
     keywords: "ecommerce management store inventory orders fulfillment",
   },

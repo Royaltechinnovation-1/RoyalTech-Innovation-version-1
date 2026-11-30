@@ -614,7 +614,13 @@ export function FinalCta() {
               <ul>
                 <li>
                   <FaPhone aria-hidden="true" />
-                  <a href={CONTACT.phoneHref}>{CONTACT.phone}</a>
+                  <a
+                    href={CONTACT.phoneHref}
+                    aria-label={`Call now: ${CONTACT.phone}`}
+                    title={CONTACT.phone}
+                  >
+                    Call Now
+                  </a>
                 </li>
                 <li>
                   <FaEnvelope aria-hidden="true" />

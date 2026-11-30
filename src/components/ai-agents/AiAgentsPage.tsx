@@ -10,6 +10,7 @@ import {
   ARCH_LAYERS,
   CAPABILITIES,
   CAPABILITY_PIPELINE,
+  CONTACT,
   CONTROL_LAYERS,
   FAQS,
   HERO_LEAD,
@@ -1006,6 +1007,14 @@ function FinalCta() {
               >
                 Discuss Your AI Requirements
               </Lead>
+              <a
+                href={CONTACT.phoneHref}
+                className="ag-btn ag-btn--outline ag-btn--lg"
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
             </div>
           </div>
           <figure className="ag-final-avatar">

@@ -392,9 +392,14 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a className="footer-pill" href="tel:+918679016505">
+                <a
+                  className="footer-pill"
+                  href="tel:+918679016505"
+                  aria-label="Call now: +91 86790 16505"
+                  title="+91 86790 16505"
+                >
                   {icons.phone}
-                  +91 86790 16505
+                  Call Now
                 </a>
               </li>
             </ul>

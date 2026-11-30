@@ -361,7 +361,7 @@ export function Services() {
                   <Link href="/services/mobile-app-development">
                     mobile app development
                   </Link>{" "}
-                  or <Link href="/services#erp-dev">ERP solutions</Link> if you
+                  or <Link href="/services/erp-solutions">ERP solutions</Link> if you
                   choose to build.
                 </p>
                 <ServiceCta s={s3} />
@@ -402,7 +402,7 @@ export function Services() {
                 <p className="ic-note">
                   Searching for IT infrastructure consulting in Mohali? Our
                   local team plans{" "}
-                  <Link href="/services#cloud-devops">
+                  <Link href="/services/cloud-devops">
                     cloud and technology services
                   </Link>{" "}
                   around how your business actually operates.

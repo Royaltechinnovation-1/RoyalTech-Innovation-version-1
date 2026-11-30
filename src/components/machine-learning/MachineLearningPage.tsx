@@ -9,6 +9,7 @@ import {
   BI_ITEMS,
   CAPABILITIES,
   CAPABILITY_FLOW,
+  CONTACT,
   CUSTOMER_ITEMS,
   DIFFERENCES,
   FAQS,
@@ -1426,6 +1427,14 @@ function FinalCta() {
               >
                 Discuss Your Data Requirements
               </Lead>
+              <a
+                href={CONTACT.phoneHref}
+                className="mx-btn mx-btn--outline mx-btn--lg"
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
             </div>
           </div>
           <figure className="mx-final-avatar">

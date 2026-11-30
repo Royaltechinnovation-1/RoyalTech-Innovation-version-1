@@ -732,7 +732,7 @@ export const relatedLinks = [
   {
     label: "ERP Solutions",
     note: "Operational systems for inventory, finance and workflows.",
-    href: "/services#erp-dev",
+    href: "/services/erp-solutions",
   },
   {
     label: "UI/UX Design",
@@ -747,12 +747,12 @@ export const relatedLinks = [
   {
     label: "AI Integration & API Solutions",
     note: "Connected services and intelligent application features.",
-    href: "/services#ai-integration",
+    href: "/services/ai-integration-api-solutions",
   },
   {
     label: "AI Agents & Workflow Automation",
     note: "Automation around orders, support and operations.",
-    href: "/services#ai-agents",
+    href: "/services/ai-agents-workflow-automation",
   },
   {
     label: "IT Consulting",

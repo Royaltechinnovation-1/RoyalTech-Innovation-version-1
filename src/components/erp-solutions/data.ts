@@ -740,22 +740,22 @@ export const relatedLinks = [
     note: "ERP access and business tools for mobile teams",
   },
   {
-    href: "/services#ai-agents",
+    href: "/services/ai-agents-workflow-automation",
     label: "AI Agents & Workflow Automation",
     note: "Automated business processes and operational tasks",
   },
   {
-    href: "/services#ai-chatbots",
+    href: "/services/ai-chatbots-virtual-assistants",
     label: "AI Chatbots & Virtual Assistants",
     note: "Internal support and business assistance",
   },
   {
-    href: "/services#ai-integration",
+    href: "/services/ai-integration-api-solutions",
     label: "AI Integration & API Solutions",
     note: "Connected business services and enterprise APIs",
   },
   {
-    href: "/services#ai-bi",
+    href: "/services/ai-powered-business-intelligence",
     label: "AI-Powered Business Intelligence",
     note: "Business dashboards, reporting and operational insights",
   },

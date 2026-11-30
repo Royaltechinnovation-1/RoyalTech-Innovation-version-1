@@ -723,17 +723,17 @@ export const relatedLinks = [
     note: "Learning interfaces and portal design",
   },
   {
-    href: "/services#ai-chatbots",
+    href: "/services/ai-chatbots-virtual-assistants",
     label: "AI Chatbots & Virtual Assistants",
     note: "Student support and enquiry assistance",
   },
   {
-    href: "/services#ai-integration",
+    href: "/services/ai-integration-api-solutions",
     label: "AI Integration & API Solutions",
     note: "Connected education services and data",
   },
   {
-    href: "/services#ai-agents",
+    href: "/services/ai-agents-workflow-automation",
     label: "AI Agents & Workflow Automation",
     note: "Administrative and learning workflows",
   },

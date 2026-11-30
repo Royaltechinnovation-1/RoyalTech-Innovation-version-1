@@ -1701,7 +1701,13 @@ function FinalCta() {
             </div>
             <div className="cs-final-meta">
               <span>RoyalTech Innovation · Mohali · Chandigarh · Punjab</span>
-              <a href={CONTACT.phoneHref}>{CONTACT.phone}</a>
+              <a
+                href={CONTACT.phoneHref}
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
               <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
             </div>
           </div>

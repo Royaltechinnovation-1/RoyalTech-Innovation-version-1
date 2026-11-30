@@ -12,3 +12,10 @@ content area and the footer, keeping their SEO metadata. The content still lives
 
 To restore a page: copy `service-detail/` back to `src/components/`, `service-detail.css`
 back to `src/styles/`, and the page file back into `src/app/services/<slug>/`.
+
+## digital-marketing-component/
+
+`src/components/digital-marketing/` (DigitalMarketingPage, client, visuals). Nothing imported it:
+the live page at `src/app/services/digital-marketing/` renders `dm-landing/MkPage`. Its
+`./Sections` file was missing, which broke the production build. Excluded from tsconfig so it
+does not block type checks.

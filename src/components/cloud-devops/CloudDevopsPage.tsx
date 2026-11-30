@@ -880,13 +880,13 @@ function RelatedServices() {
           ))}
         </div>
         <div className="cd-related-extra">
-          <Link href="/services#ai-integration">
+          <Link href="/services/ai-integration-api-solutions">
             AI Integration &amp; API Solutions
           </Link>
-          <Link href="/services#ai-agents">
+          <Link href="/services/ai-agents-workflow-automation">
             AI Agents &amp; Workflow Automation
           </Link>
-          <Link href="/services#erp-dev">ERP Solutions</Link>
+          <Link href="/services/erp-solutions">ERP Solutions</Link>
           <Link href="/services/ecommerce-development">
             E-commerce Development
           </Link>
@@ -937,7 +937,13 @@ function FinalCta() {
             </PrimaryCta>
           </div>
           <div className="cd-final-contact">
-            <a href="tel:+918679016505">+91 86790 16505</a>
+            <a
+              href="tel:+918679016505"
+              aria-label="Call now: +91 86790 16505"
+              title="+91 86790 16505"
+            >
+              Call Now
+            </a>
             <a href="mailto:info@royaltechinnovation.co.in">
               info@royaltechinnovation.co.in
             </a>

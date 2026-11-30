@@ -403,7 +403,7 @@ export function EcosystemSection() {
               requirements rather than unnecessary complexity. Our IT solutions
               consulting covers everything from{" "}
               <Link href="/services/crm">CRM</Link> and{" "}
-              <Link href="/services#erp-dev">ERP</Link> planning to{" "}
+              <Link href="/services/erp-solutions">ERP</Link> planning to{" "}
               <Link href="/services/website-development">websites</Link> and{" "}
               <Link href="/services/mobile-app-development">mobile apps</Link>.
             </p>
@@ -746,7 +746,13 @@ export function FinalCta() {
               <ul>
                 <li>
                   <FaPhone aria-hidden="true" />
-                  <a href={CONTACT.phoneHref}>{CONTACT.phone}</a>
+                  <a
+                    href={CONTACT.phoneHref}
+                    aria-label={`Call now: ${CONTACT.phone}`}
+                    title={CONTACT.phone}
+                  >
+                    Call Now
+                  </a>
                 </li>
                 <li>
                   <FaEnvelope aria-hidden="true" />

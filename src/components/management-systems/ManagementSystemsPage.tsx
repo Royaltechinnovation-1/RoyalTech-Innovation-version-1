@@ -909,7 +909,13 @@ function FinalCta() {
             </PrimaryCta>
           </div>
           <div className="ms-final-contact">
-            <a href="tel:+918679016505">+91 86790 16505</a>
+            <a
+              href="tel:+918679016505"
+              aria-label="Call now: +91 86790 16505"
+              title="+91 86790 16505"
+            >
+              Call Now
+            </a>
             <a href="mailto:info@royaltechinnovation.co.in">
               info@royaltechinnovation.co.in
             </a>

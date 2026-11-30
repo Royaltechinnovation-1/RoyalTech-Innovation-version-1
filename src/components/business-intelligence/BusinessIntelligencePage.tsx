@@ -8,6 +8,7 @@ import { useFormModal } from "@/components/FormModal";
 import {
   CAPABILITIES,
   CAPABILITY_FLOW,
+  CONTACT,
   DASHBOARD_TYPES,
   FAQS,
   HERO_LEAD,
@@ -925,6 +926,14 @@ function FinalCta() {
               >
                 Discuss Your Business Requirements
               </Lead>
+              <a
+                href={CONTACT.phoneHref}
+                className="bx-btn bx-btn--outline bx-btn--lg"
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
             </div>
           </div>
           <figure className="bx-final-figure">

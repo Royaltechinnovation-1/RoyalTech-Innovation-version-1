@@ -741,22 +741,22 @@ export const relatedLinks = [
     note: "CRM access and customer tools for mobile teams",
   },
   {
-    href: "/services#ai-agents",
+    href: "/services/ai-agents-workflow-automation",
     label: "AI Agents & Workflow Automation",
     note: "Automated customer tasks and operational processes",
   },
   {
-    href: "/services#ai-chatbots",
+    href: "/services/ai-chatbots-virtual-assistants",
     label: "AI Chatbots & Virtual Assistants",
     note: "Website enquiry handling and customer assistance",
   },
   {
-    href: "/services#ai-integration",
+    href: "/services/ai-integration-api-solutions",
     label: "AI Integration & API Solutions",
     note: "Connected business services and application APIs",
   },
   {
-    href: "/services#ai-bi",
+    href: "/services/ai-powered-business-intelligence",
     label: "AI-Powered Business Intelligence",
     note: "CRM dashboards, reporting and business insights",
   },

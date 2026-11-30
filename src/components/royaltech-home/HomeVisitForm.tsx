@@ -39,8 +39,13 @@ export default function VisitForm({
         <a href={`mailto:${email}`} className="pill pill-accent">
           Email us
         </a>
-        <a href={`tel:${phone.replace(/\s/g, "")}`} className="pill pill-ghost">
-          {phone}
+        <a
+          href={`tel:${phone.replace(/\s/g, "")}`}
+          className="pill pill-ghost"
+          aria-label={`Call now: ${phone}`}
+          title={phone}
+        >
+          Call Now
         </a>
       </div>
 

@@ -10,6 +10,7 @@ import {
   APP_MODULES,
   CAPABILITIES,
   CAPABILITY_FLOW,
+  CONTACT,
   CREATIVE_ITEMS,
   DOCUMENT_ITEMS,
   FAQS,
@@ -883,6 +884,14 @@ function FinalCta() {
               >
                 Discuss Your Generative AI Idea
               </Lead>
+              <a
+                href={CONTACT.phoneHref}
+                className="gx-btn gx-btn--outline gx-btn--lg"
+                aria-label={`Call now: ${CONTACT.phone}`}
+                title={CONTACT.phone}
+              >
+                Call Now
+              </a>
             </div>
           </div>
           <figure className="gx-final-avatar">
