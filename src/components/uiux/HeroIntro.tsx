@@ -16,7 +16,7 @@ export function Hero() {
       <div className="ux-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1600/v1795782000/Gemini_Generated_Image_4unj54unj54unj54.png"
-          alt=""
+          alt="UI UX design hero background"
           fill
           priority
           unoptimized

@@ -329,8 +329,8 @@ export function ServiceDashboard() {
               </ul>
               <p className="ma-note">
                 {s.local} See also our{" "}
-                <Link href="/services/crm">CRM solutions</Link> and{" "}
-                <Link href="/services/software-development">
+                <Link href="/services/crm-development">CRM solutions</Link> and{" "}
+                <Link href="/services/custom-software-development">
                   custom software development
                 </Link>
                 .

@@ -20,6 +20,25 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/services/software-development",
+        destination: "/services/custom-software-development",
+        permanent: true,
+      },
+      {
+        source: "/services/crm",
+        destination: "/services/crm-development",
+        permanent: true,
+      },
+      {
+        source: "/crm",
+        destination: "/services/crm-development",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -20,7 +20,7 @@ export function Hero() {
       <div className="mk-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1600/v1795779975/Gemini_Generated_Image_2t3yuz2t3yuz2t3y.png"
-          alt=""
+          alt="Digital marketing strategy background for RoyalTech Innovation"
           fill
           priority
           unoptimized
@@ -185,7 +185,7 @@ function StripArt({ id }: { id: MarketingServiceId }) {
       <span className="mk-sa mk-sa--photo" aria-hidden="true">
         <Image
           src={photo}
-          alt=""
+          alt={`${id} digital marketing service illustration`}
           fill
           unoptimized
           sizes="(min-width: 640px) 24vw, 90vw"

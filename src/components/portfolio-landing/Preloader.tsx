@@ -137,7 +137,7 @@ export default function Preloader() {
         <img
           ref={logoRef}
           src="/portfolio/brand/royaltech-logo.png"
-          alt=""
+          alt="RoyalTech Innovation"
           className="h-28 w-auto animate-pulse select-none md:h-36"
           draggable={false}
         />

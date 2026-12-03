@@ -422,7 +422,7 @@ function Hero() {
       <div className="ab-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1920/v1796021600/Futuristic_AI_Assistant_in_Modern_Office.png"
-          alt=""
+          alt="AI chatbot and virtual assistant visual"
           fill
           priority
           unoptimized

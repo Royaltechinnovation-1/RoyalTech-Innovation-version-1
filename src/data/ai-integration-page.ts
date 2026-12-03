@@ -83,7 +83,7 @@ export const RELATED_LINKS = [
   { href: "/services/website-development", label: "website development" },
   { href: "/services/mobile-app-development", label: "mobile app development" },
   { href: "/services/it-consulting", label: "IT consulting" },
-  { href: "/services/crm", label: "CRM solutions" },
+  { href: "/services/crm-development", label: "CRM solutions" },
 ];
 
 export type IntegrationService = {

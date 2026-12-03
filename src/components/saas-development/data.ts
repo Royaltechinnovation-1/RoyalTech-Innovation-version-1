@@ -742,7 +742,7 @@ export const relatedLinks = [
   {
     label: "Custom Software Development",
     note: "Tailored business software beyond off-the-shelf applications.",
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
   },
   {
     label: "Website Development",

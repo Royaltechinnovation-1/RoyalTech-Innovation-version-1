@@ -16,7 +16,10 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Our Development Process & Tech Methodology | RoyalTech Innovation",
+  title: {
+    absolute:
+      "Our Development Process & Tech Methodology | RoyalTech Innovation",
+  },
 
   description:
     "Learn how RoyalTech Innovation builds custom software. Explore our 4-step agile development process from discovery and UI/UX design to deployment and support.",

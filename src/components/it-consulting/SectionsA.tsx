@@ -74,7 +74,7 @@ export function Hero() {
       <div className="ic-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1600/v1795778943/Gemini_Generated_Image_bi94mobi94mobi94.png"
-          alt=""
+          alt="IT consulting strategy and digital transformation visual"
           fill
           priority
           unoptimized
@@ -186,7 +186,7 @@ export function Intro() {
                 website development
               </Link>{" "}
               and{" "}
-              <Link href="/services/software-development">
+              <Link href="/services/custom-software-development">
                 custom software development
               </Link>{" "}
               when a recommendation is ready to be built.
@@ -278,7 +278,7 @@ export function Services() {
                   This IT strategy consulting feeds directly into the{" "}
                   <a href="#technology-roadmap">technology roadmap</a> and,
                   where needed, our{" "}
-                  <Link href="/services/software-development">
+                  <Link href="/services/custom-software-development">
                     custom software development
                   </Link>{" "}
                   team.
@@ -332,7 +332,7 @@ export function Services() {
             <Link href="/services#business-automation">
               business automation
             </Link>{" "}
-            and <Link href="/services/crm">CRM solutions</Link> delivery.
+            and <Link href="/services/crm-development">CRM solutions</Link> delivery.
           </p>
         </div>
       </article>
@@ -449,7 +449,7 @@ export function Services() {
               <Link href="/services#business-automation">
                 business automation
               </Link>{" "}
-              and the <Link href="/services/crm">CRM</Link> you already use.
+              and the <Link href="/services/crm-development">CRM</Link> you already use.
             </p>
             <ServiceCta s={s5} />
           </div>

@@ -717,7 +717,7 @@ export const relatedLinks = [
   {
     label: "Custom Software Development",
     note: "Business applications built around operational needs.",
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
   },
   {
     label: "Mobile App Development",

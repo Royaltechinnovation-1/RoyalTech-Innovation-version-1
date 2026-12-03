@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import "@/styles/home-theme.css";
 
 export const metadata: Metadata = {
-  title: "Careers | Join RoyalTech Innovation in Mohali",
+  title: { absolute: "Careers | Join RoyalTech Innovation in Mohali" },
   description:
     "Explore open roles at RoyalTech Innovation — full stack, front-end, backend, mobile, UI/UX, and digital marketing careers in Mohali / remote.",
   alternates: { canonical: "/careers" },

@@ -58,7 +58,7 @@ export const RELATED_LINKS = [
   { href: "/services/website-development", label: "website development" },
   { href: "/services/mobile-app-development", label: "mobile app development" },
   { href: "/services/ui-ux-design", label: "UI/UX design" },
-  { href: "/services/crm", label: "CRM software" },
+  { href: "/services/crm-development", label: "CRM software" },
   {
     href: "/services/ai-powered-business-intelligence",
     label: "business intelligence dashboards",

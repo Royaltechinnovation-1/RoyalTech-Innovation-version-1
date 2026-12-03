@@ -341,7 +341,7 @@ export default function ProcessPageContent() {
         <div className="opx-hero-bg" aria-hidden="true">
           <Image
             src="/process/process-hero-new.jpg"
-            alt=""
+            alt="RoyalTech Innovation software development process hero"
             fill
             priority
             sizes="100vw"
@@ -532,7 +532,7 @@ export default function ProcessPageContent() {
                   >
                     <Image
                       src={item.image}
-                      alt={isCopy ? "" : item.alt}
+                      alt={item.alt}
                       fill
                       sizes="(max-width: 640px) 70vw, 304px"
                     />

@@ -234,7 +234,7 @@ function Hero() {
       <div className="ix-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1920/v1796023229/Futuristic_AI_Integration_Office_Hologram_1.png"
-          alt=""
+          alt="AI integration and API solutions visual"
           fill
           priority
           unoptimized

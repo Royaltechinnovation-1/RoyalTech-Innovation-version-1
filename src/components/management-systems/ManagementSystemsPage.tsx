@@ -193,7 +193,7 @@ function Introduction() {
             </PrimaryCta>
             <PrimaryCta
               variant="quiet"
-              href="/services/software-development"
+              href="/services/custom-software-development"
               source="management-intro-software"
             >
               Explore Custom Software

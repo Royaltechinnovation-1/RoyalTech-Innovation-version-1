@@ -132,7 +132,7 @@ function Hero() {
       <div className="bx-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1600/v1795784764/Futuristic_Blue_Analytics_Presentation.png"
-          alt=""
+          alt="AI business intelligence dashboard visual"
           fill
           priority
           unoptimized

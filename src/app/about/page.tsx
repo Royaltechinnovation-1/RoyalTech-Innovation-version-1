@@ -19,7 +19,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   // title: "About Us | IT Company in Mohali",
-  title: "RoyalTech Innovation | About Our IT Company & Technology Experts",
+  title: {
+    absolute:
+      "RoyalTech Innovation | About Our IT Company & Technology Experts",
+  },
   description:
     // "Meet RoyalTech Innovation — an IT solutions company and digital transformation partner in Mohali delivering practical technology for startups, SMEs, and enterprises.",
     "RoyalTech Innovation is a forward-thinking IT solutions and digital services company. We help businesses scale through custom software development, web applications, mobile apps, and strategic IT consulting.",

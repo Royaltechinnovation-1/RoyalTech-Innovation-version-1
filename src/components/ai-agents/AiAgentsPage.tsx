@@ -113,7 +113,7 @@ function Hero() {
       <div className="ag-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1920/v1796020023/Gemini_Generated_Image_jkkqhvjkkqhvjkkq_1.png"
-          alt=""
+          alt="AI agents and workflow automation visual"
           fill
           priority
           unoptimized

@@ -85,7 +85,7 @@ export default function VideoBackground() {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/portfolio/video/poster.jpg"
-        alt=""
+        alt="RoyalTech Innovation portfolio cinematic background"
         className="fixed inset-0 h-full w-full object-cover"
         fetchPriority="high"
         decoding="async"

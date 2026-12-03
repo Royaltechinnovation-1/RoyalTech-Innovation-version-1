@@ -703,7 +703,7 @@ export const relatedLinks = [
     note: "Student and instructor mobile applications",
   },
   {
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
     label: "Custom Software Development",
     note: "Tailored business and education applications",
   },

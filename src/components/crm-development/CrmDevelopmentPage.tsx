@@ -203,7 +203,7 @@ function Introduction() {
             </PrimaryCta>
             <PrimaryCta
               variant="quiet"
-              href="/services/software-development"
+              href="/services/custom-software-development"
               source="crm-intro-software"
             >
               Explore Custom Software
@@ -830,7 +830,7 @@ function RelatedServices() {
           <Link href="/services/ecommerce-development">
             Ecommerce Development
           </Link>
-          <Link href="/services/software-development">
+          <Link href="/services/custom-software-development">
             Custom Software Development
           </Link>
           <Link href="/services/it-consulting">IT Consulting</Link>

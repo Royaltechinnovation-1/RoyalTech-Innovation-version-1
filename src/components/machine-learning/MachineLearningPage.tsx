@@ -377,7 +377,7 @@ function Hero() {
       <div className="mx-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1600/v1795788547/Gemini_Generated_Image_l5vgbml5vgbml5vg.png"
-          alt=""
+          alt="Machine learning and predictive analytics visual"
           fill
           priority
           unoptimized

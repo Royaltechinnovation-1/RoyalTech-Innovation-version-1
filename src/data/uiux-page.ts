@@ -721,10 +721,10 @@ export const RELATED_LINKS = [
   { href: "/services/website-development", label: "Website Development" },
   { href: "/services/mobile-app-development", label: "Mobile App Development" },
   {
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
     label: "Custom Software Development",
   },
-  { href: "/services/crm", label: "CRM Solutions" },
+  { href: "/services/crm-development", label: "CRM Solutions" },
   { href: "/services/digital-marketing", label: "Digital Marketing & SEO" },
   { href: "/services/it-consulting", label: "IT Consulting" },
 ];

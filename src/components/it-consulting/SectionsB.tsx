@@ -402,7 +402,7 @@ export function EcosystemSection() {
               integrations, and infrastructure based on their actual
               requirements rather than unnecessary complexity. Our IT solutions
               consulting covers everything from{" "}
-              <Link href="/services/crm">CRM</Link> and{" "}
+              <Link href="/services/crm-development">CRM</Link> and{" "}
               <Link href="/services/erp-solutions">ERP</Link> planning to{" "}
               <Link href="/services/website-development">websites</Link> and{" "}
               <Link href="/services/mobile-app-development">mobile apps</Link>.

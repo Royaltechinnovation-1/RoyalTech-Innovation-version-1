@@ -267,7 +267,7 @@ const heroOverlayPaths = new Set([
   "/",
   "/about",
   "/services",
-  "/services/crm",
+  "/services/crm-development",
   "/contact",
   "/careers",
   "/process",

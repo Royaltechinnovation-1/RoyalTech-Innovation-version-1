@@ -715,7 +715,7 @@ export const benefits = [
 
 export const relatedLinks = [
   {
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
     label: "Custom Software Development",
     note: "Tailored enterprise applications and business systems",
   },

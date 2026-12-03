@@ -82,7 +82,7 @@ export const RELATED_LINKS = [
   { href: "/services/mobile-app-development", label: "mobile app development" },
   { href: "/services/it-consulting", label: "IT consulting" },
   { href: "/services/digital-marketing", label: "digital marketing" },
-  { href: "/services/crm", label: "CRM solutions" },
+  { href: "/services/crm-development", label: "CRM solutions" },
 ];
 
 export const DIFFERENCES = [

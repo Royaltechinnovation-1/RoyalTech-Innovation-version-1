@@ -184,7 +184,7 @@ export default function AboutConsult() {
           <Image
             className="ax-session-bg"
             src={SESSION_BG_URL}
-            alt=""
+            alt="RoyalTech Innovation consultation session"
             fill
             sizes="(max-width: 1400px) 100vw, 1400px"
           />

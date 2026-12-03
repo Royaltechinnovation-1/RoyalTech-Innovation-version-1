@@ -116,7 +116,7 @@ function Hero() {
       <div className="gx-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1920/v1795790491/Gemini_Generated_Image_w13g46w13g46w13g_1.png"
-          alt=""
+          alt="Generative AI solutions hero visual"
           fill
           priority
           unoptimized

@@ -162,7 +162,7 @@ function Hero() {
       <div className="cs-hero-bg" aria-hidden="true">
         <Image
           src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1920/v1796025086/Gemini_Generated_Image_klr6apklr6apklr6.png"
-          alt=""
+          alt="Custom software development hero visual"
           fill
           priority
           unoptimized

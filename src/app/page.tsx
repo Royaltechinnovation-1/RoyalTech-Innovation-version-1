@@ -10,8 +10,10 @@ import "@/styles/home-theme.css";
 const SITE = "https://www.royaltechinnovation.co.in";
 
 export const metadata: Metadata = {
-  title:
-    "RoyalTech Innovation | IT Solutions, Website Development & SEO Company in Mohali",
+  title: {
+    absolute:
+      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company in Mohali",
+  },
   description:
     "RoyalTech Innovation is an IT solutions company in Mohali offering website development, custom software, mobile apps, SEO, digital marketing, UI/UX, AI automation, and Cloud & DevOps for startups and enterprises.",
   keywords: [

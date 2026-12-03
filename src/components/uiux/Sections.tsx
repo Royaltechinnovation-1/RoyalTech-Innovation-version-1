@@ -395,7 +395,7 @@ export function DesignSystems() {
         <p className="ma-note ma-note--center">
           Design system development pairs with our{" "}
           <Link href="/services/website-development">website development</Link>{" "}
-          and <Link href="/services/software-development">custom software</Link>{" "}
+          and <Link href="/services/custom-software-development">custom software</Link>{" "}
           teams so components are built exactly as designed.
         </p>
       </div>
@@ -516,7 +516,7 @@ function INDUSTRY_CARDS(duplicate: boolean) {
           {ind.photo ? (
             <Image
               src={ind.photo}
-              alt=""
+              alt="UI UX design service visual"
               width={1024}
               height={1024}
               sizes="(min-width: 1024px) 22vw, (min-width: 640px) 40vw, 80vw"

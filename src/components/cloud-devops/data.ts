@@ -760,7 +760,7 @@ export const relatedLinks = [
     note: "Cloud-ready business websites and web platforms",
   },
   {
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
     label: "Custom Software Development",
     note: "Custom applications and SaaS platform infrastructure",
   },

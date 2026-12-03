@@ -328,7 +328,7 @@ export default function GalleryPageContent() {
         <div className="gal-hero-bg" aria-hidden="true">
           <Image
             src="/gallery-hero-bg.jpg"
-            alt=""
+            alt="RoyalTech Innovation team and office gallery background"
             fill
             priority
             sizes="100vw"
@@ -463,7 +463,7 @@ export default function GalleryPageContent() {
         <div className="gal-cta-bg" aria-hidden="true">
           <Image
             src="https://res.cloudinary.com/ugqc5gb8/image/upload/v1795730335/Midnight_Glass_Corporate_Campus.png"
-            alt=""
+            alt="RoyalTech Innovation campus and careers call-to-action background"
             fill
             sizes="100vw"
           />

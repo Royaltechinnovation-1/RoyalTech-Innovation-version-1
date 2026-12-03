@@ -820,12 +820,12 @@ export const FAQS: { q: string; a: string }[] = [
 export const RELATED_LINKS = [
   { href: "/services/website-development", label: "Website Development" },
   {
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
     label: "Custom Software Development",
   },
   { href: "/services/mobile-app-development", label: "Mobile App Development" },
   { href: "/services/erp-solutions", label: "ERP Solutions" },
-  { href: "/services/crm", label: "CRM Solutions" },
+  { href: "/services/crm-development", label: "CRM Solutions" },
   { href: "/services#business-automation", label: "Business Automation" },
   { href: "/services/ui-ux-design", label: "UI/UX Design" },
   { href: "/services/digital-marketing", label: "Digital Marketing & SEO" },

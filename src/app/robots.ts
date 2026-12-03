@@ -10,6 +10,5 @@ export default function robots(): MetadataRoute.Robots {
       disallow: ["/dashboard", "/login", "/api/"],
     },
     sitemap: `${host}/sitemap.xml`,
-    host,
   };
 }

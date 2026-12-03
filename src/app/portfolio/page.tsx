@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import "@/styles/home-theme.css";
 
 export const metadata: Metadata = {
-  title: "Our Portfolio & Case Studies | RoyalTech Innovation",
+  title: { absolute: "Our Portfolio & Case Studies | RoyalTech Innovation" },
   description:
     "Explore RoyalTech Innovation's portfolio featuring custom web development, mobile apps, CRM systems, and UI/UX design projects. See our work and contact us today!",
   alternates: {

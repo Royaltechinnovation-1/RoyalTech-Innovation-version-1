@@ -21,7 +21,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "IT Services & AI Technology Solutions | RoyalTech Innovation",
+  title: {
+    absolute: "IT Services & AI Technology Solutions | RoyalTech Innovation",
+  },
   description:
     "Explore RoyalTech Innovation's technology services through our AI-led digital specialists—web development, UI/UX design, mobile apps, custom software, generative AI, AI agents, CRM & ERP, SaaS, digital marketing, and Cloud & DevOps.",
   alternates: {

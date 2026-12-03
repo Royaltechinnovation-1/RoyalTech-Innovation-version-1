@@ -6,7 +6,9 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Service Agreement | RoyalTech Innovation",
+  title: {
+    absolute: "Terms & Conditions | Service Agreement | RoyalTech Innovation",
+  },
   description:
     "Read the Terms & Conditions for RoyalTech Innovation. Understand our IT service agreements, ISO-informed security policies, IP rights, and governing laws.",
   alternates: {

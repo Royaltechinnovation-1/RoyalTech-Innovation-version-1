@@ -48,6 +48,16 @@ function canAccess(role: string, pathname: string) {
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  const host = request.headers.get("host")?.split(":")[0]?.toLowerCase() ?? "";
+
+  // Force apex → www so crawlers don't treat both hosts as duplicate sites.
+  if (host === "royaltechinnovation.co.in") {
+    const url = request.nextUrl.clone();
+    url.hostname = "www.royaltechinnovation.co.in";
+    url.protocol = "https:";
+    return NextResponse.redirect(url, 308);
+  }
+
   const token = request.cookies.get(SESSION_COOKIE)?.value;
 
   if (pathname.startsWith("/login")) {
@@ -88,5 +98,11 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/dashboard/:path*", "/login"],
+  matcher: [
+    /*
+     * Run on pages (www redirect + dashboard auth). Skip Next internals and
+     * common static asset extensions.
+     */
+    "/((?!_next/static|_next/image|.*\\.(?:svg|png|jpg|jpeg|gif|webp|avif|ico|mp4|webm|woff2?)$).*)",
+  ],
 };

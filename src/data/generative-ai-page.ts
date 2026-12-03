@@ -72,7 +72,7 @@ export const RELATED_LINKS = [
   { href: "/services/mobile-app-development", label: "mobile app development" },
   { href: "/services/ui-ux-design", label: "UI/UX design" },
   { href: "/services/it-consulting", label: "IT consulting" },
-  { href: "/services/crm", label: "CRM solutions" },
+  { href: "/services/crm-development", label: "CRM solutions" },
 ];
 
 export type GenService = {
