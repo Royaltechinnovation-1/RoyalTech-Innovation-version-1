@@ -7,6 +7,7 @@ import type {
   Employee,
   HrTicket,
   Lead,
+  LeadAttachment,
   LeadStatus,
   Role,
   User,
@@ -229,17 +230,19 @@ export async function setUserActive(id: string, active: boolean) {
 }
 
 export async function createLead(input: {
+  id?: string;
   name: string;
   email: string;
   phone: string;
   service: string;
   message: string;
   source: string;
+  attachments?: LeadAttachment[];
 }) {
   const store = await ensureStore();
   const now = new Date().toISOString();
   const lead: Lead = {
-    id: randomUUID(),
+    id: input.id ?? randomUUID(),
     name: input.name,
     email: input.email,
     phone: input.phone,
@@ -249,12 +252,18 @@ export async function createLead(input: {
     status: "new",
     department: classifyLeadDepartment(input.service),
     notes: "",
+    attachments: input.attachments ?? [],
     createdAt: now,
     updatedAt: now,
   };
   store.leads.unshift(lead);
   await writeStore(store);
   return lead;
+}
+
+export async function getLead(id: string) {
+  const store = await ensureStore();
+  return store.leads.find((lead) => lead.id === id) || null;
 }
 
 export async function listLeads(filter?: {

@@ -23,7 +23,8 @@ Set these in Hostinger before the first deploy:
 Optional:
 
 - `DATA_DIR` — writable folder for `dashboard-store.json` (default: `./data`)
-- `LEADS_WEBHOOK_URL` — webhook for lead form posts
+- `LEADS_WEBHOOK_URL` — Google Apps Script Web App `/exec` URL (see `docs/GOOGLE-SHEETS-LEADS-SETUP.md`)
+- `LEADS_WEBHOOK_SECRET` — optional; sent as `X-Webhook-Secret` (not required for the default Apps Script)
 
 ## Steps
 

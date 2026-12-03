@@ -1,11 +1,9 @@
 "use client";
 
-import { OpenFormButton, useFormModal } from "@/components/FormModal";
-import "@/styles/field-shine.css";
-import { submitLead } from "@/lib/submitLead";
+import { OpenFormButton } from "@/components/FormModal";
+import LeadCtaCard from "@/components/LeadCtaCard";
 import Image from "next/image";
 import Link from "next/link";
-import { FormEvent, useState } from "react";
 
 const address = [
   "Gate No. 5, CP 67, Imperial Tower",
@@ -71,92 +69,6 @@ function PhoneIcon() {
 }
 
 export default function ContactPageContent() {
-  const { showThanks } = useFormModal();
-  const [sending, setSending] = useState(false);
-  const [error, setError] = useState("");
-
-  const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-
-    const form = event.currentTarget;
-    const firstNameInput = form.elements.namedItem(
-      "firstName",
-    ) as HTMLInputElement;
-    const lastNameInput = form.elements.namedItem(
-      "lastName",
-    ) as HTMLInputElement;
-    const emailInput = form.elements.namedItem("workEmail") as HTMLInputElement;
-    const phoneInput = form.elements.namedItem(
-      "contactNumber",
-    ) as HTMLInputElement;
-    const projectInput = form.elements.namedItem(
-      "aboutProject",
-    ) as HTMLTextAreaElement;
-
-    // Clear previous custom validation messages before checking again.
-    [
-      firstNameInput,
-      lastNameInput,
-      emailInput,
-      phoneInput,
-      projectInput,
-    ].forEach((input) => input.setCustomValidity(""));
-
-    if (firstNameInput.value.trim().length < 2) {
-      firstNameInput.setCustomValidity(
-        "First name must contain at least 2 characters.",
-      );
-    } else if (lastNameInput.value.trim().length < 2) {
-      lastNameInput.setCustomValidity(
-        "Last name must contain at least 2 characters.",
-      );
-    } else if (!emailInput.value.trim()) {
-      emailInput.setCustomValidity("Please enter your work email.");
-    } else if (!emailInput.validity.valid) {
-      emailInput.setCustomValidity("Please enter a valid email address.");
-    } else if (!/^(?:\+91[\s-]?)?[6-9]\d{9}$/.test(phoneInput.value.trim())) {
-      phoneInput.setCustomValidity(
-        "Please enter a valid 10-digit mobile number.",
-      );
-    } else if (projectInput.value.trim().length < 10) {
-      projectInput.setCustomValidity(
-        "Please enter at least 10 characters about your project.",
-      );
-    }
-
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-
-    const data = new FormData(form);
-    const first = String(data.get("firstName") || "").trim();
-    const last = String(data.get("lastName") || "").trim();
-
-    setSending(true);
-    setError("");
-
-    try {
-      await submitLead({
-        name: `${first} ${last}`.trim(),
-        email: String(data.get("workEmail") || "").trim(),
-        phone: String(data.get("contactNumber") || "").trim(),
-        message: String(data.get("aboutProject") || "").trim(),
-        source: "contact-page",
-      });
-      form.reset();
-      showThanks();
-    } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Something went wrong. Please try again.",
-      );
-    } finally {
-      setSending(false);
-    }
-  };
-
   return (
     <div className="cu">
       <section className="cu-hero" aria-label="Contact RoyalTech Innovation">
@@ -235,113 +147,15 @@ export default function ContactPageContent() {
             </div>
           </aside>
 
-          <form className="cu-form" onSubmit={onSubmit} noValidate>
-            <span className="cu-pill">Connect with us</span>
-            <h2>Got Ideas? We've Got The Skills. Let's Team Up!</h2>
-            <p className="cu-lead">
-              Share a short brief — what you want to build, who it is for, and
-              when you hope to start. We reply with a clear next step, usually
-              within one working day.
-            </p>
-
-            <div className="cu-grid">
-              <label className="cu-box">
-                <span>First Name</span>
-                <input
-                  id="firstName"
-                  name="firstName"
-                  type="text"
-                  autoComplete="given-name"
-                  minLength={2}
-                  maxLength={50}
-                  required
-                />
-              </label>
-              <label className="cu-box">
-                <span>Last Name</span>
-                <input
-                  id="lastName"
-                  name="lastName"
-                  type="text"
-                  autoComplete="family-name"
-                  minLength={2}
-                  maxLength={50}
-                  required
-                />
-              </label>
-              <label className="cu-box">
-                <span>Work Email</span>
-                <input
-                  id="workEmail"
-                  name="workEmail"
-                  type="email"
-                  autoComplete="email"
-                  maxLength={254}
-                  required
-                />
-              </label>
-              <label className="cu-box">
-                <span>Contact Number</span>
-                <input
-                  id="contactNumber"
-                  name="contactNumber"
-                  type="tel"
-                  autoComplete="tel"
-                  inputMode="tel"
-                  maxLength={14}
-                  required
-                />
-              </label>
-              <label className="cu-box cu-wide">
-                <span>About Project</span>
-                <textarea
-                  id="aboutProject"
-                  name="aboutProject"
-                  rows={3}
-                  minLength={10}
-                  maxLength={2000}
-                  required
-                />
-              </label>
-            </div>
-
-            <div className="cu-notes">
-              <label>
-                <input type="checkbox" name="smsConsent" />
-                <span>
-                  By checking this box, you agree to receive SMS notifications
-                  from RoyalTech Innovation. Reply “STOP” anytime to
-                  unsubscribe.
-                </span>
-              </label>
-              <label>
-                <input type="checkbox" name="termsAccepted" required />
-                <span>
-                  By clicking “Submit,” you confirm your agreement to RoyalTech
-                  Innovation’s <Link href="/terms">Terms of Use</Link> and{" "}
-                  <Link href="/privacy">Privacy Policy</Link>.
-                </span>
-              </label>
-              <p className="cu-privacy">
-                Your Privacy Matters – We value your trust and are committed to
-                protecting your personal information. Your data, including phone
-                numbers and SMS consent, will never be shared, sold, or traded
-                with third parties. Rest assured, your information remains 100%
-                secure with us.
-              </p>
-            </div>
-
-            {error ? (
-              <p className="cu-status is-error" role="alert">
-                {error}
-              </p>
-            ) : null}
-
-            <button type="submit" disabled={sending}>
-              {sending ? "Sending..." : "Book a free consultation"}{" "}
-              <span aria-hidden="true">→</span>
-            </button>
-          </form>
+          <LeadCtaCard
+            eyebrow="Connect with us"
+            title="Got Ideas? We've Got The Skills. Let's Team Up!"
+            description="Share a short brief: what you want to build, who it is for, and when you hope to start. We reply with a clear next step, usually within one working day."
+            buttonLabel="Book a free consultation"
+            popupTitle="Book a Free Consultation"
+            source="contact-page"
+            chips={["Reply within 1 working day", "First session is free"]}
+          />
 
           <div className="cu-map">
             <iframe

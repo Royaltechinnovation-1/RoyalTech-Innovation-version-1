@@ -1,8 +1,9 @@
 "use client";
 
 import "@/styles/field-shine.css";
+import "@/styles/lead-popup.css";
 import PhoneInput from "@/components/PhoneInput";
-import { submitLead } from "@/lib/submitLead";
+import { MAX_LEAD_FILE_BYTES, submitLead } from "@/lib/submitLead";
 import Link from "next/link";
 import {
   createContext,
@@ -15,6 +16,7 @@ import {
   useState,
   type AnchorHTMLAttributes,
   type ReactNode,
+  type CSSProperties,
 } from "react";
 
 type OpenOptions = {
@@ -38,6 +40,18 @@ export function useFormModal() {
     throw new Error("useFormModal must be used within FormModalProvider");
   }
   return ctx;
+}
+
+/** Brand blue used by every lead popup / CTA (matches RoyalTech site emotion). */
+export const DEFAULT_LEAD_ACCENT = "#1d4ed8";
+const POPUP_UPLOAD_EXTS = ["pdf", "doc", "docx", "png", "jpg", "jpeg"];
+const POPUP_UPLOAD_ACCEPT = ".pdf,.doc,.docx,.png,.jpg,.jpeg";
+
+/** All forms use the same brand blue — service/title args kept for call-site compatibility. */
+export function leadAccentFor(service?: string, title?: string): string {
+  void service;
+  void title;
+  return DEFAULT_LEAD_ACCENT;
 }
 
 export function FormModalProvider({ children }: { children: ReactNode }) {
@@ -99,7 +113,12 @@ export function FormModalProvider({ children }: { children: ReactNode }) {
           onSuccess={showThanks}
         />
       ) : null}
-      {thanksOpen ? <ThanksDialog onClose={closeThanks} /> : null}
+      {thanksOpen ? (
+        <ThanksDialog
+          onClose={closeThanks}
+          accent={leadAccentFor(options.service, options.title)}
+        />
+      ) : null}
     </FormModalContext.Provider>
   );
 }
@@ -119,6 +138,7 @@ function LeadFormDialog({
 }) {
   const titleId = useId();
   const phoneId = useId();
+  const accent = leadAccentFor(service, title);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
 
@@ -131,18 +151,23 @@ function LeadFormDialog({
     }
 
     const data = new FormData(form);
+    const doc = data.get("document");
+    const file = doc instanceof File && doc.size > 0 ? doc : null;
     setSending(true);
     setError("");
 
     try {
-      await submitLead({
-        name: String(data.get("name") || ""),
-        email: String(data.get("email") || ""),
-        phone: String(data.get("phone") || ""),
-        message: String(data.get("message") || ""),
-        service: service || String(data.get("service") || "") || undefined,
-        source,
-      });
+      await submitLead(
+        {
+          name: String(data.get("name") || ""),
+          email: String(data.get("email") || ""),
+          phone: String(data.get("phone") || ""),
+          message: String(data.get("message") || ""),
+          service: service || String(data.get("service") || "") || undefined,
+          source,
+        },
+        file,
+      );
       form.reset();
       onSuccess();
     } catch (err) {
@@ -164,6 +189,7 @@ function LeadFormDialog({
         aria-modal="true"
         aria-labelledby={titleId}
         onClick={(event) => event.stopPropagation()}
+        style={{ "--lead-accent": accent } as CSSProperties}
       >
         <button
           className="fm-close"
@@ -174,7 +200,10 @@ function LeadFormDialog({
           ×
         </button>
         <div className="fm-head">
-          <p className="fm-kicker">RoyalTech Innovation</p>
+          <p className="fm-kicker">
+            <span className="fm-kicker-dot" aria-hidden="true" />
+            RoyalTech Innovation
+          </p>
           <h2 id={titleId}>{title}</h2>
           <p>
             Share a few details and our team will get back to you with a clear
@@ -240,6 +269,30 @@ function LeadFormDialog({
             />
           </label>
 
+          <label className="fm-field fm-file">
+            <span>Attach a document (optional)</span>
+            <input
+              type="file"
+              name="document"
+              accept={POPUP_UPLOAD_ACCEPT}
+              onChange={(event) => {
+                const picked = event.currentTarget.files?.[0];
+                if (!picked) return;
+                const ext = picked.name.split(".").pop()?.toLowerCase() ?? "";
+                if (!POPUP_UPLOAD_EXTS.includes(ext)) {
+                  setError("Please attach a PDF, DOC, DOCX, PNG or JPG file.");
+                  event.currentTarget.value = "";
+                } else if (picked.size > MAX_LEAD_FILE_BYTES) {
+                  setError("Attachments must be 5MB or smaller.");
+                  event.currentTarget.value = "";
+                } else {
+                  setError("");
+                }
+              }}
+            />
+            <small className="fm-file-hint">PDF, DOC, DOCX, PNG or JPG · up to 5MB</small>
+          </label>
+
           <label className="fm-check">
             <input type="checkbox" name="terms" required />
             <span>
@@ -262,7 +315,7 @@ function LeadFormDialog({
           ) : null}
 
           <button className="fm-submit" type="submit" disabled={sending}>
-            {sending ? "Sending…" : "Submit enquiry"}
+            {sending ? "Sending your enquiry…" : "Submit enquiry"}
           </button>
         </form>
       </div>
@@ -270,7 +323,13 @@ function LeadFormDialog({
   );
 }
 
-function ThanksDialog({ onClose }: { onClose: () => void }) {
+function ThanksDialog({
+  onClose,
+  accent = DEFAULT_LEAD_ACCENT,
+}: {
+  onClose: () => void;
+  accent?: string;
+}) {
   return (
     <div className="fm-backdrop" role="presentation" onClick={onClose}>
       <div
@@ -279,6 +338,7 @@ function ThanksDialog({ onClose }: { onClose: () => void }) {
         aria-modal="true"
         aria-labelledby="fm-thanks-title"
         onClick={(event) => event.stopPropagation()}
+        style={{ "--lead-accent": accent } as CSSProperties}
       >
         <button
           className="fm-close"

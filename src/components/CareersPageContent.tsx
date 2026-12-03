@@ -304,11 +304,11 @@ export default function CareersPageContent() {
     const email = String(data.get("email") || "").trim();
     const phone = String(data.get("phone") || "").trim();
     const portfolio = String(data.get("portfolio") || "").trim();
-    const file = data.get("cv");
-    const fileLabel =
-      file instanceof File && file.name
-        ? file.name
-        : cvName || "Not uploaded — will email separately";
+    const cvFile = data.get("cv");
+    const attachedCv = cvFile instanceof File && cvFile.size > 0 ? cvFile : null;
+    const fileLabel = attachedCv
+      ? `${attachedCv.name} (attached)`
+      : "Not uploaded";
 
     setSending(true);
     setError("");
@@ -329,7 +329,7 @@ export default function CareersPageContent() {
           `CV: ${fileLabel}`,
           "Please follow up for interview scheduling.",
         ].join("\n"),
-      });
+      }, attachedCv);
       form.reset();
       setCvName("");
       setConsent(false);
@@ -567,7 +567,7 @@ export default function CareersPageContent() {
                 </label>
                 <p className="cr-upload-note">
                   {cvName
-                    ? `Selected: ${cvName}. After submit, also email the file to info@royaltechinnovation.`
+                    ? `Selected: ${cvName}. It will be attached to your application.`
                     : "Supported files: pdf, doc, docx (max 5mb). Email the CV to info@royaltechinnovation after applying."}
                 </p>
               </div>

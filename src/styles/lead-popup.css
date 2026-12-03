@@ -1,0 +1,263 @@
+/* ==========================================================================
+   Shared lead popup (FormModal) — service accent colours + emotive states.
+   Accent is set per dialog as --lead-accent (see leadAccentFor in FormModal).
+   ========================================================================== */
+
+.fm-dialog,
+.fm-thanks {
+  --lead-accent: #1d4ed8;
+  border-top: 4px solid var(--lead-accent);
+}
+
+.fm-dialog .fm-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fm-kicker-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--lead-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--lead-accent) 22%, transparent);
+  flex-shrink: 0;
+}
+
+.fm-dialog .fm-field input:focus,
+.fm-dialog .fm-field select:focus,
+.fm-dialog .fm-field textarea:focus {
+  border-color: var(--lead-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--lead-accent) 22%, transparent);
+}
+
+.fm-dialog .fm-check input {
+  accent-color: var(--lead-accent);
+}
+
+.fm-dialog .fm-submit,
+.fm-thanks .fm-submit {
+  background: var(--lead-accent);
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.fm-dialog .fm-submit:hover:not(:disabled),
+.fm-dialog .fm-submit:focus-visible:not(:disabled) {
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--lead-accent) 40%, transparent);
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+}
+
+/* Sending: gentle pulsing button with animated dots */
+.fm-dialog .fm-submit:disabled {
+  opacity: 1;
+  cursor: progress;
+  animation: fm-sending-pulse 1.2s ease-in-out infinite;
+}
+
+/* Error: red tint + short shake so the visitor notices and retries */
+.fm-dialog .fm-error {
+  border-left: 3px solid #f87171;
+  padding-left: 12px;
+  background: rgba(248, 113, 113, 0.08);
+  border-radius: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  animation: fm-shake 380ms ease-in-out;
+}
+
+/* Success: accent check with a soft ring pulse */
+.fm-thanks .fm-thanks-mark {
+  background: var(--lead-accent);
+  position: relative;
+}
+
+.fm-thanks .fm-thanks-mark::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 999px;
+  border: 2px solid var(--lead-accent);
+  opacity: 0;
+  animation: fm-ring 1.6s ease-out 0.2s 2;
+}
+
+.fm-thanks h2 {
+  color: color-mix(in srgb, var(--lead-accent) 35%, #0f172a);
+}
+
+@keyframes fm-sending-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--lead-accent) 35%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 8px color-mix(in srgb, var(--lead-accent) 0%, transparent);
+  }
+}
+
+@keyframes fm-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes fm-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fm-dialog .fm-submit:disabled,
+  .fm-dialog .fm-error,
+  .fm-thanks .fm-thanks-mark::after {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Inline "CTA card" that replaces page forms and opens the same popup.
+   ========================================================================== */
+
+.lead-cta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+  border-radius: 22px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+  border: 1px solid color-mix(in srgb, var(--lead-accent, #1d4ed8) 35%, transparent);
+  box-shadow: 0 18px 46px rgba(2, 6, 23, 0.18);
+  overflow: hidden;
+}
+
+.lead-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--lead-accent, #1d4ed8), transparent);
+}
+
+.lead-cta__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lead-accent, #1d4ed8);
+}
+
+.lead-cta__title {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: inherit;
+}
+
+.lead-cta__desc {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+.lead-cta__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lead-cta__chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  background: color-mix(in srgb, var(--lead-accent, #1d4ed8) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--lead-accent, #1d4ed8) 40%, transparent);
+}
+
+.lead-cta__btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 14px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--lead-accent, #1d4ed8);
+  color: #0b1220;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.lead-cta__btn:hover,
+.lead-cta__btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px color-mix(in srgb, var(--lead-accent, #1d4ed8) 40%, transparent);
+  filter: brightness(1.05);
+  outline: none;
+}
+
+.lead-cta__btn span[aria-hidden="true"] {
+  transition: transform 180ms ease;
+}
+
+.lead-cta__btn:hover span[aria-hidden="true"] {
+  transform: translateX(4px);
+}
+
+@media (max-width: 640px) {
+  .lead-cta {
+    padding: 22px;
+  }
+  .lead-cta__btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ==========================================================================
+   Optional document attachment inside the popup
+   ========================================================================== */
+
+.fm-dialog .fm-file input[type="file"] {
+  padding: 10px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fm-dialog .fm-file input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 7px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--lead-accent);
+  color: #0b1220;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fm-file-hint {
+  font-size: 12px;
+  opacity: 0.7;
+}

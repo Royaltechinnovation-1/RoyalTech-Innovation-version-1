@@ -59,7 +59,7 @@ const serviceColumns: ServiceColumn[] = [
         // ],
       },
       {
-        href: "/services/software-development",
+        href: "/services/custom-software-development",
         label: "Custom Software",
         // subItems: [
         //   "Business Software",
@@ -333,7 +333,7 @@ const searchPages: { href: string; title: string; keywords: string }[] = [
     keywords: "website web design",
   },
   {
-    href: "/services/software-development",
+    href: "/services/custom-software-development",
     title: "Software Development",
     keywords: "software custom",
   },

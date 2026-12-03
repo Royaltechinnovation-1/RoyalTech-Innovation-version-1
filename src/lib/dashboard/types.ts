@@ -14,8 +14,19 @@ export type Lead = {
   status: LeadStatus;
   department: "sales" | "development" | "both";
   notes: string;
+  attachments?: LeadAttachment[];
   createdAt: string;
   updatedAt: string;
+};
+
+export type LeadAttachment = {
+  id: string;
+  /** Original file name, shown to staff. */
+  name: string;
+  size: number;
+  mime: string;
+  /** Stored file name inside data/uploads/<leadId>/ (never exposed as a URL). */
+  storedAs: string;
 };
 
 export type User = {

@@ -2,9 +2,10 @@
 
 import { useFormModal } from "@/components/FormModal";
 import SocialLinks from "@/components/SocialLinks";
+import { submitLead } from "@/lib/submitLead";
 import Image from "next/image";
 import Link from "next/link";
-import { FormEvent, ReactNode } from "react";
+import { FormEvent, ReactNode, useState } from "react";
 
 const quickLinks = [
   { href: "/", label: "Home" },
@@ -272,16 +273,34 @@ const socialLinks = [
 
 export default function Footer() {
   const { showThanks } = useFormModal();
+  const [subscribing, setSubscribing] = useState(false);
 
-  const onSubscribe = (event: FormEvent<HTMLFormElement>) => {
+  const onSubscribe = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
     if (!form.checkValidity()) {
       form.reportValidity();
       return;
     }
-    form.reset();
-    showThanks();
+    const email = String(new FormData(form).get("email") || "").trim();
+    if (!email) return;
+
+    setSubscribing(true);
+    try {
+      await submitLead({
+        name: "Newsletter Subscriber",
+        email,
+        phone: "",
+        message: "Subscribed via footer newsletter form.",
+        source: "footer-newsletter",
+      });
+      form.reset();
+      showThanks();
+    } catch {
+      // Fall back to showing confirmation only if submission succeeds
+    } finally {
+      setSubscribing(false);
+    }
   };
 
   return (
@@ -329,7 +348,9 @@ export default function Footer() {
                   placeholder="Enter your email"
                   autoComplete="email"
                 />
-                <button type="submit">Subscribe</button>
+                <button type="submit" disabled={subscribing}>
+                  {subscribing ? "Subscribing..." : "Subscribe"}
+                </button>
               </div>
             </form>
             {/* <div className="footer-social" aria-label="Follow us on social media">

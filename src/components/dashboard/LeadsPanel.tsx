@@ -89,6 +89,16 @@ export function LeadsPanel({
                     <div style={{ marginTop: "0.35rem", color: "#465249" }}>
                       {lead.message}
                     </div>
+                    {lead.attachments?.map((item) => (
+                      <div key={item.id} style={{ marginTop: "0.35rem" }}>
+                        <a
+                          className="db-badge"
+                          href={`/api/dashboard/leads/attachment?leadId=${encodeURIComponent(lead.id)}&attachmentId=${encodeURIComponent(item.id)}`}
+                        >
+                          Download: {item.name} ({Math.max(1, Math.round(item.size / 1024))} KB)
+                        </a>
+                      </div>
+                    ))}
                   </td>
                   <td>
                     <span className="db-badge">

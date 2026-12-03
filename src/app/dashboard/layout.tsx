@@ -1,7 +1,7 @@
 import "@/styles/dashboard.css";
 
-// Dashboard uses cookies/session auth — must not be prerendered as Instant UI.
-export const instant = false;
+// Dashboard uses cookies/session auth — render dynamically per request.
+export const dynamic = "force-dynamic";
 
 export default function DashboardLayout({
   children,

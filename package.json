@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start -H 0.0.0.0",
     "lint": "eslint",
     "build:portfolio-css": "node scripts/build-portfolio-landing-css.mjs",
@@ -33,7 +33,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.4",
+    "eslint-config-next": "16.4.6",
     "postcss": "^8.5.33",
     "postcss-prefix-selector": "^2.2.1",
     "tailwindcss": "^4.3.5",

@@ -18,7 +18,7 @@ A) Deploy from Git (recommended)
    Entry file       : (leave empty — ignored for Next.js)
 
 4. Add environment variable in Hostinger app settings:
-   LEADS_WEBHOOK_URL = <your Google Apps Script / webhook URL>
+   LEADS_WEBHOOK_URL = <your Google Apps Script /exec URL>
 
 5. Deploy. Point your domain to this Node app.
 
