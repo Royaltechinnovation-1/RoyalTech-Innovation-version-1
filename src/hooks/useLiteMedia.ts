@@ -2,6 +2,13 @@
 
 import { useEffect, useState } from "react";
 
+type NetworkConnection = {
+  saveData?: boolean;
+  effectiveType?: string;
+  addEventListener?: (type: string, listener: () => void) => void;
+  removeEventListener?: (type: string, listener: () => void) => void;
+};
+
 /**
  * True on narrow viewports, Save-Data, or reduced-motion — skip autoplay video
  * and other expensive media that tanks mobile Lighthouse Performance.
@@ -12,11 +19,8 @@ export function useLiteMedia(): boolean {
   useEffect(() => {
     const mqWidth = window.matchMedia("(max-width: 768px)");
     const mqMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const connection = (
-      navigator as Navigator & {
-        connection?: { saveData?: boolean; effectiveType?: string };
-      }
-    ).connection;
+    const connection = (navigator as Navigator & { connection?: NetworkConnection })
+      .connection;
 
     const update = () => {
       const slowNet =

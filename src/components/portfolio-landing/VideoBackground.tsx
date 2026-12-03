@@ -24,17 +24,21 @@ export default function VideoBackground() {
     const arm = () => {
       if (!cancelled) setSrc(BG_VIDEO_URL);
     };
-    if (typeof window !== "undefined" && "requestIdleCallback" in window) {
-      const id = window.requestIdleCallback(arm, { timeout: 2000 });
-      return () => {
-        cancelled = true;
-        window.cancelIdleCallback(id);
-      };
+
+    let idleId: number | undefined;
+    let timeoutId: number | undefined;
+
+    // Use typeof — `"requestIdleCallback" in window` narrows window to `never` in else.
+    if (typeof window.requestIdleCallback === "function") {
+      idleId = window.requestIdleCallback(arm, { timeout: 2000 });
+    } else {
+      timeoutId = window.setTimeout(arm, 500);
     }
-    const t = window.setTimeout(arm, 500);
+
     return () => {
       cancelled = true;
-      window.clearTimeout(t);
+      if (idleId !== undefined) window.cancelIdleCallback(idleId);
+      if (timeoutId !== undefined) window.clearTimeout(timeoutId);
     };
   }, [lite]);
 

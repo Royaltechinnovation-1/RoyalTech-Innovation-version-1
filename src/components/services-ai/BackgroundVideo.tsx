@@ -30,17 +30,21 @@ export default function BackgroundVideo({
     const start = () => {
       if (!cancelled) setShouldLoad(true);
     };
-    if (typeof window !== "undefined" && "requestIdleCallback" in window) {
-      const id = window.requestIdleCallback(start, { timeout: 1800 });
-      return () => {
-        cancelled = true;
-        window.cancelIdleCallback(id);
-      };
+
+    let idleId: number | undefined;
+    let timeoutId: number | undefined;
+
+    // Use typeof — `"requestIdleCallback" in window` narrows window to `never` in else.
+    if (typeof window.requestIdleCallback === "function") {
+      idleId = window.requestIdleCallback(start, { timeout: 1800 });
+    } else {
+      timeoutId = window.setTimeout(start, 400);
     }
-    const t = window.setTimeout(start, 400);
+
     return () => {
       cancelled = true;
-      window.clearTimeout(t);
+      if (idleId !== undefined) window.cancelIdleCallback(idleId);
+      if (timeoutId !== undefined) window.clearTimeout(timeoutId);
     };
   }, [lite]);
 
