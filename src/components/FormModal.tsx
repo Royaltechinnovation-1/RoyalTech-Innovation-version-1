@@ -264,7 +264,7 @@ function LeadFormDialog({
             <textarea
               name="message"
               required
-              rows={4}
+              rows={3}
               placeholder="Tell us what you want to build..."
             />
           </label>

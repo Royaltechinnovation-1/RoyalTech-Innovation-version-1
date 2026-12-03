@@ -241,8 +241,11 @@
    ========================================================================== */
 
 .fm-dialog .fm-file input[type="file"] {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   padding: 10px 12px;
-  font-size: 14px;
+  font-size: 16px;
   cursor: pointer;
 }
 
@@ -260,4 +263,16 @@
 .fm-file-hint {
   font-size: 12px;
   opacity: 0.7;
+}
+
+@media (max-width: 640px) {
+  .fm-dialog .fm-file input[type="file"] {
+    font-size: 16px;
+  }
+
+  .fm-dialog .fm-file input[type="file"]::file-selector-button {
+    display: inline-block;
+    margin: 0 0 8px;
+    width: auto;
+  }
 }
