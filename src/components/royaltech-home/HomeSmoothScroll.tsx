@@ -22,6 +22,9 @@ export default function SmoothScroll() {
     const fine = window.matchMedia(
       "(hover: hover) and (pointer: fine)",
     ).matches;
+    const mobile = window.matchMedia("(max-width: 768px)").matches;
+    // Lenis + GSAP ticker + auto-tour thrash mobile main-thread / battery.
+    const liteMotion = reduce || mobile;
 
     /* Cursor spotlight on glass panels */
     const onPointer = (e: PointerEvent) => {
@@ -37,7 +40,7 @@ export default function SmoothScroll() {
 
     let lenis: Lenis | null = null;
     const tick = (time: number) => lenis?.raf(time * 1000);
-    if (!reduce) {
+    if (!liteMotion) {
       lenis = new Lenis({
         duration: 1.2,
         smoothWheel: true,
@@ -49,7 +52,7 @@ export default function SmoothScroll() {
     }
 
     const ctx = gsap.context(() => {
-      if (reduce) {
+      if (liteMotion) {
         gsap.set("[data-reveal], [data-stagger] > *", { opacity: 1 });
         return;
       }
@@ -267,7 +270,13 @@ export default function SmoothScroll() {
       window.addEventListener(ev, onInterrupt, { passive: true }),
     );
     window.addEventListener("tour:stop", stopTour);
-    if (lenis && stops.length && window.scrollY < 40 && !window.location.hash) {
+    if (
+      !liteMotion &&
+      lenis &&
+      stops.length &&
+      window.scrollY < 40 &&
+      !window.location.hash
+    ) {
       tourActive = true;
       setTouring(true);
       void runTour();

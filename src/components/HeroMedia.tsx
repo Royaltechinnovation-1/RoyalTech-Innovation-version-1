@@ -1,12 +1,13 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useLiteMedia } from "@/hooks/useLiteMedia";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 type Slide =
   | { type: "video"; src: string; label: string; alt: string }
   | { type: "image"; src: string; label: string; alt: string };
 
-const slides: Slide[] = [
+const allSlides: Slide[] = [
   {
     type: "image",
     src: "/hero/slide-1.jpg",
@@ -39,17 +40,30 @@ const VIDEO_MAX_MS = 14000;
 
 /**
  * Hero media card: the logo clip plays once, then three photos crossfade,
- * then it loops back to the clip.
+ * then it loops back to the clip. On mobile / Save-Data, video is skipped.
  */
 export default function HeroMedia() {
+  const lite = useLiteMedia();
+  const slides = useMemo(
+    () => (lite ? allSlides.filter((s) => s.type !== "video") : allSlides),
+    [lite],
+  );
   const [index, setIndex] = useState(0);
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
-  const next = useCallback(() => setIndex((i) => (i + 1) % slides.length), []);
+  useEffect(() => {
+    setIndex(0);
+  }, [lite]);
+
+  const next = useCallback(
+    () => setIndex((i) => (i + 1) % slides.length),
+    [slides.length],
+  );
 
   useEffect(() => {
+    if (!slides.length) return;
     const slide = slides[index];
-    if (slide.type === "video") {
+    if (slide?.type === "video") {
       const v = videoRef.current;
       if (v) {
         v.currentTime = 0;
@@ -63,9 +77,10 @@ export default function HeroMedia() {
     videoRef.current?.pause();
     const t = window.setTimeout(next, IMAGE_MS);
     return () => window.clearTimeout(t);
-  }, [index, next]);
+  }, [index, next, slides]);
 
-  const current = slides[index];
+  const current = slides[index] ?? slides[0];
+  if (!current) return null;
 
   return (
     <div
@@ -78,8 +93,6 @@ export default function HeroMedia() {
         const active = i === index;
 
         if (s.type === "video") {
-          /* This box is sized exactly like `object-cover` (16:9, at least as big as the panel and centred),
-             so the logo plate placed by percentage lands on the same spot of the footage at any screen size. */
           return (
             <div
               key={s.src}
@@ -88,13 +101,12 @@ export default function HeroMedia() {
             >
               <video
                 ref={videoRef}
-                src={s.src}
+                src={active ? s.src : undefined}
                 muted
                 playsInline
-                preload="auto"
+                preload="none"
                 onEnded={next}
               />
-              {/* Logo plate: opaque, so the clip's bottom-right watermark cannot show through the logo */}
               <div className="gh-logo-plate">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -116,12 +128,15 @@ export default function HeroMedia() {
             alt={s.alt}
             aria-hidden={!active}
             loading={i === 0 ? "eager" : "lazy"}
+            decoding={i === 0 ? "sync" : "async"}
+            fetchPriority={i === 0 ? "high" : "low"}
+            width={1280}
+            height={720}
             draggable={false}
           />
         );
       })}
 
-      {/* readability gradient for the caption */}
       <div aria-hidden className="gh-top-shade" />
 
       <div className="gh-bar">

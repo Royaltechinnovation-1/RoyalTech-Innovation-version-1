@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Read the Terms & Conditions for RoyalTech Innovation. Understand our IT service agreements, ISO-informed security policies, IP rights, and governing laws.",
   alternates: {
-    canonical: "https://royaltechinnovation.co.in/terms",
+    canonical: "https://www.royaltechinnovation.co.in/terms",
   },
   openGraph: {
     title: "Terms & Conditions | Service Agreement | RoyalTech Innovation",
     description:
       "Review RoyalTech Innovation's IT service agreements, security practices, intellectual property rights, and governing laws.",
-    url: "https://royaltechinnovation.co.in/terms",
+    url: "https://www.royaltechinnovation.co.in/terms",
     siteName: "RoyalTech Innovation",
     type: "website",
   },

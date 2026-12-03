@@ -213,8 +213,10 @@ export default function RoyalTechHome() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/office-bg.png"
-          alt=""
+          alt="RoyalTech Innovation modern office workspace background"
           className="h-full w-full object-cover"
+          width={1920}
+          height={1080}
         />
         <div className="absolute inset-0 bg-slate-950/45" />
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-slate-950/80" />
@@ -503,8 +505,11 @@ export default function RoyalTechHome() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={service.image}
-                          alt=""
+                          alt={`${service.title} service preview`}
                           loading="lazy"
+                          decoding="async"
+                          width={640}
+                          height={400}
                           draggable={false}
                           className="pointer-events-none absolute inset-y-0 right-0 h-full w-[60%] object-cover object-right [mask-image:linear-gradient(to_right,transparent,#000_35%)] [-webkit-mask-image:linear-gradient(to_right,transparent,#000_35%)]"
                         />
@@ -712,10 +717,11 @@ export default function RoyalTechHome() {
               className="glass min-h-[260px] overflow-hidden rounded-[1.4rem] sm:min-h-[420px] sm:rounded-[2rem]"
             >
               <iframe
-                title="Map showing CP67 Mall, Sector 67, Mohali"
+                title="Map showing RoyalTech Innovation near CP67 Mall, Sector 67, Mohali"
                 src="https://maps.google.com/maps?q=CP67%20Mall%2C%20Sector%2067%2C%20Sahibzada%20Ajit%20Singh%20Nagar%2C%20Mohali%2C%20Punjab&z=16&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
                 className="h-full min-h-[260px] w-full border-0 sm:min-h-[420px]"
               />
             </div>

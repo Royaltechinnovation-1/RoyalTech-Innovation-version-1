@@ -48,6 +48,29 @@
   padding: 0;
 }
 
+/* Keyboard / screen-reader entry point (Usability) */
+.skip-to-content {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  z-index: 10000;
+  padding: 0.65rem 1rem;
+  border-radius: 0.4rem;
+  background: #0f3d2e;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-120%);
+  transition: transform 0.2s ease;
+}
+
+.skip-to-content:focus {
+  transform: translateY(0.75rem);
+  outline: 2px solid #b7c879;
+  outline-offset: 2px;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 8.5rem;
@@ -2376,8 +2399,10 @@ figure {
   display: grid;
   place-items: center;
   flex: 0 0 auto;
-  width: 2.55rem;
-  height: 2.55rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 44px;
+  min-height: 44px;
   border-radius: 10px;
   transition:
     transform 0.2s var(--ease-out),
@@ -2791,8 +2816,10 @@ figure {
 .footer-social a {
   display: grid;
   place-items: center;
-  width: 2.55rem;
-  height: 2.55rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 44px;
+  min-height: 44px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
@@ -3124,8 +3151,10 @@ figure {
 
   .connect-icons a,
   .connect-social-link {
-    width: 2.2rem;
-    height: 2.2rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    min-width: 44px;
+    min-height: 44px;
   }
 
   .connect-icons a svg,

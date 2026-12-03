@@ -114,7 +114,7 @@ export default function ServicesTrust() {
               aria-hidden={offset !== 0}
             >
               <header>
-                <img src={review.photo} alt="" />
+                <img src={review.photo} alt={`${review.name} Google review photo`} width={48} height={48} loading="lazy" />
                 <div>
                   <strong>{review.name}</strong>
                   <em>{review.role}</em>

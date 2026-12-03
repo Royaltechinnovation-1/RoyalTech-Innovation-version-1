@@ -10,18 +10,18 @@ export const metadata: Metadata = {
   description:
     "Learn how RoyalTech Innovation collects, uses, and protects your personal data through its privacy practices.",
   alternates: {
-    canonical: "https://royaltechinnovation.co.in/privacy",
+    canonical: "https://www.royaltechinnovation.co.in/privacy",
   },
   openGraph: {
     title: "Privacy Policy | RoyalTech Innovation",
     description:
       "Learn how RoyalTech Innovation collects, uses, and protects your personal data through its privacy practices.",
-    url: "https://royaltechinnovation.co.in/privacy",
+    url: "https://www.royaltechinnovation.co.in/privacy",
     siteName: "RoyalTech Innovation",
     type: "website",
     images: [
       {
-        url: "https://royaltechinnovation.co.in/og-privacy.jpg",
+        url: "https://www.royaltechinnovation.co.in/og-privacy.jpg",
         width: 1200,
         height: 630,
         alt: "RoyalTech Innovation Privacy Policy",

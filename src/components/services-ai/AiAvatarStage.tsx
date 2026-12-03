@@ -6,6 +6,7 @@ import type {
   ServiceSpecialist,
 } from "@/data/services-ai-showcase";
 import ServiceIcon from "@/components/services-ai/ServiceIcon";
+import { useLiteMedia } from "@/hooks/useLiteMedia";
 import { useState, type CSSProperties } from "react";
 
 interface AiAvatarStageProps {
@@ -42,6 +43,7 @@ export default function AiAvatarStage({
   priority = false,
 }: AiAvatarStageProps) {
   void _hudMetrics;
+  const lite = useLiteMedia();
   const [videoFailed, setVideoFailed] = useState(!avatar.videoSrc);
   const [imageFailed, setImageFailed] = useState(!avatar.imageSrc);
 
@@ -57,7 +59,8 @@ export default function AiAvatarStage({
     "--avatar-secondary": avatar.secondaryHex,
   } as CSSProperties;
 
-  const showVideo = Boolean(avatar.videoSrc) && !videoFailed;
+  // Prefer still image on mobile — avatar video can be multi‑MB.
+  const showVideo = !lite && Boolean(avatar.videoSrc) && !videoFailed;
   const showImage = !showVideo && Boolean(avatar.imageSrc) && !imageFailed;
   const showHologramFallback = !showVideo && !showImage;
 

@@ -7,20 +7,33 @@ import type { Metadata } from "next";
 /* Imported after Header and Footer so these home-only overrides load after their base styles. */
 import "@/styles/home-theme.css";
 
+const SITE = "https://www.royaltechinnovation.co.in";
+
 export const metadata: Metadata = {
-  title: "RoyalTech Innovation | IT Solutions & Digital Services",
+  title:
+    "RoyalTech Innovation | IT Solutions, Website Development & SEO Company in Mohali",
   description:
-    "RoyalTech Innovation is an IT company in Mohali offering SaaS and custom software, website and mobile app development, SEO and digital marketing.",
-  // "RoyalTech Innovation delivers web development, mobile apps, custom software, UI/UX design and digital solutions to help businesses grow.",
+    "RoyalTech Innovation is an IT solutions company in Mohali offering website development, custom software, mobile apps, SEO, digital marketing, UI/UX, AI automation, and Cloud & DevOps for startups and enterprises.",
+  keywords: [
+    "IT company Mohali",
+    "website development Mohali",
+    "SEO company Punjab",
+    "custom software development India",
+    "mobile app development company",
+    "digital marketing services Mohali",
+    "AI automation company",
+  ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "RoyalTech Innovation | IT Solutions & Digital Services",
+    title:
+      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company",
     description:
-      "RoyalTech Innovation delivers website development, custom software, mobile apps, SEO and IT consulting services for growing businesses.",
+      "Website development, custom software, mobile apps, SEO and IT consulting for growing businesses across India, the UK, and the UAE.",
     url: "/",
     type: "website",
+    siteName: "RoyalTech Innovation",
   },
 };
 
@@ -29,11 +42,11 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://royaltechinnovation.co.in/#organization",
+      "@id": `${SITE}/#organization`,
       name: "RoyalTech Innovation",
-      url: "https://royaltechinnovation.co.in",
-      logo: "https://royaltechinnovation.co.in/royaltech-logo.png",
-      image: "https://royaltechinnovation.co.in/royaltech-logo.png",
+      url: SITE,
+      logo: `${SITE}/royaltech-logo.png`,
+      image: `${SITE}/royaltech-logo.png`,
       description:
         "IT solutions company and digital transformation partner delivering software development, website development, mobile apps, ERP, and IT consulting services.",
       email: "info@royaltechinnovation.co.in",
@@ -53,7 +66,7 @@ const jsonLd = {
         "https://www.instagram.com/royaltechinnovat/",
         "https://www.youtube.com/channel/UCD7X5YC7rSwiNjRv-02OJyg",
         "https://www.behance.net/royaltechinnovation",
-        "https://www.linkedin.com/company/143923623/",
+        "https://www.linkedin.com/company/royaltech-innovation/",
       ],
       knowsAbout: [
         "IT solutions",
@@ -64,24 +77,26 @@ const jsonLd = {
         "SEO",
         "digital marketing services",
         "IT consulting",
+        "AI agents",
+        "Cloud DevOps",
       ],
     },
     {
       "@type": "WebSite",
-      "@id": "https://royaltechinnovation.co.in/#website",
-      url: "https://royaltechinnovation.co.in",
+      "@id": `${SITE}/#website`,
+      url: SITE,
       name: "RoyalTech Innovation",
       publisher: {
-        "@id": "https://royaltechinnovation.co.in/#organization",
+        "@id": `${SITE}/#organization`,
       },
       inLanguage: "en",
     },
     {
       "@type": "LocalBusiness",
-      "@id": "https://royaltechinnovation.co.in/#localbusiness",
+      "@id": `${SITE}/#localbusiness`,
       name: "RoyalTech Innovation",
-      image: "https://royaltechinnovation.co.in/royaltech-logo.png",
-      url: "https://royaltechinnovation.co.in",
+      image: `${SITE}/royaltech-logo.png`,
+      url: SITE,
       telephone: "+91-86790-16505",
       address: {
         "@type": "PostalAddress",

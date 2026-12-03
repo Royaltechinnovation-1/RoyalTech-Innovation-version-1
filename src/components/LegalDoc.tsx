@@ -38,7 +38,7 @@ export default function LegalDoc({
     <div className="lg">
       <section className="lg-hero" aria-label={title}>
         <div className="lg-hero-bg" aria-hidden="true">
-          <Image src="/legal-hero-bg.jpg" alt="" fill priority sizes="100vw" />
+          <Image src="/legal-hero-bg.jpg" alt="RoyalTech Innovation legal information background" fill priority sizes="100vw" />
         </div>
         <div className="lg-shell lg-hero-copy">
           <p className="lg-badge">{badge}</p>

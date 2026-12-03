@@ -14,10 +14,12 @@ gsap.registerPlugin(ScrollTrigger);
  */
 function boot(setTouring: (v: boolean) => void): () => void {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const mobile = window.innerWidth < 768;
   const q = <T extends Element = HTMLElement>(sel: string) =>
     gsap.utils.toArray<T>(sel);
 
-  if (reduce) {
+  // Skip Lenis/GSAP heavy path on mobile — native scroll + static opacity.
+  if (reduce || mobile) {
     gsap.set("[data-reveal], [data-stagger] > *, .scrub-word", { opacity: 1 });
     gsap.set(".word-inner", { yPercent: 0 });
     return () => {};
@@ -36,8 +38,6 @@ function boot(setTouring: (v: boolean) => void): () => void {
   const tick = (time: number) => lenis.raf(time * 1000);
   gsap.ticker.add(tick);
   gsap.ticker.lagSmoothing(0);
-
-  const mobile = window.innerWidth < 768;
   const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   let depthMove: ((e: PointerEvent) => void) | null = null;
 

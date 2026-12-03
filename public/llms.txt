@@ -1,0 +1,30 @@
+# RoyalTech Innovation
+# https://www.royaltechinnovation.co.in
+
+> RoyalTech Innovation is an IT solutions and digital transformation company in Mohali, India. We build websites, custom software, mobile apps, AI solutions, CRM/ERP systems, SaaS products, UI/UX design, digital marketing, and Cloud & DevOps services for startups, SMEs, and enterprises in India, the UK, and the UAE.
+
+## Primary pages
+- Home: https://www.royaltechinnovation.co.in/
+- About: https://www.royaltechinnovation.co.in/about
+- Services: https://www.royaltechinnovation.co.in/services
+- Portfolio: https://www.royaltechinnovation.co.in/portfolio
+- Careers: https://www.royaltechinnovation.co.in/careers
+- Contact: https://www.royaltechinnovation.co.in/contact
+
+## Core services
+- Website development: https://www.royaltechinnovation.co.in/services/website-development
+- Mobile app development: https://www.royaltechinnovation.co.in/services/mobile-app-development
+- UI/UX design: https://www.royaltechinnovation.co.in/services/ui-ux-design
+- Custom software: https://www.royaltechinnovation.co.in/services/custom-software-development
+- Digital marketing & SEO: https://www.royaltechinnovation.co.in/services/digital-marketing
+- IT consulting: https://www.royaltechinnovation.co.in/services/it-consulting
+- AI agents & automation: https://www.royaltechinnovation.co.in/services/ai-agents-workflow-automation
+- Generative AI: https://www.royaltechinnovation.co.in/services/generative-ai-solutions
+- Cloud & DevOps: https://www.royaltechinnovation.co.in/services/cloud-devops
+- CRM development: https://www.royaltechinnovation.co.in/services/crm-development
+- ERP solutions: https://www.royaltechinnovation.co.in/services/erp-solutions
+- SaaS development: https://www.royaltechinnovation.co.in/services/saas-development
+
+## Contact
+- Email: info@royaltechinnovation.co.in
+- Location: Mohali, Punjab, India

@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+const host = "https://www.royaltechinnovation.co.in";
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
@@ -7,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/dashboard", "/login", "/api/"],
     },
-    sitemap: "https://royaltechinnovation.com/sitemap.xml",
-    host: "https://royaltechinnovation.com",
+    sitemap: `${host}/sitemap.xml`,
+    host,
   };
 }

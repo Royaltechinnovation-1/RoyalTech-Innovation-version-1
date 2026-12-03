@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const base = "https://royaltechinnovation.com";
+const base = "https://www.royaltechinnovation.co.in";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -20,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services/generative-ai-solutions",
     "/services/ai-powered-business-intelligence",
     "/services/machine-learning-predictive-analytics",
+    "/services/crm-development",
+    "/services/erp-solutions",
+    "/services/saas-development",
+    "/services/cloud-devops",
+    "/services/ecommerce-development",
+    "/services/management-systems",
     "/portfolio",
     "/careers",
     "/process",
@@ -34,6 +40,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: now,
     changeFrequency: path === "" ? "weekly" : "monthly",
     priority:
-      path === "" ? 1 : path === "/contact" || path === "/services" ? 0.9 : 0.7,
+      path === ""
+        ? 1
+        : path === "/contact" || path === "/services"
+          ? 0.9
+          : 0.7,
   }));
 }

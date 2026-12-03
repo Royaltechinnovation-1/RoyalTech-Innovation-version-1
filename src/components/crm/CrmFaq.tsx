@@ -69,7 +69,7 @@ export default function CrmFaq() {
           <div className="faq-box" aria-hidden="true">
             <Image
               src="/crm-service/faq.jpg"
-              alt=""
+              alt="CRM FAQ illustration"
               width={320}
               height={240}
               className="faq-img"

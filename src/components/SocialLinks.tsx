@@ -52,7 +52,7 @@ export default function SocialLinks({ className }: { className: string }) {
           key={item.brand}
           href={item.href}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           aria-label={item.label}
           className={`is-${item.brand}`}
         >

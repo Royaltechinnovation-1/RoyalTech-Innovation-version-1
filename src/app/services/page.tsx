@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description:
     "Explore RoyalTech Innovation's technology services through our AI-led digital specialists—web development, UI/UX design, mobile apps, custom software, generative AI, AI agents, CRM & ERP, SaaS, digital marketing, and Cloud & DevOps.",
   alternates: {
-    canonical: "https://royaltechinnovation.co.in/services",
+    canonical: "https://www.royaltechinnovation.co.in/services",
   },
   robots: {
     index: true,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     title: "IT Services & AI Technology Solutions | RoyalTech Innovation",
     description:
       "Meet the intelligence behind your digital future. Explore RoyalTech Innovation's full spectrum of web, mobile, AI, automation, CRM/ERP, SaaS, growth, and cloud services.",
-    url: "https://royaltechinnovation.co.in/services",
+    url: "https://www.royaltechinnovation.co.in/services",
     siteName: "RoyalTech Innovation",
     type: "website",
   },

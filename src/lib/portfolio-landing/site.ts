@@ -2,7 +2,7 @@
 export const site = {
   name: "RoyalTech Innovation",
   tagline: "Intelligent software, cloud and AI automation.",
-  website: "https://royaltechinnovation.co.in/",
+  website: "https://www.royaltechinnovation.co.in/",
   email: "info@royaltechinnovation.co.in",
   phone: "+91 86790 16505",
   phoneHref: "tel:+918679016505",

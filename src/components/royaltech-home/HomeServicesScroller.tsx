@@ -188,8 +188,11 @@ function ServiceCard({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={service.image}
-            alt=""
+            alt={`${service.title} service preview`}
             loading="lazy"
+            decoding="async"
+            width={640}
+            height={400}
             draggable={false}
             className="pointer-events-none absolute inset-y-0 right-0 h-full w-[60%] object-cover object-right [mask-image:linear-gradient(to_right,transparent,#000_35%)] [-webkit-mask-image:linear-gradient(to_right,transparent,#000_35%)]"
           />

@@ -1,4 +1,5 @@
 import { FormModalProvider } from "@/components/FormModal";
+import SiteAnalytics from "@/components/SiteAnalytics";
 import type { Metadata, Viewport } from "next";
 import { Outfit, Sora } from "next/font/google";
 import "./globals.css";
@@ -6,7 +7,7 @@ import ScrollToTop from "@/components/ScrollToTop";
 
 const outfit = Outfit({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -48,6 +49,11 @@ export const metadata: Metadata = {
     "web development company Punjab",
     "ERP CRM development",
     "UI UX design company",
+    "AI agents automation",
+    "generative AI solutions",
+    "Cloud DevOps company",
+    "SaaS development company",
+    "ecommerce website development",
   ],
   authors: [{ name: "RoyalTech Innovation" }],
   creator: "RoyalTech Innovation",
@@ -101,9 +107,20 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
+      <head>
+        <link rel="preconnect" href="https://res.cloudinary.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://res.cloudinary.com" />
+        <link rel="dns-prefetch" href="https://maps.google.com" />
+      </head>
       <body className={`${outfit.className} ${sora.variable}`}>
+        <a href="#main-content" className="skip-to-content">
+          Skip to main content
+        </a>
+        <SiteAnalytics />
         <ScrollToTop />
-        <FormModalProvider>{children}</FormModalProvider>
+        <FormModalProvider>
+          <div id="main-content">{children}</div>
+        </FormModalProvider>
       </body>
     </html>
   );

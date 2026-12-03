@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "RoyalTech Innovation offers custom CRM software development, lead management, sales automation, customer tracking and CRM solutions for growing businesses.",
 
   alternates: {
-    canonical: "https://royaltechinnovation.co.in/services/crm",
+    canonical: "https://www.royaltechinnovation.co.in/services/crm",
   },
 
   robots: {
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title: "IT Services & Software Solutions | RoyalTech Innovation",
     description:
       "Explore website development, custom software, mobile app development, digital marketing, UI/UX design, and IT consulting services by RoyalTech Innovation.",
-    url: "https://royaltechinnovation.co.in/services",
+    url: "https://www.royaltechinnovation.co.in/services",
     siteName: "RoyalTech Innovation",
     type: "website",
   },

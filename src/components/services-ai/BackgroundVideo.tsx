@@ -1,6 +1,7 @@
 "use client";
 
 import { SERVICES_BG_VIDEO_URL } from "@/data/services-ai-showcase";
+import { useLiteMedia } from "@/hooks/useLiteMedia";
 import { useEffect, useRef, useState } from "react";
 
 interface BackgroundVideoProps {
@@ -12,38 +13,48 @@ interface BackgroundVideoProps {
  * Full-page fixed cinematic background video.
  * Mounted once at the top level of the Services showcase so playback remains
  * completely continuous across scroll transitions and never restarts.
+ * Skipped on mobile / Save-Data — CSS fallback only (mobile Performance).
  */
 export default function BackgroundVideo({
   accentHex = "#38bdf8",
 }: BackgroundVideoProps) {
+  const lite = useLiteMedia();
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [videoFailed, setVideoFailed] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
+  const [shouldLoad, setShouldLoad] = useState(false);
 
+  // Defer background media until after first paint / idle (Performance).
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const update = () => setReducedMotion(mq.matches);
-    update();
-    mq.addEventListener("change", update);
-    return () => mq.removeEventListener("change", update);
-  }, []);
+    if (lite) return;
+    let cancelled = false;
+    const start = () => {
+      if (!cancelled) setShouldLoad(true);
+    };
+    if (typeof window !== "undefined" && "requestIdleCallback" in window) {
+      const id = window.requestIdleCallback(start, { timeout: 1800 });
+      return () => {
+        cancelled = true;
+        window.cancelIdleCallback(id);
+      };
+    }
+    const t = window.setTimeout(start, 400);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(t);
+    };
+  }, [lite]);
 
   useEffect(() => {
     const el = videoRef.current;
-    if (!el || videoFailed) return;
-    if (reducedMotion) {
-      el.pause();
-      return;
-    }
+    if (!el || videoFailed || !shouldLoad || lite) return;
     el.muted = true;
     const playPromise = el.play();
     if (playPromise && typeof playPromise.catch === "function") {
       playPromise.catch(() => {
-        // Autoplay blocked on strict mobile power-saving mode: keep graceful fallback visible.
         setVideoFailed(true);
       });
     }
-  }, [reducedMotion, videoFailed]);
+  }, [videoFailed, shouldLoad, lite]);
 
   return (
     <div
@@ -51,10 +62,9 @@ export default function BackgroundVideo({
       aria-hidden="true"
       style={{ ["--rts-bg-accent" as string]: accentHex }}
     >
-      {/* Graceful fallback backdrop: deep navy atmospheric mesh & subtle horizon grid */}
       <div className="rts-ai-bg__fallback" />
 
-      {!videoFailed && !reducedMotion && (
+      {!lite && !videoFailed && shouldLoad && (
         <video
           ref={videoRef}
           className="rts-ai-bg__video"
@@ -63,13 +73,12 @@ export default function BackgroundVideo({
           muted
           loop
           playsInline
-          preload="auto"
+          preload="none"
           disablePictureInPicture
           onError={() => setVideoFailed(true)}
         />
       )}
 
-      {/* Dark navy/black readability veil + subtle electric blue cinematic lighting */}
       <div className="rts-ai-bg__overlay" />
       <div className="rts-ai-bg__lighting" />
       <div className="rts-ai-bg__grid" />

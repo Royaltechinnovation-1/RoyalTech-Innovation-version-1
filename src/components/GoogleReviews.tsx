@@ -177,7 +177,7 @@ export default function GoogleReviews() {
                     <Image
                       className="grev-avatar-img"
                       src={review.photo}
-                      alt=""
+                      alt={`${review.name} profile photo`}
                       width={40}
                       height={40}
                     />

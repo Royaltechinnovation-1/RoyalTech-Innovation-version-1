@@ -25,6 +25,8 @@ Optional:
 - `DATA_DIR` — writable folder for `dashboard-store.json` (default: `./data`)
 - `LEADS_WEBHOOK_URL` — Google Apps Script Web App `/exec` URL (see `docs/GOOGLE-SHEETS-LEADS-SETUP.md`)
 - `LEADS_WEBHOOK_SECRET` — optional; sent as `X-Webhook-Secret` (not required for the default Apps Script)
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` — optional Google Analytics ID (`G-XXXXXXXX`)
+- `NEXT_PUBLIC_FB_PIXEL_ID` — optional Facebook Pixel ID
 
 ## Steps
 

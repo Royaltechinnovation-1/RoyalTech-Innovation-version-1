@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useLiteMedia } from "@/hooks/useLiteMedia";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/portfolio-landing/Icons";
 import {
   SocialIcon,
@@ -31,25 +32,35 @@ export default function SocialShowcase({ items }: { items: SocialItem[] }) {
 }
 
 function SocialCard({ item }: { item: SocialItem }) {
+  const lite = useLiteMedia();
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [activeSrc, setActiveSrc] = useState<string | undefined>(undefined);
   const meta = platformMeta[item.platform];
   const url = socialLinks[item.platform];
   const host = new URL(url).host.replace(/^www\./, "");
 
   useEffect(() => {
+    if (lite) {
+      setActiveSrc(undefined);
+      return;
+    }
     const el = videoRef.current;
     if (!el) return;
     el.muted = true;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) el.play().catch(() => {});
-        else el.pause();
+        if (entry.isIntersecting) {
+          setActiveSrc(item.video);
+          requestAnimationFrame(() => el.play().catch(() => {}));
+        } else {
+          el.pause();
+        }
       },
       { threshold: [0, 0.2], rootMargin: "0px 0px -8% 0px" },
     );
     io.observe(el);
     return () => io.disconnect();
-  }, []);
+  }, [lite, item.video]);
 
   return (
     <article className="glass group flex flex-col p-4">
@@ -68,18 +79,30 @@ function SocialCard({ item }: { item: SocialItem }) {
               {host}
             </span>
           </div>
-          <video
-            ref={videoRef}
-            src={item.video}
-            poster={item.poster}
-            className="block w-full object-cover"
-            style={{ aspectRatio: item.aspect }}
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            aria-label={`${meta.label} profile recording`}
-          />
+          {lite ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={item.poster}
+              alt={`${meta.label} profile preview`}
+              className="block w-full object-cover"
+              style={{ aspectRatio: item.aspect }}
+              loading="lazy"
+              decoding="async"
+            />
+          ) : (
+            <video
+              ref={videoRef}
+              src={activeSrc}
+              poster={item.poster}
+              className="block w-full object-cover"
+              style={{ aspectRatio: item.aspect }}
+              muted
+              loop
+              playsInline
+              preload="none"
+              aria-label={`${meta.label} profile recording`}
+            />
+          )}
         </div>
       </div>
 

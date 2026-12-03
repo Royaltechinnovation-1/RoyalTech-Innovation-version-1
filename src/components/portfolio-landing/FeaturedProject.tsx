@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useLiteMedia } from "@/hooks/useLiteMedia";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/portfolio-landing/Icons";
 import { PROJECT_VIDEO_DWELL_MS } from "@/lib/portfolio-landing/site";
 
@@ -47,25 +48,35 @@ export default function FeaturedProject({
   badge = "Live demo",
   ctaLabel = "Visit live project",
 }: FeaturedProjectData) {
+  const lite = useLiteMedia();
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [activeSrc, setActiveSrc] = useState<string | undefined>(undefined);
   const isCard = layout === "card";
   const host = url ? new URL(url).host : "Dynamic UI/UX design";
 
   useEffect(() => {
+    if (lite) {
+      setActiveSrc(undefined);
+      return;
+    }
     const el = videoRef.current;
     if (!el) return;
     el.muted = true;
 
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) el.play().catch(() => {});
-        else el.pause();
+        if (entry.isIntersecting) {
+          setActiveSrc(video);
+          requestAnimationFrame(() => el.play().catch(() => {}));
+        } else {
+          el.pause();
+        }
       },
       { threshold: [0, 0.2], rootMargin: "0px 0px -8% 0px" },
     );
     io.observe(el);
     return () => io.disconnect();
-  }, []);
+  }, [lite, video]);
 
   return (
     <article
@@ -108,18 +119,30 @@ export default function FeaturedProject({
             aria-label={`Enquire about a project like ${title}`}
             className="group/video relative block w-full cursor-pointer text-left"
           >
-            <video
-              ref={videoRef}
-              src={video}
-              poster={poster}
-              className="block w-full object-cover"
-              style={{ aspectRatio: aspect }}
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              aria-label={`Demo of ${title}`}
-            />
+            {lite ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={poster}
+                alt={`Preview of ${title}`}
+                className="block w-full object-cover"
+                style={{ aspectRatio: aspect }}
+                loading="lazy"
+                decoding="async"
+              />
+            ) : (
+              <video
+                ref={videoRef}
+                src={activeSrc}
+                poster={poster}
+                className="block w-full object-cover"
+                style={{ aspectRatio: aspect }}
+                muted
+                loop
+                playsInline
+                preload="none"
+                aria-label={`Demo of ${title}`}
+              />
+            )}
             <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-center bg-gradient-to-t from-black/75 via-black/20 to-transparent px-4 pb-4 pt-16 opacity-100 transition-opacity duration-500 md:opacity-0 md:group-hover/video:opacity-100 md:group-focus-visible/video:opacity-100">
               <span className="inline-flex items-center gap-2 rounded-full border border-gold/50 bg-[#020617]/85 px-4 py-2 text-[0.68rem] tracking-[0.2em] text-white uppercase backdrop-blur">
                 Click to enquire about a similar project{" "}

@@ -62,7 +62,7 @@ export const metadata: Metadata = {
 };
 
 /* The homepage already defines the full Organization node; reference it by @id here. */
-const ORGANIZATION_ID = "https://royaltechinnovation.co.in/#organization";
+const ORGANIZATION_ID = "https://www.royaltechinnovation.co.in/#organization";
 
 const jsonLd = {
   "@context": "https://schema.org",

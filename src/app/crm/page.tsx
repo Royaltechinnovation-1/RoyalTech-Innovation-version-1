@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     "business CRM solutions",
   ],
   alternates: {
-    canonical: "https://royaltechinnovation.co.in/crm",
+    canonical: "https://www.royaltechinnovation.co.in/crm",
   },
   openGraph: {
     title: "CRM Software & Lead Management | RoyalTech Innovation",
     description:
       "Manage leads, automate sales and track your pipeline with custom CRM software from RoyalTech Innovation.",
-    url: "https://royaltechinnovation.co.in/crm",
+    url: "https://www.royaltechinnovation.co.in/crm",
     siteName: "RoyalTech Innovation",
     type: "website",
   },

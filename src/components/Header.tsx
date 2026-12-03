@@ -495,6 +495,10 @@ function ServiceMega({
               className="sh-mega-art"
               src="/featured/robot-team.png"
               alt="RoyalTech Innovation robot mascot shaking hands with a client and holding the company sign"
+              width={640}
+              height={400}
+              loading="lazy"
+              decoding="async"
             />
             <strong>Build Smarter, Grow Faster</strong>
             <p>

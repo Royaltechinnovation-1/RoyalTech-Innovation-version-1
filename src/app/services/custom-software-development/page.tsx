@@ -70,7 +70,7 @@ export const metadata: Metadata = {
 };
 
 /* The homepage already defines the full Organization node; reference it by @id here. */
-const ORGANIZATION_ID = "https://royaltechinnovation.co.in/#organization";
+const ORGANIZATION_ID = "https://www.royaltechinnovation.co.in/#organization";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -91,7 +91,7 @@ const jsonLd = {
       headline: SEO_H1,
       description: SEO_DESCRIPTION,
       inLanguage: "en-IN",
-      isPartOf: { "@id": "https://royaltechinnovation.co.in/#website" },
+      isPartOf: { "@id": "https://www.royaltechinnovation.co.in/#website" },
       breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
       about: { "@id": `${PAGE_URL}#service` },
     },

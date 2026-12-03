@@ -69,7 +69,7 @@ export default function FaqSection() {
           <div className="faq-box" aria-hidden="true">
             <Image
               src="/crm/faq.jpg"
-              alt=""
+              alt="CRM support and FAQ visual"
               width={320}
               height={240}
               className="faq-img"
