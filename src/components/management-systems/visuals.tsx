@@ -32,7 +32,6 @@
 } from "lucide-react";
 import {
   Dot,
-  IllustrationNote,
   Metric,
   MiniNode,
   PanelLabel,
@@ -253,7 +252,6 @@ export function IntroVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -354,7 +352,6 @@ export function LmsVisual() {
         <GraduationCap size={14} /> <span>Student learning portal</span>
         <b>connected</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -440,7 +437,6 @@ export function OnlineLearningVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -537,7 +533,6 @@ export function StudentManagementVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -620,7 +615,6 @@ export function ExaminationVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -709,7 +703,6 @@ export function CourseManagementVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -748,7 +741,6 @@ export function FeatureVisual({ id }: { id: string }) {
           <TinyChart line={learningLine} fillId={`msFeature${id}`} />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -800,7 +792,6 @@ export function EcosystemVisual() {
           />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -846,7 +837,6 @@ export function EnvironmentVisual({ id }: { id: string }) {
           <ModuleRow title="Reporting" meta="sample" value={82} />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -966,7 +956,6 @@ export function AnalyticsVisual() {
           <StatusLine label="Exam reports" value="draft" state="warn" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1054,7 +1043,6 @@ export function ClassroomVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1096,7 +1084,6 @@ export function IntegrationVisual() {
         />
         <StatusLine label="Connected services" value="7 sample" state="run" />
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1147,7 +1134,6 @@ export function TechnologyVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1202,7 +1188,6 @@ export function IndustriesVisual() {
           <TinyChart line={attendanceLine} fillId="msOrgActivity" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1238,7 +1223,6 @@ export function WhyVisual() {
         <span>Custom education software</span>
         <b>built around requirements</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1352,7 +1336,6 @@ export function SecurityVisual() {
           </div>
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1411,7 +1394,6 @@ export function BenefitsVisual() {
           <StatusLine label="Reporting" value="available" state="run" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1466,7 +1448,6 @@ export function CtaVisual() {
         <PanelLabel>Learning activity</PanelLabel>
         <TinyChart line={learningLine} fillId="msCtaLearning" />
       </Window>
-      <IllustrationNote />
     </div>
   );
 }

@@ -1,92 +1,7 @@
 "use client";
 
-import { ChevronDown } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
-
-export function FaqAccordion({
-  items,
-}: {
-  items: readonly { question: string; answer: string }[];
-}) {
-  const [open, setOpen] = useState<number | null>(0);
-  const baseId = useId();
-  const listRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const list = listRef.current;
-    const intro = list
-      ?.closest(".crm-faq-layout")
-      ?.querySelector<HTMLElement>(".crm-faq-intro");
-    if (!list || !intro) return;
-
-    const syncHeight = () => {
-      list.style.height = `${intro.offsetHeight}px`;
-    };
-
-    syncHeight();
-
-    const observer =
-      typeof ResizeObserver === "undefined"
-        ? null
-        : new ResizeObserver(syncHeight);
-    observer?.observe(intro);
-    window.addEventListener("resize", syncHeight);
-
-    return () => {
-      observer?.disconnect();
-      window.removeEventListener("resize", syncHeight);
-      list.style.height = "";
-    };
-  }, []);
-
-  return (
-    <div className="crm-faq-list" ref={listRef}>
-      {items.map((item, index) => {
-        const isOpen = open === index;
-        const panelId = `${baseId}-panel-${index}`;
-        const buttonId = `${baseId}-button-${index}`;
-        return (
-          <div
-            className={`crm-faq-item${isOpen ? " is-open" : ""}`}
-            key={item.question}
-          >
-            <h3>
-              <button
-                type="button"
-                id={buttonId}
-                className="crm-faq-trigger"
-                aria-expanded={isOpen}
-                aria-controls={panelId}
-                onClick={() => setOpen(isOpen ? null : index)}
-              >
-                <span className="crm-faq-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="crm-faq-question">{item.question}</span>
-                <ChevronDown
-                  className="crm-faq-chevron"
-                  size={18}
-                  aria-hidden="true"
-                />
-              </button>
-            </h3>
-            <div
-              className="crm-faq-panel"
-              id={panelId}
-              role="region"
-              aria-labelledby={buttonId}
-              aria-hidden={!isOpen}
-            >
-              <div className="crm-faq-panel-inner">
-                <p>{item.answer}</p>
-              </div>
-            </div>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
+import { useTabListScroll } from "../useTabListScroll";
 
 export type TabItem = {
   id: string;
@@ -106,6 +21,8 @@ export function TabShowcase({
   const [active, setActive] = useState(0);
   const baseId = useId();
   const tabsRef = useRef<HTMLDivElement>(null);
+
+  useTabListScroll(tabsRef, active);
 
   const onKeyDown = (
     event: React.KeyboardEvent<HTMLButtonElement>,

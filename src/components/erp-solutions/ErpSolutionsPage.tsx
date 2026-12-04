@@ -9,7 +9,6 @@ import {
   Database,
   LayoutDashboard,
   LockKeyhole,
-  MapPin,
   Plug,
   ShieldCheck,
 } from "lucide-react";
@@ -30,7 +29,9 @@ import {
   whyChoose,
   workflowSteps,
 } from "./data";
-import { FaqAccordion, ScrollReveal, TabShowcase } from "./interactions";
+import { FaqAccordion } from "@/components/service-faq/FaqAccordion";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
+import { ScrollReveal, TabShowcase } from "./interactions";
 import {
   CheckItem,
   Dot,
@@ -43,7 +44,6 @@ import {
 import {
   AnalyticsVisual,
   BenefitsVisual,
-  CtaVisual,
   CustomErpVisual,
   EcosystemVisual,
   EnvironmentVisual,
@@ -632,9 +632,9 @@ function Process() {
         <ol className="erp-process-timeline" data-reveal>
           {processSteps.map((step) => (
             <li className="erp-process-step" key={step.number}>
-              <div className="erp-process-node">
+              {/* <div className="erp-process-node">
                 <span>{step.number}</span>
-              </div>
+              </div> */}
               <ProcessMiniVisual kind={step.visual} />
               <h3>{step.title}</h3>
               <p>{step.text}</p>
@@ -783,8 +783,8 @@ function FaqSection() {
       id="faq"
       aria-labelledby="erp-faq-title"
     >
-      <div className="erp-container erp-faq-layout">
-        <div className="erp-faq-intro" data-reveal>
+      <div className="erp-container erp-faq-layout" data-faq-layout>
+        <div className="erp-faq-intro" data-faq-intro data-reveal>
           <SectionHeading
             id="erp-faq-title"
             eyebrow="FAQ"
@@ -807,7 +807,7 @@ function FaqSection() {
           </div>
         </div>
         <div data-reveal>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={faqs} prefix="erp" />
         </div>
       </div>
     </section>
@@ -857,59 +857,19 @@ function RelatedServices() {
 
 function FinalCta() {
   return (
-    <section
-      className="erp-section erp-final-cta"
+    <FinalCtaSection
       id="contact"
-      aria-labelledby="erp-final-title"
-    >
-      <div className="erp-cta-bg" aria-hidden="true" />
-      <div className="erp-container erp-final-cta-inner">
-        <div className="erp-final-cta-copy">
-          <Eyebrow light>Start a Conversation</Eyebrow>
-          <h2 id="erp-final-title">
-            Ready to Connect Your Business With a Custom ERP Solution?
-          </h2>
-          <p>
-            Whether you need custom ERP software, inventory management systems,
-            HR management applications, finance management solutions, or supply
-            chain management software, RoyalTech Innovation can help you plan
-            and develop an ERP solution tailored to your business.
-          </p>
-          <div className="erp-hero-actions">
-            <PrimaryCta
-              variant="light"
-              service="Custom ERP Development"
-              source="erp-final-primary"
-            >
-              Start Your ERP Project
-            </PrimaryCta>
-            <PrimaryCta
-              variant="outline"
-              service="ERP Consultation"
-              source="erp-final-secondary"
-            >
-              Discuss Your Requirements
-            </PrimaryCta>
-          </div>
-          <div className="erp-final-contact">
-            <a
-              href="tel:+918679016505"
-              aria-label="Call now: +91 86790 16505"
-              title="+91 86790 16505"
-            >
-              Call Now
-            </a>
-            <a href="mailto:info@royaltechinnovation.co.in">
-              info@royaltechinnovation.co.in
-            </a>
-            <span>
-              <MapPin size={14} /> CP 67, Mohali, Punjab
-            </span>
-          </div>
-        </div>
-        <CtaVisual />
-      </div>
-    </section>
+      titleId="erp-final-title"
+      tag="Start a Conversation"
+      title="Ready to Connect Your Business With a Custom ERP Solution?"
+      description="Whether you need custom ERP software, inventory management systems, HR management applications, finance management solutions, or supply chain management software, RoyalTech Innovation can help you plan and develop an ERP solution tailored to your business."
+      primaryLabel="Start Your ERP Project"
+      secondaryLabel="Discuss Your Requirements"
+      primaryService="Custom ERP Development"
+      secondaryService="ERP Consultation"
+      primarySource="erp-final-primary"
+      secondarySource="erp-final-secondary"
+    />
   );
 }
 

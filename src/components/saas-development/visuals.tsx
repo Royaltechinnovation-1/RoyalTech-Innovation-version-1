@@ -39,7 +39,6 @@ import {
 } from "lucide-react";
 import {
   Dot,
-  IllustrationNote,
   Metric,
   MiniNode,
   PanelLabel,
@@ -213,7 +212,6 @@ export function HeroVisual() {
         <span>user provisioning</span>
         <b>synced</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -305,7 +303,6 @@ export function IntroVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -366,7 +363,6 @@ export function CustomSaasVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -457,7 +453,6 @@ export function ProductDevVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -539,7 +534,6 @@ export function SubscriptionVisual() {
           ))}
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -607,7 +601,6 @@ export function MultiTenantVisual() {
         <ShieldCheck size={13} /> Logical separation depends on architecture,
         data models and access controls agreed for the project.
       </p>
-      <IllustrationNote />
     </div>
   );
 }
@@ -650,7 +643,6 @@ export function IntegrationVisual() {
         <StatusLine label="Invoice events" value="queued" state="warn" />
         <StatusLine label="Analytics feed" value="connected" />
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -886,8 +878,7 @@ export function BusinessModelVisual({ id }: { id: string }) {
             </div>
             <TinyChart line={chartTwo} fillId="modelPortalChart" />
           </Window>
-          <IllustrationNote />
-        </div>
+            </div>
       );
     case "custom-products":
       return <CustomSaasVisual />;
@@ -925,8 +916,7 @@ export function BusinessModelVisual({ id }: { id: string }) {
             </div>
             <StatusLine label="Workflow queue" value="8 active" state="run" />
           </Window>
-          <IllustrationNote />
-        </div>
+            </div>
       );
   }
 }
@@ -1038,7 +1028,6 @@ export function AnalyticsVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1116,7 +1105,6 @@ export function IntegrationEcosystemVisual() {
         <StatusLine label="API events" value="connected" />
         <StatusLine label="Workflow rules" value="8 configured" />
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1167,7 +1155,6 @@ export function ArchitectureVisual() {
           <StatusLine label="APIs" value="connected" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1254,7 +1241,6 @@ export function WhyVisual() {
           <TinyChart line={chartThree} fillId="whySaasChart" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1345,7 +1331,6 @@ export function SecurityVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1413,9 +1398,6 @@ export function BenefitsVisual() {
           <StatusLine label="Software services" value="connected" state="run" />
         </div>
       </div>
-      <IllustrationNote>
-        Conceptual workflow comparison · illustrative
-      </IllustrationNote>
     </div>
   );
 }

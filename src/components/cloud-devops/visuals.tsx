@@ -27,7 +27,6 @@ import {
 import {
   Bar,
   Dot,
-  IllustrationNote,
   Metric,
   ResourceRow,
   StatusLine,
@@ -153,7 +152,6 @@ export function IntroVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -260,7 +258,6 @@ export function InfrastructureVisual() {
           <Metric label="Alerts" value="00" unit="open" tone="green" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -355,7 +352,6 @@ export function MigrationVisual() {
           <CircleCheck size={13} /> Rollback plan documented
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -450,7 +446,6 @@ export function AppDevVisual() {
           </aside>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -533,7 +528,6 @@ export function PipelineVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -623,7 +617,6 @@ export function ServerVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1022,7 +1015,6 @@ export function MonitoringVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1108,7 +1100,6 @@ export function DevOpsVisual() {
           <StatusLine label="Post-deploy checks" value="queued" state="warn" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1207,7 +1198,6 @@ export function MigrationJourneyVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1309,7 +1299,6 @@ export function WhyVisual() {
           <TinyChart line={chartTwo} fillId="whyFill" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1379,7 +1368,6 @@ export function SecurityVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1451,9 +1439,6 @@ export function BenefitsVisual() {
           <StatusLine label="Infrastructure view" value="centralized" />
         </div>
       </div>
-      <IllustrationNote>
-        Conceptual workflow comparison · illustrative
-      </IllustrationNote>
     </div>
   );
 }
@@ -1506,7 +1491,6 @@ export function ProcessMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="cd-process-mini" aria-hidden="true">
       <span>{icons[kind] ?? <Layers3 size={15} />}</span>
-      
     </div>
   );
 }
@@ -1524,8 +1508,7 @@ export function WorkflowMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="cd-workflow-mini" aria-hidden="true">
       <span>{icons[kind] ?? <Layers3 size={15} />}</span>
-      <i />
-      <i />
+     
     </div>
   );
 }

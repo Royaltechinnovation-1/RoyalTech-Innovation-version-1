@@ -9,7 +9,6 @@ import {
   GraduationCap,
   LayoutDashboard,
   LockKeyhole,
-  MapPin,
   Plug,
   ShieldCheck,
   Sparkles,
@@ -31,7 +30,9 @@ import {
   whyChoose,
   workflowSteps,
 } from "./data";
-import { FaqAccordion, ScrollReveal, TabShowcase } from "./interactions";
+import { FaqAccordion } from "@/components/service-faq/FaqAccordion";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
+import { ScrollReveal, TabShowcase } from "./interactions";
 import {
   CheckItem,
   Dot,
@@ -46,7 +47,6 @@ import {
   BenefitsVisual,
   ClassroomVisual,
   CourseManagementVisual,
-  CtaVisual,
   EnvironmentVisual,
   ExaminationVisual,
   FeatureVisual,
@@ -787,8 +787,8 @@ function FaqSection() {
       id="faq"
       aria-labelledby="ms-faq-title"
     >
-      <div className="ms-container ms-faq-layout">
-        <div className="ms-faq-intro" data-reveal>
+      <div className="ms-container ms-faq-layout" data-faq-layout>
+        <div className="ms-faq-intro" data-faq-intro data-reveal>
           <SectionHeading
             id="ms-faq-title"
             eyebrow="FAQ"
@@ -813,7 +813,7 @@ function FaqSection() {
           </div>
         </div>
         <div data-reveal>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={faqs} prefix="ms" />
         </div>
       </div>
     </section>
@@ -857,60 +857,19 @@ function RelatedServices() {
 
 function FinalCta() {
   return (
-    <section
-      className="ms-section ms-final-cta"
+    <FinalCtaSection
       id="contact"
-      aria-labelledby="ms-final-title"
-    >
-      <div className="ms-cta-bg" aria-hidden="true" />
-      <div className="ms-container ms-final-cta-inner">
-        <div className="ms-final-cta-copy">
-          <Eyebrow light>Start a Conversation</Eyebrow>
-          <h2 id="ms-final-title">
-            Ready to Build Your Digital Education Platform?
-          </h2>
-          <p>
-            Whether you need custom LMS development, an online learning
-            platform, student management software, an online examination system,
-            or course management software, RoyalTech Innovation can help you
-            plan and develop an education software solution tailored to your
-            requirements.
-          </p>
-          <div className="ms-hero-actions">
-            <PrimaryCta
-              variant="light"
-              service="Education Management System"
-              source="management-final-primary"
-            >
-              Start Your Education Software Project
-            </PrimaryCta>
-            <PrimaryCta
-              variant="outline"
-              service="Education Software Consultation"
-              source="management-final-secondary"
-            >
-              Discuss Your Requirements
-            </PrimaryCta>
-          </div>
-          <div className="ms-final-contact">
-            <a
-              href="tel:+918679016505"
-              aria-label="Call now: +91 86790 16505"
-              title="+91 86790 16505"
-            >
-              Call Now
-            </a>
-            <a href="mailto:info@royaltechinnovation.co.in">
-              info@royaltechinnovation.co.in
-            </a>
-            <span>
-              <MapPin size={14} /> CP 67, Mohali, Punjab
-            </span>
-          </div>
-        </div>
-        <CtaVisual />
-      </div>
-    </section>
+      titleId="ms-final-title"
+      tag="Start a Conversation"
+      title="Ready to Build Your Digital Education Platform?"
+      description="Whether you need custom LMS development, an online learning platform, student management software, an online examination system, or course management software, RoyalTech Innovation can help you plan and develop an education software solution tailored to your requirements."
+      primaryLabel="Start Your Education Software Project"
+      secondaryLabel="Discuss Your Requirements"
+      primaryService="Education Management System"
+      secondaryService="Education Software Consultation"
+      primarySource="management-final-primary"
+      secondarySource="management-final-secondary"
+    />
   );
 }
 

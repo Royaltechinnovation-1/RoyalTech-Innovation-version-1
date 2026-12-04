@@ -35,9 +35,9 @@
   color: inherit;
 }
 
-.cd-page button {
+/* .cd-page button {
   font: inherit;
-}
+} */
 
 .cd-page h1,
 .cd-page h2,
@@ -2197,7 +2197,23 @@
   overflow-x: auto;
   border-bottom: 1px solid var(--cd-line);
   background: #f5f9fc;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cd-tab-list.is-scrollable {
+  cursor: grab;
+}
+
+.cd-tab-list.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.cd-tab-list::-webkit-scrollbar {
+  display: none;
 }
 
 .cd-tab {
@@ -2572,7 +2588,7 @@
 }
 
 .cd-monitoring-copy .cd-btn {
-  margin-top: 6px;
+  margin: 6px;
 }
 
 .cd-monitor-metrics {
@@ -2701,7 +2717,7 @@
 }
 
 .cd-devops-flow-labels {
-  margin-top: 18px;
+  margin: 18px;
 }
 
 .cd-code-window {
@@ -2985,6 +3001,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
+  margin-bottom: 15px;
 }
 
 .cd-tech-card {
@@ -3337,6 +3354,7 @@
   margin: 20px 0 0;
   padding: 0;
   list-style: none;
+  margin-bottom: 15px;
 }
 
 .cd-security-list li {
@@ -4227,6 +4245,13 @@
 }
 
 @media (max-width: 520px) {
+    .cd-workflow,
+  .cd-process-timeline,
+  .cd-tech-grid,
+  .cd-benefit-grid,
+  .cd-related-grid {
+    grid-template-columns: 1fr;
+  }
   .cd-hero-actions .cd-btn {
     width: 100%;
   }
@@ -4471,16 +4496,16 @@
 .cd-page .cd-tab-list,
 .cd-page .cd-env-tabs,
 .cd-page .cd-service-block,
-.cd-page .cd-service-visual,
-.cd-page .cd-capability-panel,
+/* .cd-page .cd-service-visual, */
+/* .cd-page .cd-capability-panel, */
 .cd-page .cd-capability-visual,
-.cd-page .cd-capability-detail,
+/* .cd-page .cd-capability-detail, */
 .cd-page .cd-capability-metric,
-.cd-page .cd-cap-visual,
+/* .cd-page .cd-cap-visual, */
 .cd-page .cd-cap-chart,
-.cd-page .cd-cap-map,
+/* .cd-page .cd-cap-map, */
 .cd-page .cd-cap-meter,
-.cd-page .cd-cap-rows,
+/* .cd-page .cd-cap-rows, */
 /* .cd-page .cd-solution-panel, */
 .cd-page .cd-solution-visual,
 .cd-page .cd-solution-dashboard,
@@ -4489,7 +4514,7 @@
 .cd-page .cd-migration-dashboard,
 .cd-page .cd-migration-journey,
 .cd-page .cd-devops-pipeline,
-.cd-page .cd-devops-dashboard,
+/* .cd-page .cd-devops-dashboard, */
 .cd-page .cd-pipeline-window,
 .cd-page .cd-pipeline-dashboard,
 .cd-page .cd-monitoring-window,
@@ -4498,11 +4523,11 @@
 /* .cd-page .cd-modernization-visual, */
 .cd-page .cd-infra-window,
 /* .cd-page .cd-infra-dashboard, */
-.cd-page .cd-infra-grid,
-.cd-page .cd-infra-side,
+/* .cd-page .cd-infra-grid, */
+/* .cd-page .cd-infra-side, */
 .cd-page .cd-journey-window,
 /* .cd-page .cd-journey-dashboard, */
-.cd-page .cd-journey-grid,
+/* .cd-page .cd-journey-grid, */
 .cd-page .cd-workflow-step,
 .cd-page .cd-process-step,
 .cd-page .cd-industry-row,
@@ -4516,7 +4541,7 @@
 .cd-page .cd-security-matrix,
 .cd-page .cd-why-window-main,
 .cd-page .cd-why-window-small,
-.cd-page .cd-why-stack,
+/* .cd-page .cd-why-stack, */
 .cd-page .cd-why-status,
 .cd-page .cd-why-deploy,
 .cd-page .cd-why-map,
@@ -4526,7 +4551,7 @@
 .cd-page .cd-benefits-visual,
 .cd-page .cd-before,
 .cd-page .cd-after,
-.cd-page .cd-after-grid,
+/* .cd-page .cd-after-grid, */
 .cd-page .cd-before-console,
 /* .cd-page .cd-tech-ecosystem, */
 /* .cd-page .cd-tech-panels, */
@@ -4536,7 +4561,7 @@
 .cd-page .cd-cta-window,
 .cd-page .cd-intro-window,
 /* .cd-page .cd-intro-metrics, */
-.cd-page .cd-intro-environments,
+/* .cd-page .cd-intro-environments, */
 .cd-page .cd-hero-visual,
 .cd-page .cd-hero-window,
 .cd-page .cd-hero-window-grid,
@@ -4691,7 +4716,7 @@
 .cd-page .cd-faq-item.is-open .cd-faq-chevron,
 .cd-page .cd-security-list li svg,
 .cd-page .cd-security-copy .cd-security-highlight svg,
-.cd-page .cd-faq-help-icon,
+/* .cd-page .cd-faq-help-icon, */
 .cd-page .cd-tech-arrow,
 .cd-page .cd-flow-arrow,
 .cd-page .cd-benefit-arrow,

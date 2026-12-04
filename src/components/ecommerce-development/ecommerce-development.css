@@ -2219,7 +2219,23 @@
   overflow-x: auto;
   border-bottom: 1px solid var(--ec-line);
   background: #f5f9fc;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ec-tab-list.is-scrollable {
+  cursor: grab;
+}
+
+.ec-tab-list.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.ec-tab-list::-webkit-scrollbar {
+  display: none;
 }
 
 .ec-tab {

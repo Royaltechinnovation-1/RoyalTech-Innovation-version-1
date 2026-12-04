@@ -34,7 +34,6 @@ import {
 } from "lucide-react";
 import {
   Dot,
-  IllustrationNote,
   Metric,
   MiniNode,
   PanelLabel,
@@ -253,7 +252,6 @@ export function IntroVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -354,7 +352,6 @@ export function CustomErpVisual() {
         <Layers3 size={14} /> <span>Custom ERP architecture</span>
         <b>modular</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -439,7 +436,6 @@ export function InventoryVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -536,7 +532,6 @@ export function HrVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -627,7 +622,6 @@ export function FinanceVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -716,7 +710,6 @@ export function SupplyChainVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -755,7 +748,6 @@ export function FeatureVisual({ id }: { id: string }) {
           <TinyChart line={performanceLine} fillId={`erpFeature${id}`} />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -814,7 +806,6 @@ export function EcosystemVisual() {
           />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -860,7 +851,6 @@ export function EnvironmentVisual({ id }: { id: string }) {
           <ModuleRow title="Reporting" meta="sample" value={82} />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -878,11 +868,11 @@ export function WorkflowMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="erp-workflow-mini" aria-hidden="true">
       <span>{map[kind] ?? <Layers3 size={17} />}</span>
-      <div>
+      {/* <div>
         <i />
         <i />
         <i />
-      </div>
+      </div> */}
     </div>
   );
 }
@@ -984,7 +974,6 @@ export function AnalyticsVisual() {
           <StatusLine label="Supply report" value="draft" state="warn" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1043,7 +1032,6 @@ export function WorkflowProcessVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1086,7 +1074,6 @@ export function IntegrationVisual() {
         />
         <StatusLine label="Connected services" value="8 sample" state="run" />
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1135,7 +1122,6 @@ export function TechnologyVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1186,7 +1172,6 @@ export function IndustriesVisual() {
           <TinyChart line={financeLine} fillId="erpOrgActivity" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1222,7 +1207,6 @@ export function WhyVisual() {
         <span>Custom ERP software</span>
         <b>built around operations</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1241,10 +1225,10 @@ export function ProcessMiniVisual({ kind }: { kind: string }) {
   return (
     <div className="erp-process-mini" aria-hidden="true">
       <span>{map[kind] ?? <Layers3 size={17} />}</span>
-      <div>
+      {/* <div>
         <i />
         <i />
-      </div>
+      </div> */}
     </div>
   );
 }
@@ -1336,7 +1320,6 @@ export function SecurityVisual() {
           </div>
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1395,7 +1378,6 @@ export function BenefitsVisual() {
           <StatusLine label="Reporting" value="available" state="run" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1450,7 +1432,6 @@ export function CtaVisual() {
         <PanelLabel>Financial activity</PanelLabel>
         <TinyChart line={performanceLine} fillId="erpCtaPerformance" />
       </Window>
-      <IllustrationNote />
     </div>
   );
 }

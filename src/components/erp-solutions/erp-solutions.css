@@ -33,9 +33,9 @@
   color: inherit;
 }
 
-.erp-page button {
+/* .erp-page button {
   font: inherit;
-}
+} */
 
 .erp-page h1,
 .erp-page h2,
@@ -582,6 +582,7 @@
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 22px;
+  align-items: center;
 }
 
 .erp-hero-keywords span {
@@ -2209,7 +2210,23 @@
   overflow-x: auto;
   border-bottom: 1px solid var(--erp-line);
   background: #f5f9fc;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.erp-tab-list.is-scrollable {
+  cursor: grab;
+}
+
+.erp-tab-list.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.erp-tab-list::-webkit-scrollbar {
+  display: none;
 }
 
 .erp-tab {
@@ -8707,11 +8724,11 @@
   color: #0a9bb9;
 }
 
-.erp-workflow-mini > div {
+/* .erp-workflow-mini > div {
   display: flex;
   flex-direction: column;
   gap: 3px;
-}
+} */
 
 .erp-workflow-mini i {
   width: 16px;
@@ -8754,7 +8771,7 @@
   margin-bottom: 22px;
 }
 .erp-analytics-copy .erp-btn {
-  margin-top: 4px;
+  margin: 4px;
 }
 
 .erp-analytics-visual {
@@ -9678,11 +9695,11 @@
   color: #0a9bb9;
 }
 
-.erp-process-mini > div {
+/* .erp-process-mini > div {
   display: flex;
   flex-direction: column;
   gap: 3px;
-}
+} */
 
 .erp-process-mini i {
   width: 18px;
@@ -10839,7 +10856,7 @@
 .erp-page .erp-industry-row,
 .erp-page .erp-industries-aside,
 .erp-page .erp-faq-help,
-.erp-page .erp-faq-item,
+/* .erp-page .erp-faq-item, */
 .erp-page .erp-related-link,
 .erp-page .erp-integration-highlight,
 .erp-page .erp-integration-visual,
@@ -11057,9 +11074,9 @@
   border-color: rgba(103, 232, 249, 0.2);
 }
 
-.erp-page .erp-workflow-step:not(:last-child)::after {
+/* .erp-page .erp-workflow-step:not(:last-child)::after {
   color: rgba(103, 232, 249, 0.5);
-}
+} */
 
 .erp-page .erp-hero-bg {
   background-image:

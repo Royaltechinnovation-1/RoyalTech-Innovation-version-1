@@ -228,7 +228,7 @@ function LeadFormDialog({
           </label>
 
           <label className="fm-field">
-            <span>Email (Gmail or work email) *</span>
+            <span>Email *</span>
             <input
               type="email"
               name="email"
@@ -240,7 +240,7 @@ function LeadFormDialog({
 
           <div className="fm-pfield">
             <label htmlFor={phoneId}>Phone number *</label>
-            <PhoneInput id={phoneId} name="phone" />
+            <PhoneInput id={phoneId} name="phone" className="pi--dark" />
           </div>
 
           {!service ? (

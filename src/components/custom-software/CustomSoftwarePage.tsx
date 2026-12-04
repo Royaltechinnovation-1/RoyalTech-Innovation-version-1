@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useFormModal } from "@/components/FormModal";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
 import {
   CAPABILITIES,
   CAPABILITY_TABS,
@@ -1668,76 +1669,22 @@ function Faq() {
 
 function FinalCta() {
   return (
-    <section className="cs-section cs-section--white cs-final-wrap">
-      <div className="cs-wrap">
-        <Reveal className="cs-final">
-          <div className="cs-final-copy">
-            <span className="cs-final-tag">Start your software initiative</span>
-            <h2>
-              Let&apos;s Build Software That Solves Real Business Challenges
-            </h2>
-            <p>
-              Whether you want to automate operations, build a custom business
-              platform, connect your systems, or develop a new software product,
-              RoyalTech Innovation is ready to help transform your ideas into
-              powerful digital solutions.
-            </p>
-            <div className="cs-cta-row">
-              <Lead
-                service="Final CTA"
-                title="Discuss Your Software Project"
-                className="cs-btn cs-btn--white cs-btn--lg"
-              >
-                Discuss Your Software Project
-                <Arrow />
-              </Lead>
-              <Lead
-                service="Final CTA"
-                title="Talk to Our Experts"
-                className="cs-btn cs-btn--outline cs-btn--lg"
-              >
-                Talk to Our Experts
-              </Lead>
-            </div>
-            <div className="cs-final-meta">
-              <span>RoyalTech Innovation · Mohali · Chandigarh · Punjab</span>
-              <a
-                href={CONTACT.phoneHref}
-                aria-label={`Call now: ${CONTACT.phone}`}
-                title={CONTACT.phone}
-              >
-                Call Now
-              </a>
-              <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-            </div>
-          </div>
-          <div className="cs-final-card" aria-hidden="true">
-            <div className="cs-final-card-h">
-              <span>
-                <i className="cs-dot cs-dot--blue" /> Project scoping &amp;
-                solution blueprint
-              </span>
-              <small>RoyalTech Studio</small>
-            </div>
-            <div className="cs-final-step">
-              <small>Step 1 · Discovery session</small>
-              <strong>Workflow &amp; architecture mapping</strong>
-              <p>Align modules, user roles, integrations &amp; milestones.</p>
-            </div>
-            <div className="cs-final-kv">
-              <div>
-                <small>Deliverable</small>
-                <b>Technical roadmap</b>
-              </div>
-              <div>
-                <small>Engagement</small>
-                <b>Milestone-based</b>
-              </div>
-            </div>
-          </div>
-        </Reveal>
-      </div>
-    </section>
+    <FinalCtaSection
+      titleId="cs-final-title"
+      tag="Start your software initiative"
+      title="Let's Build Software That Solves Real Business Challenges"
+      description="Whether you want to automate operations, build a custom business platform, connect your systems, or develop a new software product, RoyalTech Innovation is ready to help transform your ideas into powerful digital solutions."
+      primaryLabel="Discuss Your Software Project"
+      secondaryLabel="Talk to Our Experts"
+      primaryService="Final CTA"
+      secondaryService="Final CTA"
+      primarySource="custom-software-page"
+      secondarySource="custom-software-page"
+      phoneHref={CONTACT.phoneHref}
+      phoneLabel={CONTACT.phone}
+      email={CONTACT.email}
+      location="RoyalTech Innovation · Mohali · Chandigarh · Punjab"
+    />
   );
 }
 

@@ -33,9 +33,7 @@
   color: inherit;
 }
 
-.crm-page button {
-  font: inherit;
-}
+
 
 .crm-page h1,
 .crm-page h2,
@@ -582,6 +580,7 @@
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 22px;
+  align-items: center;
 }
 
 .crm-hero-keywords span {
@@ -2209,7 +2208,23 @@
   overflow-x: auto;
   border-bottom: 1px solid var(--crm-line);
   background: #f5f9fc;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.crm-tab-list.is-scrollable {
+  cursor: grab;
+}
+
+.crm-tab-list.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.crm-tab-list::-webkit-scrollbar {
+  display: none;
 }
 
 .crm-tab {
@@ -10862,7 +10877,7 @@
 .crm-page .crm-window-bar,
 .crm-page .crm-app-sidebar,
 .crm-page .crm-app-services,
-.crm-page .crm-app-main,
+/* .crm-page .crm-app-main, */
 .crm-page .crm-app-chart,
 .crm-page .crm-chart-card,
 .crm-page .crm-feature-visual,
@@ -11063,8 +11078,7 @@
 .crm-page .crm-faq-list {
   min-height: 0;
   overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
+  scrollbar-width: 0px;
   scrollbar-color: rgba(103, 232, 249, 0.5) transparent;
 }
 

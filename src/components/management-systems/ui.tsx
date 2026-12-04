@@ -305,14 +305,6 @@ export function TinyChart({
   );
 }
 
-export function IllustrationNote({
-  children = "Illustrative interface · sample data",
-}: {
-  children?: ReactNode;
-}) {
-  return <span className="ms-illustration-note">{children}</span>;
-}
-
 export function PanelLabel({ children }: { children: ReactNode }) {
   return <p className="ms-panel-label">{children}</p>;
 }

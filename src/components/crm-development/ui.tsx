@@ -305,14 +305,6 @@ export function TinyChart({
   );
 }
 
-export function IllustrationNote({
-  children = "Illustrative interface · sample data",
-}: {
-  children?: ReactNode;
-}) {
-  return <span className="crm-illustration-note">{children}</span>;
-}
-
 export function PanelLabel({ children }: { children: ReactNode }) {
   return <p className="crm-panel-label">{children}</p>;
 }

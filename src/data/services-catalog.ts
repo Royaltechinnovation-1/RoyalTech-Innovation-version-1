@@ -192,7 +192,7 @@ export const SERVICES: Service[] = [
     pillarLabel: "Core Services",
     title: "Business Automation",
     icon: "gears",
-    image: "/images/services/business-automation.png",
+    image: "https://res.cloudinary.com/ugqc5gb8/image/upload/v1796035831/Workflow_Automation_Simplifying_Business_Operations_%EF%B8%8F.jpg",
     shortDesc:
       "Eliminate repetitive manual processes across finance, HR, and operations with automated digital pipelines.",
     fullDesc:

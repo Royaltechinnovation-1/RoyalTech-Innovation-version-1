@@ -8,7 +8,6 @@ import {
   Database,
   LayoutDashboard,
   LockKeyhole,
-  MapPin,
   Plug,
   ShieldCheck,
   Workflow,
@@ -30,7 +29,9 @@ import {
   whyChoose,
   workflowSteps,
 } from "./data";
-import { FaqAccordion, ScrollReveal, TabShowcase } from "./interactions";
+import { FaqAccordion } from "@/components/service-faq/FaqAccordion";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
+import { ScrollReveal, TabShowcase } from "./interactions";
 import {
   CheckItem,
   Dot,
@@ -45,7 +46,6 @@ import {
   AutomationVisual,
   BenefitsVisual,
   CrmIntegrationServiceVisual,
-  CtaVisual,
   CustomCrmVisual,
   CustomerVisual,
   EnvironmentVisual,
@@ -767,8 +767,8 @@ function FaqSection() {
       id="faq"
       aria-labelledby="crm-faq-title"
     >
-      <div className="crm-container crm-faq-layout">
-        <div className="crm-faq-intro" data-reveal>
+      <div className="crm-container crm-faq-layout" data-faq-layout>
+        <div className="crm-faq-intro" data-faq-intro data-reveal>
           <SectionHeading
             id="crm-faq-title"
             eyebrow="FAQ"
@@ -792,7 +792,7 @@ function FaqSection() {
           </div>
         </div>
         <div data-reveal>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={faqs} prefix="crm" />
         </div>
       </div>
     </section>
@@ -842,59 +842,19 @@ function RelatedServices() {
 
 function FinalCta() {
   return (
-    <section
-      className="crm-section crm-final-cta"
+    <FinalCtaSection
       id="contact"
-      aria-labelledby="crm-final-title"
-    >
-      <div className="crm-cta-bg" aria-hidden="true" />
-      <div className="crm-container crm-final-cta-inner">
-        <div className="crm-final-cta-copy">
-          <Eyebrow light>Start a Conversation</Eyebrow>
-          <h2 id="crm-final-title">
-            Ready to Build a CRM Around Your Business?
-          </h2>
-          <p>
-            Whether you need custom CRM software, sales management systems, lead
-            management solutions, customer management applications, or CRM
-            integrations, RoyalTech Innovation can help you plan and develop a
-            CRM solution tailored to your business.
-          </p>
-          <div className="crm-hero-actions">
-            <PrimaryCta
-              variant="light"
-              service="Custom CRM Development"
-              source="crm-final-primary"
-            >
-              Start Your CRM Project
-            </PrimaryCta>
-            <PrimaryCta
-              variant="outline"
-              service="CRM Consultation"
-              source="crm-final-secondary"
-            >
-              Discuss Your Requirements
-            </PrimaryCta>
-          </div>
-          <div className="crm-final-contact">
-            <a
-              href="tel:+918679016505"
-              aria-label="Call now: +91 86790 16505"
-              title="+91 86790 16505"
-            >
-              Call Now
-            </a>
-            <a href="mailto:info@royaltechinnovation.co.in">
-              info@royaltechinnovation.co.in
-            </a>
-            <span>
-              <MapPin size={14} /> CP 67, Mohali, Punjab
-            </span>
-          </div>
-        </div>
-        <CtaVisual />
-      </div>
-    </section>
+      titleId="crm-final-title"
+      tag="Start a Conversation"
+      title="Ready to Build a CRM Around Your Business?"
+      description="Whether you need custom CRM software, sales management systems, lead management solutions, customer management applications, or CRM integrations, RoyalTech Innovation can help you plan and develop a CRM solution tailored to your business."
+      primaryLabel="Start Your CRM Project"
+      secondaryLabel="Discuss Your Requirements"
+      primaryService="Custom CRM Development"
+      secondaryService="CRM Consultation"
+      primarySource="crm-final-primary"
+      secondarySource="crm-final-secondary"
+    />
   );
 }
 

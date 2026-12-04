@@ -1,0 +1,19 @@
+[data-faq-list] {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: none;
+  scrollbar-color: rgba(103, 232, 249, 0.5) transparent;
+}
+
+[data-faq-list]::-webkit-scrollbar {
+  width: 6px;
+}
+
+[data-faq-list]::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-faq-list]::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(103, 232, 249, 0.45);
+}

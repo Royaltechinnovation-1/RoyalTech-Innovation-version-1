@@ -1,64 +1,7 @@
 "use client";
 
-import { ChevronDown } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
-
-export function FaqAccordion({
-  items,
-}: {
-  items: readonly { question: string; answer: string }[];
-}) {
-  const [open, setOpen] = useState<number | null>(0);
-  const baseId = useId();
-
-  return (
-    <div className="cd-faq-list">
-      {items.map((item, index) => {
-        const isOpen = open === index;
-        const panelId = `${baseId}-panel-${index}`;
-        const buttonId = `${baseId}-button-${index}`;
-        return (
-          <div
-            className={`cd-faq-item${isOpen ? " is-open" : ""}`}
-            key={item.question}
-          >
-            <h3>
-              <button
-                type="button"
-                id={buttonId}
-                className="cd-faq-trigger"
-                aria-expanded={isOpen}
-                aria-controls={panelId}
-                onClick={() => setOpen(isOpen ? null : index)}
-              >
-                <span className="cd-faq-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="cd-faq-question">{item.question}</span>
-                <ChevronDown
-                  className="cd-faq-chevron"
-                  size={18}
-                  aria-hidden="true"
-                />
-              </button>
-            </h3>
-            <div
-              className="cd-faq-panel"
-              id={panelId}
-              role="region"
-              aria-labelledby={buttonId}
-              aria-hidden={!isOpen}
-            >
-              <div className="cd-faq-panel-inner">
-                <p>{item.answer}</p>
-              </div>
-            </div>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
+import { useTabListScroll } from "../useTabListScroll";
 
 export type TabItem = {
   id: string;
@@ -78,6 +21,8 @@ export function TabShowcase({
   const [active, setActive] = useState(0);
   const baseId = useId();
   const tabsRef = useRef<HTMLDivElement>(null);
+
+  useTabListScroll(tabsRef, active);
 
   const onKeyDown = (
     event: React.KeyboardEvent<HTMLButtonElement>,
@@ -122,7 +67,7 @@ export function TabShowcase({
             aria-selected={active === index}
             aria-controls={`${baseId}-panel-${index}`}
             tabIndex={active === index ? 0 : -1}
-            className={active === index ? "is-active" : undefined}
+            className={`cd-tab${active === index ? " is-active" : ""}`}
             onClick={() => setActive(index)}
             onKeyDown={(event) => onKeyDown(event, index)}
           >

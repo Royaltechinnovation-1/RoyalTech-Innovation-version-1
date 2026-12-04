@@ -32,7 +32,6 @@ import {
 } from "lucide-react";
 import {
   Dot,
-  IllustrationNote,
   Metric,
   MiniNode,
   PanelLabel,
@@ -316,7 +315,6 @@ export function IntroVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -425,7 +423,6 @@ export function CustomCrmVisual() {
         <Layers3 size={14} /> <span>Custom CRM architecture</span>
         <b>modular</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -529,7 +526,6 @@ export function SalesVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -588,7 +584,6 @@ export function LeadVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -707,7 +702,6 @@ export function CustomerVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -745,7 +739,6 @@ export function CrmIntegrationServiceVisual() {
           <StatusLine label="Email activity" value="sample" state="run" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -789,7 +782,6 @@ export function FeatureVisual({ id }: { id: string }) {
           <TinyChart line={performanceLine} fillId={chartKey(id)} />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -832,7 +824,6 @@ export function EnvironmentVisual({ id }: { id: string }) {
           <ModuleRow title="Reporting view" meta="sample" value={82} />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -962,7 +953,6 @@ export function AnalyticsVisual() {
           <StatusLine label="Customer report" value="draft" state="warn" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1019,7 +1009,6 @@ export function AutomationVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1057,7 +1046,6 @@ export function IntegrationEcosystemVisual() {
           <StatusLine label="Permissions" value="agreed" state="run" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1113,7 +1101,6 @@ export function IndustriesVisual() {
           <TinyChart line={activityLine} fillId="crmIndustryActivity" />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1149,7 +1136,6 @@ export function WhyVisual() {
         <span>Custom CRM software</span>
         <b>built around workflows</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1263,7 +1249,6 @@ export function SecurityVisual() {
           </div>
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1322,7 +1307,6 @@ export function BenefitsVisual() {
           <StatusLine label="Reporting" value="available" state="run" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1377,7 +1361,6 @@ export function CtaVisual() {
         <PanelLabel>Sales activity</PanelLabel>
         <TinyChart line={performanceLine} fillId="crmCtaPerformance" />
       </Window>
-      <IllustrationNote />
     </div>
   );
 }

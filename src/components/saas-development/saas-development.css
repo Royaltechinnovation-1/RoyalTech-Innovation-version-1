@@ -581,6 +581,12 @@
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 22px;
+  max-width: 50%;
+}
+@media (max-width: 480px) {
+.sd-hero-keywords{
+  max-width: 100%;
+}
 }
 
 .sd-hero-keywords span {
@@ -2199,7 +2205,23 @@
   overflow-x: auto;
   border-bottom: 1px solid var(--sd-line);
   background: #f5f9fc;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sd-tab-list.is-scrollable {
+  cursor: grab;
+}
+
+.sd-tab-list.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.sd-tab-list::-webkit-scrollbar {
+  display: none;
 }
 
 .sd-tab {

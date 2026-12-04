@@ -7,7 +7,6 @@ import {
   Code2,
   Layers3,
   LockKeyhole,
-  MapPin,
   Plug,
   ShieldCheck,
   ShoppingBag,
@@ -31,7 +30,9 @@ import {
   whyChoose,
   workflowSteps,
 } from "./data";
-import { FaqAccordion, ScrollReveal, TabShowcase } from "./interactions";
+import { FaqAccordion } from "@/components/service-faq/FaqAccordion";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
+import { ScrollReveal, TabShowcase } from "./interactions";
 import {
   CheckItem,
   Dot,
@@ -47,7 +48,6 @@ import {
   BenefitsVisual,
   B2bB2cVisual,
   BusinessModelVisual,
-  CtaVisual,
   FeatureFlowVisual,
   FeatureVisual,
   IndustriesVisual,
@@ -790,8 +790,8 @@ function FaqSection() {
       id="faq"
       aria-labelledby="ec-faq-title"
     >
-      <div className="ec-container ec-faq-layout">
-        <div className="ec-faq-intro" data-reveal>
+      <div className="ec-container ec-faq-layout" data-faq-layout>
+        <div className="ec-faq-intro" data-faq-intro data-reveal>
           <SectionHeading
             id="ec-faq-title"
             eyebrow="FAQ"
@@ -813,7 +813,7 @@ function FaqSection() {
           </div>
         </div>
         <div data-reveal>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={faqs} prefix="ec" />
         </div>
       </div>
     </section>
@@ -855,58 +855,19 @@ function RelatedServices() {
 
 function FinalCta() {
   return (
-    <section
-      className="ec-section ec-final-cta"
+    <FinalCtaSection
       id="contact"
-      aria-labelledby="ec-final-title"
-    >
-      <div className="ec-cta-bg" aria-hidden="true" />
-      <div className="ec-container ec-final-cta-inner">
-        <div className="ec-final-cta-copy">
-          <Eyebrow light>Start a Conversation</Eyebrow>
-          <h2 id="ec-final-title">Ready to Build Your Online Store?</h2>
-          <p>
-            Whether you need ecommerce website development, an online store, a
-            multi-vendor marketplace, B2B or B2C ecommerce solutions, shopping
-            cart development or payment gateway integration, RoyalTech
-            Innovation can help you plan and develop a digital commerce platform
-            tailored to your business.
-          </p>
-          <div className="ec-hero-actions">
-            <PrimaryCta
-              variant="light"
-              service="Ecommerce Development"
-              source="ecommerce-final-primary"
-            >
-              Start Your E-commerce Project
-            </PrimaryCta>
-            <PrimaryCta
-              variant="outline"
-              service="Ecommerce Development Consultation"
-              source="ecommerce-final-secondary"
-            >
-              Discuss Your Requirements
-            </PrimaryCta>
-          </div>
-          <div className="ec-final-contact">
-            <a
-              href="tel:+918679016505"
-              aria-label="Call now: +91 86790 16505"
-              title="+91 86790 16505"
-            >
-              Call Now
-            </a>
-            <a href="mailto:info@royaltechinnovation.co.in">
-              info@royaltechinnovation.co.in
-            </a>
-            <span>
-              <MapPin size={14} /> CP 67, Mohali, Punjab
-            </span>
-          </div>
-        </div>
-        <CtaVisual />
-      </div>
-    </section>
+      titleId="ec-final-title"
+      tag="Start a Conversation"
+      title="Ready to Build Your Online Store?"
+      description="Whether you need ecommerce website development, an online store, a multi-vendor marketplace, B2B or B2C ecommerce solutions, shopping cart development or payment gateway integration, RoyalTech Innovation can help you plan and develop a digital commerce platform tailored to your business."
+      primaryLabel="Start Your E-commerce Project"
+      secondaryLabel="Discuss Your Requirements"
+      primaryService="Ecommerce Development"
+      secondaryService="Ecommerce Development Consultation"
+      primarySource="ecommerce-final-primary"
+      secondarySource="ecommerce-final-secondary"
+    />
   );
 }
 

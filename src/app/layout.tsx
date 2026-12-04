@@ -26,7 +26,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.royaltechinnovation.co.in"),
+  metadataBase: new URL("https://royaltechinnovation.co.in"),
   title: {
     default:
       "RoyalTech Innovation | IT Solutions, Website Development & SEO Company",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     url: "/",
     siteName: "RoyalTech Innovation",
     title:
-      "RoyalTech Innovation | IT Solutions & Digital Transformation Partner",
+      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company",
     description:
       "Build your digital future with a trusted IT partner. Websites, software, apps, SEO, and digital solutions for growing businesses.",
     images: [
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "RoyalTech Innovation | IT Solutions & Digital Transformation Partner",
+      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company",
     description:
       "Trusted technology partner for digital transformation, software development, and business technology solutions.",
     images: ["/royaltech-logo.png"],
@@ -99,7 +99,9 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  verification: {},
+  verification: {
+    google:'zd7ulfXRzHE-o1ifVBabv3WSzhdi1J_BZHOqDeiRDzE'
+  },
 };
 
 export default function RootLayout({

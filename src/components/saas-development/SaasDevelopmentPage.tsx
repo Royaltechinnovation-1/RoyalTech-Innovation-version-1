@@ -10,7 +10,6 @@ import {
   Database,
   Layers3,
   LockKeyhole,
-  MapPin,
   Plug,
   ShieldCheck,
   Sparkles,
@@ -32,7 +31,9 @@ import {
   whyChoose,
   workflowSteps,
 } from "./data";
-import { FaqAccordion, ScrollReveal, TabShowcase } from "./interactions";
+import { FaqAccordion } from "@/components/service-faq/FaqAccordion";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
+import { ScrollReveal, TabShowcase } from "./interactions";
 import {
   CheckItem,
   Dot,
@@ -48,7 +49,6 @@ import {
   ArchitectureVisual,
   BenefitsVisual,
   BusinessModelVisual,
-  CtaVisual,
   CustomSaasVisual,
   FeatureFlowVisual,
   FeatureVisual,
@@ -778,8 +778,8 @@ function FaqSection() {
       id="faq"
       aria-labelledby="sd-faq-title"
     >
-      <div className="sd-container sd-faq-layout">
-        <div className="sd-faq-intro" data-reveal>
+      <div className="sd-container sd-faq-layout" data-faq-layout>
+        <div className="sd-faq-intro" data-faq-intro data-reveal>
           <SectionHeading
             id="sd-faq-title"
             eyebrow="FAQ"
@@ -801,7 +801,7 @@ function FaqSection() {
           </div>
         </div>
         <div data-reveal>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={faqs} prefix="sd" />
         </div>
       </div>
     </section>
@@ -845,57 +845,19 @@ function RelatedServices() {
 
 function FinalCta() {
   return (
-    <section
-      className="sd-section sd-final-cta"
+    <FinalCtaSection
       id="contact"
-      aria-labelledby="sd-final-title"
-    >
-      <div className="sd-cta-bg" aria-hidden="true" />
-      <div className="sd-container sd-final-cta-inner">
-        <div className="sd-final-cta-copy">
-          <Eyebrow light>Start a Conversation</Eyebrow>
-          <h2 id="sd-final-title">Ready to Build Your SaaS Platform?</h2>
-          <p>
-            Whether you need custom SaaS development, a SaaS product MVP,
-            subscription management, a multi-tenant application or SaaS
-            integration, RoyalTech Innovation can help you plan and build a
-            solution tailored to your business and product requirements.
-          </p>
-          <div className="sd-hero-actions">
-            <PrimaryCta
-              variant="light"
-              service="SaaS Development"
-              source="saas-final-primary"
-            >
-              Start Your SaaS Project
-            </PrimaryCta>
-            <PrimaryCta
-              variant="outline"
-              service="SaaS Consultation"
-              source="saas-final-secondary"
-            >
-              Discuss Your Product Idea
-            </PrimaryCta>
-          </div>
-          <div className="sd-final-contact">
-            <a
-              href="tel:+918679016505"
-              aria-label="Call now: +91 86790 16505"
-              title="+91 86790 16505"
-            >
-              Call Now
-            </a>
-            <a href="mailto:info@royaltechinnovation.co.in">
-              info@royaltechinnovation.co.in
-            </a>
-            <span>
-              <MapPin size={14} /> CP 67, Mohali, Punjab
-            </span>
-          </div>
-        </div>
-        <CtaVisual />
-      </div>
-    </section>
+      titleId="sd-final-title"
+      tag="Start a Conversation"
+      title="Ready to Build Your SaaS Platform?"
+      description="Whether you need custom SaaS development, a SaaS product MVP, subscription management, a multi-tenant application or SaaS integration, RoyalTech Innovation can help you plan and build a solution tailored to your business and product requirements."
+      primaryLabel="Start Your SaaS Project"
+      secondaryLabel="Discuss Your Product Idea"
+      primaryService="SaaS Development"
+      secondaryService="SaaS Consultation"
+      primarySource="saas-final-primary"
+      secondarySource="saas-final-secondary"
+    />
   );
 }
 

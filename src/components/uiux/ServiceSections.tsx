@@ -190,7 +190,7 @@ export function ServiceMobileUx() {
                   label="Login and onboarding screen of a mobile app on an iPhone"
                 >
                   <Image
-                    src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_900/v1795782984/Screenshot_2026-11-27_at_6.04.57_PM.png"
+                    src="https://res.cloudinary.com/ugqc5gb8/image/upload/v1795782984/Screenshot_2026-11-27_at_6.04.57_PM.png"
                     alt="Login and onboarding screen of a mobile app"
                     fill
                     unoptimized
@@ -222,7 +222,7 @@ export function ServiceMobileUx() {
                   label="Business app profile and account screen on an Android phone"
                 >
                   <Image
-                    src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_900/v1795782985/Screenshot_2026-11-27_at_6.05.49_PM.png"
+                    src="https://res.cloudinary.com/ugqc5gb8/image/upload/v1795782985/Screenshot_2026-11-27_at_6.05.49_PM.png"
                     alt="Learner dashboard screen of a mobile app"
                     fill
                     unoptimized

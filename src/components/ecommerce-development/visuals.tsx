@@ -43,7 +43,6 @@ import {
 } from "lucide-react";
 import {
   Dot,
-  IllustrationNote,
   Metric,
   MiniNode,
   PanelLabel,
@@ -303,7 +302,6 @@ export function HeroVisual() {
         <span>order fulfilment</span>
         <b>processing</b>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -415,7 +413,6 @@ export function IntroVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -505,7 +502,6 @@ export function OnlineStoreVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -637,7 +633,6 @@ export function MarketplaceVisual() {
           />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -727,7 +722,6 @@ export function B2bB2cVisual() {
     >
       <B2CStoreVisual />
       <B2BPortalVisual />
-      <IllustrationNote />
     </div>
   );
 }
@@ -831,7 +825,6 @@ export function ShoppingCartVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -934,7 +927,6 @@ export function PaymentVisual() {
           />
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1151,7 +1143,6 @@ function WholesalePortalVisual() {
       >
         <B2BPortalVisual />
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1171,7 +1162,6 @@ function B2CStorePreview() {
       >
         <B2CStoreVisual />
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1214,7 +1204,6 @@ function CustomCommerceVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1345,7 +1334,6 @@ export function AnalyticsVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1425,7 +1413,6 @@ export function IntegrationEcosystemVisual() {
         <StatusLine label="Payment events" value="connected" />
         <StatusLine label="Product data" value="8 rules" />
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1489,7 +1476,6 @@ export function TechnologyVisual() {
           <StatusLine label="Inventory" value="tracked" state="run" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1576,7 +1562,6 @@ export function WhyVisual() {
           <TinyChart line={conversionLine} fillId="ecWhyChart" />
         </div>
       </div>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1664,7 +1649,6 @@ export function SecurityVisual() {
           </div>
         </div>
       </Window>
-      <IllustrationNote />
     </div>
   );
 }
@@ -1736,9 +1720,6 @@ export function BenefitsVisual() {
           />
         </div>
       </div>
-      <IllustrationNote>
-        Conceptual workflow comparison · illustrative
-      </IllustrationNote>
     </div>
   );
 }

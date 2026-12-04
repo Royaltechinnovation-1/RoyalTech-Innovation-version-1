@@ -14,7 +14,6 @@ import {
   Landmark,
   Lightbulb,
   LockKeyhole,
-  MapPin,
   Network,
   Server,
   ShieldCheck,
@@ -42,14 +41,15 @@ import {
   technologyGroups,
   whyChoose,
 } from "./data";
-import { FaqAccordion, ScrollReveal, TabShowcase } from "./interactions";
+import { FaqAccordion } from "@/components/service-faq/FaqAccordion";
+import { FinalCtaSection } from "@/components/final-cta/FinalCtaSection";
+import { ScrollReveal, TabShowcase } from "./interactions";
 import {
   CheckItem,
   Dot,
   Eyebrow,
   FlowSteps,
   IconCta,
-  IllustrationNote,
   PrimaryCta,
   SectionHeading,
   TagList,
@@ -58,7 +58,6 @@ import {
   AppDevVisual,
   BenefitsVisual,
   CapabilityVisual,
-  CtaVisual,
   DevOpsVisual,
   IndustriesVisual,
   InfrastructureVisual,
@@ -312,7 +311,6 @@ function Capabilities() {
         </div>
         <div className="cd-capability-visual">
           <CapabilityVisual id={capability.id} />
-          <IllustrationNote />
         </div>
       </div>
     ),
@@ -362,7 +360,6 @@ function BusinessSolutions() {
         </div>
         <div className="cd-solution-visual">
           <SolutionVisual id={solution.id} />
-          <IllustrationNote />
         </div>
       </div>
     ),
@@ -811,8 +808,8 @@ function FaqSection() {
       id="faq"
       aria-labelledby="cd-faq-title"
     >
-      <div className="cd-container cd-faq-layout">
-        <div className="cd-faq-intro" data-reveal>
+      <div className="cd-container cd-faq-layout" data-faq-layout>
+        <div className="cd-faq-intro" data-faq-intro data-reveal>
           <SectionHeading
             id="cd-faq-title"
             eyebrow="FAQ"
@@ -834,7 +831,7 @@ function FaqSection() {
           </div>
         </div>
         <div data-reveal>
-          <FaqAccordion items={faqs} />
+          <FaqAccordion items={faqs} prefix="cd" />
         </div>
       </div>
     </section>
@@ -885,60 +882,19 @@ function RelatedServices() {
 
 function FinalCta() {
   return (
-    <section
-      className="cd-section cd-final-cta"
+    <FinalCtaSection
       id="contact"
-      aria-labelledby="cd-final-title"
-    >
-      <div className="cd-cta-bg" aria-hidden="true" />
-      <div className="cd-container cd-final-cta-inner">
-        <div className="cd-final-cta-copy">
-          <Eyebrow light>Start a Conversation</Eyebrow>
-          <h2 id="cd-final-title">
-            Ready to Modernize Your Cloud Infrastructure?
-          </h2>
-          <p>
-            Whether you need cloud infrastructure, cloud migration, cloud
-            application development, CI/CD automation, deployment solutions, or
-            server management, RoyalTech Innovation can help you plan and
-            implement solutions tailored to your business and application
-            requirements.
-          </p>
-          <div className="cd-hero-actions">
-            <PrimaryCta
-              variant="light"
-              service="Cloud & DevOps"
-              source="cloud-devops-final-primary"
-            >
-              Start Your Cloud Project
-            </PrimaryCta>
-            <PrimaryCta
-              variant="outline"
-              service="Infrastructure Consultation"
-              source="cloud-devops-final-secondary"
-            >
-              Discuss Your Infrastructure
-            </PrimaryCta>
-          </div>
-          <div className="cd-final-contact">
-            <a
-              href="tel:+918679016505"
-              aria-label="Call now: +91 86790 16505"
-              title="+91 86790 16505"
-            >
-              Call Now
-            </a>
-            <a href="mailto:info@royaltechinnovation.co.in">
-              info@royaltechinnovation.co.in
-            </a>
-            <span>
-              <MapPin size={14} /> CP 67, Mohali, Punjab
-            </span>
-          </div>
-        </div>
-        <CtaVisual />
-      </div>
-    </section>
+      titleId="cd-final-title"
+      tag="Start a Conversation"
+      title="Ready to Modernize Your Cloud Infrastructure?"
+      description="Whether you need cloud infrastructure, cloud migration, cloud application development, CI/CD automation, deployment solutions, or server management, RoyalTech Innovation can help you plan and implement solutions tailored to your business and application requirements."
+      primaryLabel="Start Your Cloud Project"
+      secondaryLabel="Discuss Your Infrastructure"
+      primaryService="Cloud & DevOps"
+      secondaryService="Infrastructure Consultation"
+      primarySource="cloud-devops-final-primary"
+      secondarySource="cloud-devops-final-secondary"
+    />
   );
 }
 
