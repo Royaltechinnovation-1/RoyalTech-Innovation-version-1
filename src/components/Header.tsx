@@ -267,6 +267,7 @@ const heroOverlayPaths = new Set([
   "/",
   "/about",
   "/services",
+  "/featured",
   "/services/crm-development",
   "/contact",
   "/careers",
@@ -505,8 +506,8 @@ function ServiceMega({
               Digital solutions, website development, and software development
               that automate workflows and unlock new growth.
             </p>
-            <Link href="/services" className="sh-mega-cta" onClick={onNavigate}>
-              Explore AI Services
+            <Link href="/featured" className="sh-mega-cta" onClick={onNavigate}>
+              Open Featured Page
               <span aria-hidden="true">→</span>
             </Link>
           </aside>

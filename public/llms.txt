@@ -7,6 +7,7 @@
 - Home: https://www.royaltechinnovation.co.in/
 - About: https://www.royaltechinnovation.co.in/about
 - Services: https://www.royaltechinnovation.co.in/services
+- Featured AI showcase: https://www.royaltechinnovation.co.in/featured
 - Portfolio: https://www.royaltechinnovation.co.in/portfolio
 - Careers: https://www.royaltechinnovation.co.in/careers
 - Contact: https://www.royaltechinnovation.co.in/contact

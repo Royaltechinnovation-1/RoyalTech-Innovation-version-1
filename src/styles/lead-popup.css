@@ -41,6 +41,13 @@
   transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
 }
 
+.lead-cta__btn {
+  position: relative;
+  z-index: 2;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
 .fm-dialog .fm-submit:hover:not(:disabled),
 .fm-dialog .fm-submit:focus-visible:not(:disabled) {
   box-shadow: 0 12px 28px color-mix(in srgb, var(--lead-accent) 40%, transparent);

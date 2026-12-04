@@ -41,6 +41,30 @@
   margin-right: 0;
 }
 
+.cu-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 0.35rem;
+  padding: 0.85rem 1.35rem;
+  border: 0;
+  border-radius: 999px;
+  background: #1d4ed8;
+  color: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.cu-book-btn:hover,
+.cu-book-btn:focus-visible {
+  filter: brightness(1.06);
+  outline: none;
+}
+
 /* ---------- Tablet and below: stack, centred ---------- */
 @media (max-width: 900px) {
   .cu-book {

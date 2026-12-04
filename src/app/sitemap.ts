@@ -1,13 +1,13 @@
 import type { MetadataRoute } from "next";
 
-const base = "https://royaltechinnovation.co.in";
+const base = "https://www.royaltechinnovation.co.in";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const routes = [
     "",
     "/about",
     "/services",
+    "/featured",
     "/services/website-development",
     "/services/mobile-app-development",
     "/services/ui-ux-design",

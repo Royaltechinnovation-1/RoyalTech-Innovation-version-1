@@ -6459,6 +6459,7 @@ figure {
 
 .cu-form {
   grid-area: form;
+  scroll-margin-top: 7rem;
   padding: clamp(1.25rem, 2vw, 1.7rem);
   border-radius: 22px;
   background: #0f172a;
@@ -6546,7 +6547,41 @@ figure {
   padding: 0;
   color: #e2e8f0;
   font: inherit;
-  font-size: 0.92rem;
+  font-size: 1rem;
+}
+
+.cu-phone-box {
+  gap: 0.45rem;
+}
+
+.cu-phone-box .pi,
+.cu-phone-input.pi {
+  min-height: 2.4rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #e2e8f0;
+  box-shadow: none;
+}
+
+.cu-phone-box .pi:focus-within {
+  border: 0;
+  box-shadow: none;
+}
+
+.cu-phone-box .pi-code {
+  border-right-color: rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+  padding-left: 0;
+}
+
+.cu-phone-box .pi-num {
+  color: #e2e8f0;
+  padding-right: 0;
+}
+
+.cu-phone-box .pi-num::placeholder {
+  color: rgba(226, 232, 240, 0.4);
 }
 
 .cu-box textarea {
@@ -6719,15 +6754,19 @@ figure {
   line-height: 1.7;
 }
 
-.cu-book a {
+.cu-book a,
+.cu-book-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   max-width: 100%;
   margin-top: clamp(1rem, 2vw, 1.4rem);
   padding: 0.85rem 1.4rem;
+  border: 0;
   border-radius: 999px;
   background: linear-gradient(90deg, #67e8f9, #22d3ee);
+  cursor: pointer;
+  font: inherit;
   color: #020617;
   font-size: clamp(0.88rem, 1.2vw, 0.98rem);
   font-weight: 700;
@@ -7022,6 +7061,7 @@ figure {
 
   .cu-form button,
   .cu-book a,
+  .cu-book-btn,
   .cu-visit a {
     width: 100%;
     justify-content: center;
@@ -7843,7 +7883,7 @@ figure {
 .fm-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 1200;
+  z-index: 1400;
   display: grid;
   place-items: center;
   padding: max(1rem, env(safe-area-inset-top)) 1rem

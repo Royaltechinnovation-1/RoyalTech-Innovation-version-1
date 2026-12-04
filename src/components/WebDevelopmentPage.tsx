@@ -1001,7 +1001,7 @@ export default function WebDevelopmentPage({
 
             <div className="tw:lg:col-span-6">
               <Image
-                src="tw:lg:col-span-6"
+                src="https://res.cloudinary.com/ugqc5gb8/image/upload/f_auto,q_auto,w_1200/v1795776989/Screenshot_2026-11-27_at_4.24.52_PM.png"
                 alt="WordPress website development by RoyalTech Innovation"
                 width={1200}
                 height={712}
