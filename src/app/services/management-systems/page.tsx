@@ -13,7 +13,7 @@ const canonical =
 const pageTitle =
   "Education Software Development | LMS & Management Systems – RoyalTech";
 const pageDescription =
-  "RoyalTech Innovation develops custom LMS platforms, online learning systems, student management software, online examination systems, and course management applications.";
+  "Custom LMS platforms, student management software, online exams, and course management applications.";
 
 export const metadata: Metadata = {
   title: { absolute: pageTitle },

@@ -28,12 +28,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://royaltechinnovation.co.in"),
   title: {
-    default:
-      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company",
+    default: "RoyalTech Innovation | Websites, Software & SEO",
     template: "%s | RoyalTech Innovation",
   },
   description:
-    "RoyalTech Innovation is a trusted IT solutions and digital transformation company in Mohali delivering SEO-ready website development, custom software, mobile apps, digital marketing, UI/UX design, and IT consulting for startups, SMEs, and enterprises across India, the UK, and the UAE.",
+    "IT solutions company in Mohali for websites, custom software, mobile apps, SEO, design, and IT consulting.",
   keywords: [
     "RoyalTech Innovation",
     "RoyalTech Innovation Mohali",

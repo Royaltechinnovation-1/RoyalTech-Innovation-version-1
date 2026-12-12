@@ -10,7 +10,7 @@ export const PAGE_PATH = "/services/generative-ai-solutions";
 export const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 export const SEO_TITLE =
-  "Generative AI Development Company | AI Solutions – RoyalTech Innovation";
+  "Generative AI Development Company | RoyalTech";
 export const SEO_H1 = "Generative AI Solutions for Smarter Digital Innovation";
 export const SEO_DESCRIPTION =
   "RoyalTech Innovation develops generative AI solutions for content, images, documents, custom GPT applications, and intelligent AI-powered business software.";

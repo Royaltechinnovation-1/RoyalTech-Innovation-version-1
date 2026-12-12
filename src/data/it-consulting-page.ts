@@ -9,7 +9,7 @@ export const PAGE_PATH = "/services/it-consulting";
 export const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 export const SEO_TITLE =
-  "IT Consulting Company | Technology & Digital Transformation – RoyalTech";
+  "IT Consulting | Digital Transformation | RoyalTech";
 export const SEO_DESCRIPTION =
   "RoyalTech Innovation offers IT consulting, technology strategy, digital transformation, infrastructure consulting, and business process optimization services.";
 

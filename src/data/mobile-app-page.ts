@@ -9,9 +9,9 @@ export const PAGE_PATH = "/services/mobile-app-development";
 export const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 export const SEO_TITLE =
-  "Mobile App Development Company | Android, iOS & Custom Apps – RoyalTech";
+  "Mobile App Development | Android & iOS Apps | RoyalTech";
 export const SEO_DESCRIPTION =
-  "RoyalTech Innovation offers Android, iOS, cross-platform and custom mobile app development services to build scalable, user-friendly applications for businesses.";
+  "Android, iOS, cross-platform, and custom mobile app development for scalable, user-friendly business applications.";
 
 export const SEO_KEYWORDS = [
   "mobile app development company",

@@ -13,7 +13,7 @@ const canonical =
 const pageTitle =
   "CRM Development Company | Custom CRM Software Solutions – RoyalTech";
 const pageDescription =
-  "RoyalTech Innovation develops custom CRM software, sales management systems, lead management solutions, customer management platforms, and CRM integrations for businesses.";
+  "Custom CRM software for sales, leads, customer management, and CRM integrations for growing businesses.";
 
 export const metadata: Metadata = {
   title: { absolute: pageTitle },

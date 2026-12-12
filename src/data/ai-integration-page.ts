@@ -15,7 +15,7 @@ export const SEO_TITLE =
 export const SEO_H1 =
   "AI Integration & API Solutions for Connected Digital Systems";
 export const SEO_DESCRIPTION =
-  "RoyalTech Innovation provides AI integration services, OpenAI and Gemini integration, custom AI APIs, third-party AI integration, and AI application development.";
+  "AI integration services for OpenAI, Gemini, custom AI APIs, third-party tools, and AI application development.";
 export const SEO_KEYWORDS = [
   "AI Integration Services",
   "AI Integration Company",

@@ -13,7 +13,7 @@ const canonical =
 const pageTitle =
   "E-commerce Website Development Company | RoyalTech Innovation";
 const pageDescription =
-  "RoyalTech Innovation develops custom ecommerce websites, online stores, multi-vendor marketplaces, B2B & B2C platforms, shopping carts, and payment integrations.";
+  "Custom ecommerce websites, online stores, marketplaces, B2B and B2C platforms, carts, and payments.";
 
 export const metadata: Metadata = {
   title: { absolute: pageTitle },

@@ -11,11 +11,10 @@ const SITE = "https://www.royaltechinnovation.co.in";
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company in Mohali",
+    absolute: "RoyalTech Innovation | Websites, Software & SEO",
   },
   description:
-    "RoyalTech Innovation is an IT solutions company in Mohali offering website development, custom software, mobile apps, SEO, digital marketing, UI/UX, AI automation, and Cloud & DevOps for startups and enterprises.",
+    "IT company in Mohali for website development, custom software, mobile apps, SEO, and digital marketing.",
   keywords: [
     "IT company Mohali",
     "website development Mohali",
@@ -29,8 +28,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title:
-      "RoyalTech Innovation | IT Solutions, Website Development & SEO Company",
+    title: "RoyalTech Innovation | Websites, Software & SEO",
     description:
       "Website development, custom software, mobile apps, SEO and IT consulting for growing businesses across India, the UK, and the UAE.",
     url: "/",

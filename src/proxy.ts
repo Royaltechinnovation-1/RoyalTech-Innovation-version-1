@@ -51,11 +51,14 @@ export async function proxy(request: NextRequest) {
   const host = request.headers.get("host")?.split(":")[0]?.toLowerCase() ?? "";
 
   // Force apex → www so crawlers don't treat both hosts as duplicate sites.
+  // Build the public URL explicitly: the internal request URL can include
+  // port 3000, and a Location of https://www...:3000/... cannot be fetched.
   if (host === "royaltechinnovation.co.in") {
-    const url = request.nextUrl.clone();
-    url.hostname = "www.royaltechinnovation.co.in";
-    url.protocol = "https:";
-    return NextResponse.redirect(url, 308);
+    const destination = new URL(
+      `${request.nextUrl.pathname}${request.nextUrl.search}`,
+      "https://www.royaltechinnovation.co.in",
+    );
+    return NextResponse.redirect(destination, 308);
   }
 
   const token = request.cookies.get(SESSION_COOKIE)?.value;

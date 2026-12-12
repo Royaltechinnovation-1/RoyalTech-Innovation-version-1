@@ -8,10 +8,10 @@ export const PAGE_PATH = "/services/custom-software-development";
 export const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 export const SEO_TITLE =
-  "Custom Software Development Company | Business & Enterprise Solutions – RoyalTech";
+  "Custom Software Development Company | RoyalTech";
 export const SEO_H1 = "Custom Software Solutions Designed Around Your Business";
 export const SEO_DESCRIPTION =
-  "RoyalTech Innovation develops custom business software, enterprise solutions, web applications, workflow automation, and software integrations tailored to your business needs.";
+  "Custom business software, enterprise apps, workflow automation, and integrations built around your operations.";
 export const SEO_KEYWORDS = [
   "Custom Software Development Company",
   "Custom Software Development Services",

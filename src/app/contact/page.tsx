@@ -20,7 +20,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Contact Us | Request a Quote in Mohali",
   description:
-    "Contact RoyalTech Innovation for websites, software, apps, digital marketing, design, and IT consulting. Request a quote or visit our Mohali office near CP67 Mall.",
+    "Contact RoyalTech for websites, software, apps, marketing, and IT consulting. Request a quote in Mohali.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact RoyalTech Innovation",

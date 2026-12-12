@@ -14,12 +14,12 @@ const inter = Inter({
 });
 
 const PAGE_TITLE =
-  "Website Development Company | WordPress, Shopify & Ecommerce";
+  "Website Development | WordPress & Shopify | RoyalTech";
 const PAGE_DESCRIPTION =
   "RoyalTech Innovation offers professional website development, WordPress, Shopify, ecommerce, and custom web development services to help businesses grow online.";
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: {
     canonical:

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
       "Featured AI Technology Showcase | RoyalTech Innovation",
   },
   description:
-    "Explore RoyalTech Innovation's featured AI technology showcase—meet digital specialists for web, mobile, custom software, generative AI, AI agents, CRM & ERP, SaaS, digital marketing, and Cloud & DevOps.",
+    "Meet RoyalTech digital specialists for web, mobile, software, generative AI, AI agents, CRM, ERP, and SaaS.",
   alternates: {
     canonical: "https://www.royaltechinnovation.co.in/featured",
   },

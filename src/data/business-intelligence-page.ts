@@ -14,7 +14,7 @@ export const SEO_TITLE =
 export const SEO_H1 =
   "AI-Powered Business Intelligence Solutions for Smarter Business Decisions";
 export const SEO_DESCRIPTION =
-  "RoyalTech Innovation develops AI-powered business intelligence solutions, analytics dashboards, automated reporting, predictive insights, and data visualization applications.";
+  "AI business intelligence dashboards, automated reporting, predictive insights, and data visualization for teams.";
 export const SEO_KEYWORDS = [
   "AI Business Intelligence Solutions",
   "Business Intelligence Development Company",

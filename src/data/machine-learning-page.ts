@@ -13,7 +13,7 @@ export const SEO_TITLE =
 export const SEO_H1 =
   "Machine Learning & Predictive Analytics Solutions for Smarter Business Decisions";
 export const SEO_DESCRIPTION =
-  "RoyalTech Innovation develops machine learning and predictive analytics solutions for forecasting, recommendation systems, customer behaviour analysis, and intelligent data processing.";
+  "Machine learning and predictive analytics for forecasting, recommendations, and customer behaviour analysis.";
 export const SEO_KEYWORDS = [
   "Machine Learning Development Company",
   "Machine Learning Development Services",

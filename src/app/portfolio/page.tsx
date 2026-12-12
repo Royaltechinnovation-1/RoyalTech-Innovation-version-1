@@ -9,7 +9,7 @@ import "@/styles/home-theme.css";
 export const metadata: Metadata = {
   title: { absolute: "Our Portfolio & Case Studies | RoyalTech Innovation" },
   description:
-    "Explore RoyalTech Innovation's portfolio featuring custom web development, mobile apps, CRM systems, and UI/UX design projects. See our work and contact us today!",
+    "Portfolio of custom websites, mobile apps, CRM systems, and UI/UX design projects from RoyalTech.",
   alternates: {
     canonical: "https://www.royaltechinnovation.co.in/portfolio",
   },
