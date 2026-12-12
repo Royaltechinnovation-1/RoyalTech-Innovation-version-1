@@ -302,7 +302,7 @@ button.gal-card {
 
 /* Show the whole photo inside the frame instead of cropping it. */
 .gal-card img {
-  object-fit: contain !important;
+  object-fit: cover !important;
   background: #07101c;
 }
 

@@ -90,7 +90,7 @@ export function FinalCtaSection({
           <div className="rtf-media">
             <Image
               className="rtf-image"
-              src="https://res.cloudinary.com/ugqc5gb8/image/upload/v1796200301/Untitled_Design1.png"
+              src="https://res.cloudinary.com/ugqc5gb8/image/upload/v1796214965/ct.png"
               alt="RoyalTech Innovation software development consultation"
               fill
               sizes="(min-width: 960px) 40vw, 92vw"

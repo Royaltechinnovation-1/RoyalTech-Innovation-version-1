@@ -9,7 +9,7 @@ import "@/styles/gallery-responsive.css";
 import { GoHome } from "react-icons/go";
 import { FaChevronRight } from "react-icons/fa";
 
-const filters = ["All", "Team", "Office", "Projects", "Culture"] as const;
+const filters = ["All", "Team", "Culture","Birthday"] as const;
 
 /* Photos shown in the hero slider. */
 const heroSlides: Shot[] = [
@@ -197,9 +197,8 @@ function balanceColumns(items: GalleryItem[], count: number): GalleryItem[][] {
 const filterLabel: Record<(typeof filters)[number], string> = {
   All: "All Photos",
   Team: "Team",
-  Office: "Office",
-  Projects: "Projects",
   Culture: "Culture",
+  Birthday:"Birthday"
 };
 
 type Filter = (typeof filters)[number];
@@ -255,7 +254,7 @@ const galleryItems: GalleryItem[] = [
   {
     src: "/gallery/g-13.jpg",
     alt: "RoyalTech Innovation project moment",
-    category: "Projects",
+    category: "Team",
   },
   // { src: "/gallery/g-14.jpg", alt: "Team collaboration in the studio", category: "Team" },
   // { src: "/gallery/g-15.jpg", alt: "Office culture and workspace vibes", category: "Culture" },
@@ -293,6 +292,17 @@ const galleryItems: GalleryItem[] = [
     alt: "Culture and community at RoyalTech",
     category: "Team",
   },
+  {
+    src: "/gallery/Birthday/IMG_2766.png",
+    alt: "All team RoyalTech",
+    category: "Birthday",
+  },
+  {
+    src: "/gallery/Birthday/IMG_2778.png",
+    alt: "birthday gift at RoyalTech",
+    category: "Birthday",
+  },
+
 ];
 
 export default function GalleryPageContent() {
