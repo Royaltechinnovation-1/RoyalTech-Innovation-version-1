@@ -54,10 +54,10 @@ const pipeline = ["Data", "Model", "Automate", "Optimise"];
 /* Live product demos. Each one plays its own video and links to the live site. */
 const featuredProjects: FeaturedProjectData[] = [
   {
-    title: "Pandit Darveshwar Bhardwaj Shastri Website",
+    title: "Astrology Website",
     eyebrow: "SEO & Digital Marketing",
     description:
-      "A professional website and digital marketing solution for a Vedic astrologer, combining responsive web design, search engine optimisation and Google Ads to strengthen online visibility and generate consultation enquiries.",
+      "A professional website and digital marketing solution for Pandit Darveshwar Bhardwaj Shastri, combining responsive web design, search engine optimisation and Google Ads to strengthen online visibility and generate consultation enquiries.",
     highlights: [
       "SEO-optimised website and service pages",
       "Local SEO targeting Chandigarh, Mohali & Panchkula",
