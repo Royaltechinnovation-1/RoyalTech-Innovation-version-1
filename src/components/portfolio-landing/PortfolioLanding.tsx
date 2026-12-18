@@ -54,6 +54,26 @@ const pipeline = ["Data", "Model", "Automate", "Optimise"];
 /* Live product demos. Each one plays its own video and links to the live site. */
 const featuredProjects: FeaturedProjectData[] = [
   {
+    title: "Pandit Darveshwar Bhardwaj Shastri Website",
+    eyebrow: "SEO & Digital Marketing",
+    description:
+      "A professional website and digital marketing solution for a Vedic astrologer, combining responsive web design, search engine optimisation and Google Ads to strengthen online visibility and generate consultation enquiries.",
+    highlights: [
+      "SEO-optimised website and service pages",
+      "Local SEO targeting Chandigarh, Mohali & Panchkula",
+      "Google Ads campaign setup and management",
+      "Google Business Profile optimisation and reputation management",
+    ],
+    url: "https://panditdarveshwarshastari.com",
+    video:
+      "https://res.cloudinary.com/ugqc5gb8/video/upload/v1797571574/Untitled_Design_1.mp4",
+    poster:
+      "https://res.cloudinary.com/ugqc5gb8/video/upload/so_0,f_jpg,q_auto,w_1200/v1797571574/Untitled_Design_1.jpg",
+    aspect: "1684/790",
+    badge: "Website · SEO · Google Ads",
+    ctaLabel: "Visit live project",
+  },
+  {
     title: "Jewellery CRM",
     description:
       "A complete customer and business management platform built for jewellery retailers, from client records and billing to live stock and metal-rate control.",
@@ -67,6 +87,7 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/jewellery-crm-demo.mp4",
     poster: "/portfolio/video/jewellery-crm-poster.jpg",
     aspect: "1550/1016",
+    reverse: true,
   },
   {
     title: "Learning Platform (LMS)",
@@ -82,7 +103,6 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/lms-demo.mp4",
     poster: "/portfolio/video/lms-poster.jpg",
     aspect: "1114/726",
-    reverse: true,
   },
   {
     title: "Gaming Website Redesign",
@@ -99,6 +119,7 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/gaming-redesign-demo.mp4",
     poster: "/portfolio/video/gaming-redesign-poster.jpg",
     aspect: "1280/720",
+    reverse: true,
     badge: "Redesign",
     ctaLabel: "View case study on Behance",
   },
@@ -116,7 +137,6 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/dynamic-ui-demo.mp4",
     poster: "/portfolio/video/dynamic-ui-poster.jpg",
     aspect: "2558/1606",
-    reverse: true,
     badge: "UI/UX",
   },
   {
@@ -133,6 +153,7 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/motorbike-ui-demo.mp4",
     poster: "/portfolio/video/motorbike-ui-poster.jpg",
     aspect: "2298/1110",
+    reverse: true,
     badge: "UI/UX",
   },
   {
@@ -149,7 +170,6 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/agriculture-ui-demo.mp4",
     poster: "/portfolio/video/agriculture-ui-poster.jpg",
     aspect: "2208/1030",
-    reverse: true,
     badge: "UI/UX",
   },
   {
@@ -166,6 +186,7 @@ const featuredProjects: FeaturedProjectData[] = [
     video: "/portfolio/video/logo-design-demo.mp4",
     poster: "/portfolio/video/logo-design-poster.jpg",
     aspect: "1334/1080",
+    reverse: true,
     badge: "Logo design",
   },
 ];
